@@ -124,6 +124,71 @@ export default function AdminDashboard({
   const [approved, setApproved] = useState<Record<string, boolean>>({});
   const [reviewDecided, setReviewDecided] = useState<Record<string, string>>({});
 
+  // Registered sellers: free-text search, status filter and column sort. The
+  // list has no server-side paging, so filtering happens client-side.
+  const [sellerQuery, setSellerQuery] = useState("");
+  const [sellerFilter, setSellerFilter] = useState("all");
+  const [sellerSort, setSellerSort] = useState<"name" | "trust" | "active" | "affiliate" | "clicks" | "sales" | "commission">("commission");
+  const [sellerAsc, setSellerAsc] = useState(false);
+
+  const filteredSellers = useMemo(() => {
+    const term = sellerQuery.trim().toLowerCase();
+    let out = sellers.filter((s) => {
+      if (term) {
+        const hay = `${s.name ?? ""} ${s.slug ?? ""} ${s.email ?? ""}`.toLowerCase();
+        if (!hay.includes(term)) return false;
+      }
+      if (sellerFilter === "active" && !s.active) return false;
+      if (sellerFilter === "suspended" && s.active) return false;
+      if (sellerFilter === "affiliate" && !s.affiliateJoinedAt) return false;
+      if (sellerFilter === "noaffiliate" && s.affiliateJoinedAt) return false;
+      return true;
+    });
+    out = [...out].sort((a, b) => {
+      let d: number;
+      if (sellerSort === "name") {
+        d = String(a.name ?? a.slug).localeCompare(String(b.name ?? b.slug));
+      } else if (sellerSort === "active") {
+        d = Number(b.active) - Number(a.active);
+      } else if (sellerSort === "affiliate") {
+        d = Number(!!b.affiliateJoinedAt) - Number(!!a.affiliateJoinedAt);
+      } else {
+        d = (Number(b[sellerSort] ?? 0)) - (Number(a[sellerSort] ?? 0));
+      }
+      return sellerAsc ? -d : d;
+    });
+    return out;
+  }, [sellers, sellerQuery, sellerFilter, sellerSort, sellerAsc]);
+
+  function sellerTh(
+    label: string,
+    key: "name" | "trust" | "active" | "affiliate" | "clicks" | "sales" | "commission",
+    align?: "right"
+  ) {
+    const on = sellerSort === key;
+    return (
+      <th
+        onClick={() => {
+          if (on) setSellerAsc(!sellerAsc);
+          else {
+            setSellerSort(key);
+            setSellerAsc(key === "name");
+          }
+        }}
+        className="py-2 px-3 font-semibold"
+        style={{
+          cursor: "pointer",
+          userSelect: "none",
+          whiteSpace: "nowrap",
+          textAlign: align ?? "left",
+          color: on ? "#1d4ed8" : undefined,
+        }}
+      >
+        {label} {on ? (sellerAsc ? "↑" : "↓") : ""}
+      </th>
+    );
+  }
+
   async function approveAffiliate(slug: string) {
     try {
       const r = await fetch("/api/sellers/approve-affiliate", {
@@ -523,18 +588,52 @@ export default function AdminDashboard({
         ) : (
           <>
             <h1 className="text-xl font-bold mb-1">Registered sellers</h1>
-            <p className="text-sm text-gray-700 mb-4">{sellers.length} seller account(s).</p>
+            <p className="text-sm text-gray-700 mb-3">{sellers.length} seller account(s).</p>
+
+            {/* Search + filters: the table grows unbounded, so an owner with
+                many sellers needs to find one without scanning every row. */}
+            <div className="flex flex-wrap items-center gap-2 mb-3">
+              <input
+                value={sellerQuery}
+                onChange={(e) => setSellerQuery(e.target.value)}
+                placeholder="Search name, slug or email…"
+                className="text-sm px-3 py-1.5 rounded-lg border border-gray-300 bg-white text-gray-900 w-64"
+              />
+              <select
+                value={sellerFilter}
+                onChange={(e) => setSellerFilter(e.target.value)}
+                className="text-sm px-3 py-1.5 rounded-lg border border-gray-300 bg-white text-gray-900"
+              >
+                <option value="all">All sellers</option>
+                <option value="active">Active only</option>
+                <option value="suspended">Suspended only</option>
+                <option value="affiliate">Affiliate joined</option>
+                <option value="noaffiliate">Not joined</option>
+              </select>
+              {(sellerQuery || sellerFilter !== "all") && (
+                <button
+                  onClick={() => { setSellerQuery(""); setSellerFilter("all"); }}
+                  className="text-xs px-2.5 py-1.5 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
+                >
+                  Clear
+                </button>
+              )}
+              <span className="text-xs text-gray-600">
+                Showing {filteredSellers.length} of {sellers.length}
+              </span>
+            </div>
+
             <div className="bg-white border border-gray-200 rounded-xl overflow-x-auto">
               <table className="w-full text-sm">
                 <thead>
                   <tr className="border-b-2 border-gray-200 text-left">
                     <th className="py-2 px-4 font-semibold">Supplier</th>
-                    <th className="py-2 px-3 font-semibold">TrustScore</th>
-                    <th className="py-2 px-3 font-semibold">Status</th>
-                    <th className="py-2 px-3 font-semibold">Affiliate</th>
-                    <th className="py-2 px-3 font-semibold">Clicks</th>
-                    <th className="py-2 px-3 font-semibold">Sales</th>
-                    <th className="py-2 px-3 font-semibold">Commission</th>
+                    {sellerTh("TrustScore", "trust")}
+                    {sellerTh("Status", "active")}
+                    {sellerTh("Affiliate", "affiliate")}
+                    {sellerTh("Clicks", "clicks", "right")}
+                    {sellerTh("Sales", "sales", "right")}
+                    {sellerTh("Commission", "commission", "right")}
                     <th className="py-2 px-3 font-semibold">Email</th>
                     <th className="py-2 px-3 font-semibold">Actions</th>
                   </tr>
@@ -542,7 +641,9 @@ export default function AdminDashboard({
                 <tbody>
                   {sellers.length === 0 ? (
                     <tr><td colSpan={9} className="p-6 text-gray-700">No sellers registered yet.</td></tr>
-                  ) : sellers.map((s) => (
+                  ) : filteredSellers.length === 0 ? (
+                    <tr><td colSpan={9} className="p-6 text-gray-700">No sellers match your search.</td></tr>
+                  ) : filteredSellers.map((s) => (
                     <Fragment key={s.slug}>
                     <tr className={`border-b border-gray-100 hover:bg-gray-50 ${s.active ? "" : "bg-amber-50"}`}>
                       <td className="py-2 px-4">
