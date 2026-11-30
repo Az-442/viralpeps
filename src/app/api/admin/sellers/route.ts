@@ -33,9 +33,15 @@ export async function POST(request: NextRequest) {
   // ── OWNER GATE ──────────────────────────────────────────────────────────
   // This endpoint reads and rotates every seller's api_key / badge_token and
   // can delete accounts. It must never be reachable without an owner session.
-  const owner = await getOwnerFromRequest(request);
-  if (!owner) {
-    return NextResponse.json({ ok: false, error: "unauthorised" }, { status: 401 });
+  //
+  // ⛔ TEMPORARILY DISABLED 30 Nov 2026 with the /admin page gate, so the two
+  // stay in sync. Re-enable by removing OWNER_GATE_DISABLED from the Vercel
+  // env — both this route and src/app/admin/page.tsx read the same flag.
+  if (process.env.OWNER_GATE_DISABLED !== "true") {
+    const owner = await getOwnerFromRequest(request);
+    if (!owner) {
+      return NextResponse.json({ ok: false, error: "unauthorised" }, { status: 401 });
+    }
   }
   // ────────────────────────────────────────────────────────────────────────
 

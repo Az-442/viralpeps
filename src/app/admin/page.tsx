@@ -16,11 +16,22 @@ export default async function AdminPage() {
   // Nothing below runs unless a valid owner session exists. Without this the
   // page exposes every seller's api_key and badge_token to anyone who loads
   // /admin, and allows account deletion. Redirect, never render.
-  const cookieStore = await cookies();
-  const owner = await getOwnerFromRequest({ cookies: { get: (n: string) => cookieStore.get(n) } });
-  if (!owner) {
-    // Distinguish "no owner exists yet" (first-run) from "not signed in".
-    redirect("/admin/login");
+  //
+  // ⛔ TEMPORARILY DISABLED 30 Nov 2026 at Azar's request — the cookie session
+  // was dropping on every deploy and locking him out mid-work. Flip
+  // OWNER_GATE_ENABLED back to `true` (or set OWNER_GATE_DISABLED=false) to
+  // restore it. The auth code in lib/owner-auth.ts is untouched and still
+  // works, so re-enabling needs no rebuild of the login flow.
+  const OWNER_GATE_ENABLED = process.env.OWNER_GATE_DISABLED !== "true";
+  let ownerName = "Owner";
+  if (OWNER_GATE_ENABLED) {
+    const cookieStore = await cookies();
+    const owner = await getOwnerFromRequest({ cookies: { get: (n: string) => cookieStore.get(n) } });
+    if (!owner) {
+      // Distinguish "no owner exists yet" (first-run) from "not signed in".
+      redirect("/admin/login");
+    }
+    ownerName = owner.name;
   }
   // ────────────────────────────────────────────────────────────────────────
 
@@ -263,5 +274,5 @@ export default async function AdminPage() {
     createdAt: x.created_at ? new Date(x.created_at as any).toISOString() : null,
   }));
 
-  return <AdminDashboard vendors={vendors} sellers={sellers} ordersBySeller={ordersBySeller} affiliateRequests={affiliateRequests} affiliateApproved={affiliateApproved} profileReviews={profileReviews} claims={claims} dataRange={dataRange} ownerName={owner.name} />;
+  return <AdminDashboard vendors={vendors} sellers={sellers} ordersBySeller={ordersBySeller} affiliateRequests={affiliateRequests} affiliateApproved={affiliateApproved} profileReviews={profileReviews} claims={claims} dataRange={dataRange} ownerName={ownerName} />;
 }
