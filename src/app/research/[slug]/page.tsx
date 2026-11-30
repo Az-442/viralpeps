@@ -33,6 +33,8 @@ import { survodutideVsMazdutideContent } from "@/data/research-content-survoduti
 import { tirzepatideVsMazdutideContent } from "@/data/research-content-tirzepatide-vs-mazdutide";
 import { mazdutideVsSemaglutideContent } from "@/data/research-content-mazdutide-vs-semaglutide";
 import { ghkCuVsRetinolContent } from "@/data/research-content-ghk-cu-vs-retinol";
+import { adamaxContent } from "@/data/research-content-adamax";
+import { adamaxPriceContent } from "@/data/research-content-adamax-price";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -64,8 +66,16 @@ const EXTRA_CONTENT = {
   ...tirzepatideVsMazdutideContent,
   ...mazdutideVsSemaglutideContent,
   ...ghkCuVsRetinolContent,
+  ...adamaxContent,
+  ...adamaxPriceContent,
 };
 import compounds from "@/data/compounds.json";
+
+/** H1 override map — H1 must differ from the title tag while carrying the target term. */
+const RESEARCH_H1_OVERRIDES: Record<string, string> = {
+  "adamax-research-guide": "Adamax: What Can Actually Be Verified",
+  "adamax-uk-price-guide": "What Adamax Costs Per Milligram in the UK",
+};
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */
 const COMPOUND_SLUGS = new Set(
@@ -330,7 +340,7 @@ export default async function ResearchArticlePage({
             )}
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {guide.title}
+            {RESEARCH_H1_OVERRIDES[guide.slug] ?? guide.title}
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl leading-relaxed">
             {guide.desc}

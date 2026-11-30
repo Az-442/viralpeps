@@ -2467,6 +2467,30 @@ export const guides: ResearchArticle[] = [
     minutes: 11,
     tags: ["humanin", "price-comparison", "cost-per-mg", "uk", "coa", "research-hub"],
   },
+
+  {
+    title: "Adamax Research Guide: Identity and a 48-Da Trap",
+    desc: "The ~1032 Da adamantyl Semax analogue has no CAS, no PubChem record and zero published studies. See the formula that does not compute, and the 984 vs 1032 trap.",
+    category: "Guide",
+    section: "research-hub",
+    compound: "Adamax",
+    slug: "adamax-research-guide",
+    image: "adamax-research-guide",
+    minutes: 13,
+    tags: ["adamax", "semax", "adamantane", "nootropic", "coa", "research-hub"],
+  },
+
+  {
+    title: "Adamax UK Price Per mg: Ten Listings, Two Bands",
+    desc: "Ten UK Adamax listings, £4.30 to £10.00 per mg. Why the 10 mg band is so tight, why a 5 mg vial can cost more, and the 1032 vs 984 COA check worth running.",
+    category: "Guide",
+    section: "research-hub",
+    compound: "Adamax",
+    slug: "adamax-uk-price-guide",
+    image: "adamax-uk-price-guide",
+    minutes: 11,
+    tags: ["adamax", "price-comparison", "cost-per-mg", "uk", "coa", "research-hub"],
+  },
 ];
 
 export const compoundList: string[] = [
