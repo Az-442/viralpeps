@@ -26,9 +26,19 @@ export interface VendorPerf {
   revenue90: number;
   revenue30: number;
   revenue7: number;
+  /** Referred orders that were later refunded or cancelled — shown separately. */
+  reversedCountAll?: number;
+  reversedCount90?: number;
+  reversedCount30?: number;
+  reversedCount7?: number;
+  /** Value of those reversed orders, so the diff box can show money too. */
+  reversedAll?: number;
+  reversed90?: number;
+  reversed30?: number;
+  reversed7?: number;
   /** Raw per-event series so the client can compute ANY custom date window. */
   clickTs?: number[];
-  saleEvents?: { t: number; commission: number; value: number }[];
+  saleEvents?: { t: number; commission: number; value: number; status?: string }[];
 }
 
 export interface SellerAccount {
@@ -240,21 +250,33 @@ export default function AdminDashboard({
       let sales: number;
       let commission: number;
       let revenue: number;
+      let reversedCount: number;
+      let reversedValue: number;
       if (range.key === "custom") {
         const inWin = (t: number) => t >= range.from && t <= range.to;
         clicks = (v.clickTs ?? []).filter(inWin).length;
         const ev = (v.saleEvents ?? []).filter((e) => inWin(e.t));
+        // Order count is GROSS — every referred order counts, whatever its status.
         sales = ev.length;
         commission = ev.reduce((a, e) => a + e.commission, 0);
         revenue = ev.reduce((a, e) => a + e.value, 0);
+        // Refunds/cancellations are reported separately so the diff box can
+        // subtract them without hiding the fact the order was referred at all.
+        const rev = (v.saleEvents ?? []).filter(
+          (e) => inWin(e.t) && (e as any).status && ["refunded", "cancelled"].includes(String((e as any).status))
+        );
+        reversedCount = rev.length;
+        reversedValue = rev.reduce((a, e) => a + Math.abs(e.value), 0);
       } else {
         const k = range.key === "all" ? "All" : range.key;
         clicks = k === "7" ? v.clicks7 : k === "30" ? v.clicks30 : k === "90" ? v.clicks90 : v.clicksAll;
         sales = k === "7" ? v.sales7 : k === "30" ? v.sales30 : k === "90" ? v.sales90 : v.salesAll;
         commission = k === "7" ? v.commission7 : k === "30" ? v.commission30 : k === "90" ? v.commission90 : v.commissionAll;
         revenue = k === "7" ? v.revenue7 : k === "30" ? v.revenue30 : k === "90" ? v.revenue90 : v.revenueAll;
+        reversedCount = k === "7" ? v.reversedCount7 ?? 0 : k === "30" ? v.reversedCount30 ?? 0 : k === "90" ? v.reversedCount90 ?? 0 : v.reversedCountAll ?? 0;
+        reversedValue = k === "7" ? v.reversed7 ?? 0 : k === "30" ? v.reversed30 ?? 0 : k === "90" ? v.reversed90 ?? 0 : v.reversedAll ?? 0;
       }
-      return { ...v, clicks, sales, commission, revenue };
+      return { ...v, clicks, sales, commission, revenue, reversedCount, reversedValue };
     });
     let out = r;
     if (q.trim()) {
@@ -275,9 +297,11 @@ export default function AdminDashboard({
         acc.sales += v.sales;
         acc.commission += v.commission;
         acc.revenue += v.revenue;
+        acc.reversedCount += (v as any).reversedCount ?? 0;
+        acc.reversedValue += (v as any).reversedValue ?? 0;
         return acc;
       },
-      { clicks: 0, sales: 0, commission: 0, revenue: 0 }
+      { clicks: 0, sales: 0, commission: 0, revenue: 0, reversedCount: 0, reversedValue: 0 }
     );
   }, [rows]);
 
@@ -344,7 +368,7 @@ export default function AdminDashboard({
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
               {[
                 ["Clicks", totals.clicks.toLocaleString()],
-                ["Sales", totals.sales.toLocaleString()],
+                ["Orders", totals.sales.toLocaleString()],
                 ["Commission", fmtMoney(totals.commission)],
                 ["Referred revenue", fmtMoney(totals.revenue)],
               ].map(([l, v]) => (
@@ -353,6 +377,29 @@ export default function AdminDashboard({
                   <div className="text-2xl font-bold mt-1">{v}</div>
                 </div>
               ))}
+            </div>
+
+            {/* Refund / cancellation diff box */}
+            <div className="bg-white border border-gray-200 rounded-xl p-4 mb-5">
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+                <span className="font-semibold text-gray-900">Orders (gross)</span>
+                <span className="font-bold">{totals.sales.toLocaleString()}</span>
+                <span className="text-gray-400">−</span>
+                <span className="font-semibold text-red-600">Refunded / cancelled</span>
+                <span className="font-bold text-red-600">
+                  {totals.reversedCount.toLocaleString()}
+                  {totals.reversedValue > 0 ? ` · ${fmtMoney(totals.reversedValue)}` : ""}
+                </span>
+                <span className="text-gray-400">=</span>
+                <span className="font-semibold text-green-700">Net orders</span>
+                <span className="font-bold text-green-700">
+                  {Math.max(0, totals.sales - totals.reversedCount).toLocaleString()}
+                </span>
+              </div>
+              <p className="text-xs text-gray-500 mt-2">
+                Every referred order is counted, including unpaid and cancelled ones. Refunds and
+                cancellations are subtracted here — not from the order count above.
+              </p>
             </div>
 
             {/* Filters */}

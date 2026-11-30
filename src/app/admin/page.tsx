@@ -64,10 +64,14 @@ export default async function AdminPage() {
   const sales = await sql`
     SELECT
       vendor_slug,
-      count(*) FILTER (WHERE status NOT IN ('refunded','cancelled'))::int AS sales_all,
-      count(*) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '90 days')::int AS sales_90,
-      count(*) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '30 days')::int AS sales_30,
-      count(*) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '7 days')::int AS sales_7,
+      count(*)::int AS sales_all,
+      count(*) FILTER (WHERE created_at > now() - interval '90 days')::int AS sales_90,
+      count(*) FILTER (WHERE created_at > now() - interval '30 days')::int AS sales_30,
+      count(*) FILTER (WHERE created_at > now() - interval '7 days')::int AS sales_7,
+      count(*) FILTER (WHERE status IN ('refunded','cancelled'))::int AS reversed_count_all,
+      count(*) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '90 days')::int AS reversed_count_90,
+      count(*) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '30 days')::int AS reversed_count_30,
+      count(*) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '7 days')::int AS reversed_count_7,
       COALESCE(sum(commission_amount) FILTER (WHERE status NOT IN ('refunded','cancelled')), 0)::float AS commission_all,
       COALESCE(sum(commission_amount) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '90 days'), 0)::float AS commission_90,
       COALESCE(sum(commission_amount) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '30 days'), 0)::float AS commission_30,
@@ -76,7 +80,10 @@ export default async function AdminPage() {
       COALESCE(sum(order_value) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '90 days'), 0)::float AS revenue_90,
       COALESCE(sum(order_value) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '30 days'), 0)::float AS revenue_30,
       COALESCE(sum(order_value) FILTER (WHERE status NOT IN ('refunded','cancelled') AND created_at > now() - interval '7 days'), 0)::float AS revenue_7,
-      COALESCE(sum(order_value) FILTER (WHERE status IN ('refunded','cancelled')), 0)::float AS reversed_all
+      COALESCE(sum(order_value) FILTER (WHERE status IN ('refunded','cancelled')), 0)::float AS reversed_all,
+      COALESCE(sum(order_value) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '90 days'), 0)::float AS reversed_90,
+      COALESCE(sum(order_value) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '30 days'), 0)::float AS reversed_30,
+      COALESCE(sum(order_value) FILTER (WHERE status IN ('refunded','cancelled') AND created_at > now() - interval '7 days'), 0)::float AS reversed_7
     FROM sales GROUP BY vendor_slug
   `;
   const salesMap: Record<string, any> = {};
@@ -90,15 +97,16 @@ export default async function AdminPage() {
            COALESCE(status, 'completed') AS status
     FROM sales
   `;
-  const saleSeries: Record<string, { t: number; commission: number; value: number }[]> = {};
+  const saleSeries: Record<string, { t: number; commission: number; value: number; status: string }[]> = {};
   for (const r of rawSales.rows) {
-    // Refunded and cancelled orders count as negatives, so the chart line
-    // reflects money actually kept rather than money merely invoiced.
-    const sign = r.status === "refunded" || r.status === "cancelled" ? -1 : 1;
+    // Values stay GROSS per order. The dashboard subtracts refunds and
+    // cancellations in its own "reversed" box, so the referred order count
+    // never shrinks — only the money does.
     (saleSeries[r.vendor_slug] ||= []).push({
       t: Math.round(Number(r.t)),
-      commission: sign * Number(r.commission),
-      value: sign * Number(r.value),
+      commission: Number(r.commission),
+      value: Number(r.value),
+      status: String(r.status ?? "completed"),
     });
   }
 
@@ -125,6 +133,14 @@ export default async function AdminPage() {
       revenue90: s.revenue_90 ?? 0,
       revenue30: s.revenue_30 ?? 0,
       revenue7: s.revenue_7 ?? 0,
+      reversedCountAll: s.reversed_count_all ?? 0,
+      reversedCount90: s.reversed_count_90 ?? 0,
+      reversedCount30: s.reversed_count_30 ?? 0,
+      reversedCount7: s.reversed_count_7 ?? 0,
+      reversedAll: s.reversed_all ?? 0,
+      reversed90: s.reversed_90 ?? 0,
+      reversed30: s.reversed_30 ?? 0,
+      reversed7: s.reversed_7 ?? 0,
       clickTs: clickSeries[v.slug] ?? [],
       saleEvents: saleSeries[v.slug] ?? [],
     };

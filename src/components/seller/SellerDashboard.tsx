@@ -402,9 +402,11 @@ export default function SellerDashboard(props: {
         new Date(c.created_at).getTime() >= since
     ).length;
   }, [props.clicks, props.affiliateJoinedAt]);
-  // Only completed orders pay commission. Refunded and cancelled orders are
-  // shown in the order list as negatives but must never inflate the headline.
-  const totalCommissionAll = props.sales.reduce((acc, s) => {
+  // Every referred order counts, whatever its status — unpaid, cancelled and
+  // refunded orders were still sent to this supplier. Money is handled
+  // separately below so the diff box can show what came back out.
+  const totalOrdersAll = props.sales.length;
+  const paidCommissionAll = props.sales.reduce((acc, s) => {
     const status = String(s.status ?? "completed");
     if (status === "refunded" || status === "cancelled") return acc;
     return acc + Number(s.commission_amount ?? 0);
@@ -417,6 +419,14 @@ export default function SellerDashboard(props: {
     if (status !== "refunded" && status !== "cancelled") return acc;
     return acc + Math.abs(Number(s.commission_amount ?? 0));
   }, 0);
+  const reversedOrderCount = props.sales.filter((s) => {
+    const status = String(s.status ?? "completed");
+    return status === "refunded" || status === "cancelled";
+  }).length;
+  // Gross commission before any money came back out, so the diff box can be
+  // read top-to-bottom: gross − reversed = net.
+  const grossCommissionAll = paidCommissionAll + reversedCommission;
+  const netCommissionAll = paidCommissionAll;
 
   // Bar chart: continuous daily series over the range (accurate time axis).
   const bars = useMemo(() => {
@@ -667,17 +677,26 @@ export default function SellerDashboard(props: {
               <p className="text-sm text-gray-700">
                 Pay only for the sales we actually send you. No monthly fees, no minimums.
               </p>
-              <div className="grid grid-cols-2 gap-4 mt-4">
+              <div className="grid grid-cols-3 gap-4 mt-4">
                 <div className="bg-gray-50 border border-gray-100 rounded-lg p-3">
                   <div className="text-xs text-gray-700">Affiliate clicks</div>
                   <div className="text-2xl font-bold mt-1">{affiliateClicksAll}</div>
                 </div>
                 <div className="bg-gray-50 border border-gray-100 rounded-lg p-3">
+                  <div className="text-xs text-gray-700">Referred orders</div>
+                  <div className="text-2xl font-bold mt-1">{totalOrdersAll}</div>
+                  <div className="text-xs text-gray-600 mt-0.5">
+                    {reversedOrderCount > 0
+                      ? `${totalOrdersAll - reversedOrderCount} paid · ${reversedOrderCount} refunded/cancelled`
+                      : "all orders we sent you"}
+                  </div>
+                </div>
+                <div className="bg-gray-50 border border-gray-100 rounded-lg p-3">
                   <div className="text-xs text-gray-700">Total commissions</div>
-                  <div className="text-2xl font-bold mt-1">{fmtMoney(totalCommissionAll)}</div>
+                  <div className="text-2xl font-bold mt-1">{fmtMoney(netCommissionAll)}</div>
                   <div className="text-xs text-gray-600 mt-0.5">
                     {reversedCommission > 0
-                      ? `${fmtMoney(reversedCommission)} reversed by refunds`
+                      ? `${fmtMoney(grossCommissionAll)} gross − ${fmtMoney(reversedCommission)} reversed`
                       : "across all referred sales"}
                   </div>
                 </div>
