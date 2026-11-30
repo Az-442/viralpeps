@@ -315,6 +315,7 @@ export default async function VendorPage({ params }: { params: Promise<{ slug: s
                   href={`/go/${vendor.slug}`}
                   target="_blank"
                   rel="noopener nofollow"
+                  prefetch={false}
                   className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold rounded-xl transition-all shadow-lg shadow-blue-600/25 hover:shadow-blue-500/40"
                 >
                   <LightningIcon />

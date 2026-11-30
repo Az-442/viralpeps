@@ -4,6 +4,7 @@ import { detectBot, visitorId } from "@/lib/click-guard";
 import { clientIp } from "@/lib/client-ip";
 import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
+import { isPrefetch } from "@/lib/click-nav-gate";
 
 export const runtime = "nodejs";
 
@@ -25,6 +26,12 @@ export async function POST(request: NextRequest) {
     const clickType = validTypes.includes(type) ? type : "vendor-site";
 
     // Skip logging for bots / prefetchers — same rule as the /go/ routes.
+    // NOTE: an XHR/fetch POST can never carry `sec-fetch-mode: navigate`, so
+    // the full navigation gate would reject every legitimate call. Only the
+    // explicit prefetch/prerender signal applies to this route.
+    if (isPrefetch(request.headers)) {
+      return NextResponse.json({ ok: true, skipped: "prefetch" });
+    }
     if (detectBot(request.headers).isBot) {
       return NextResponse.json({ ok: true, skipped: "bot" });
     }
@@ -43,8 +50,14 @@ export async function POST(request: NextRequest) {
     const banned = await isBlocklisted(vid, ip);
     const counted = verdict.allow && !banned;
 
-    // Always write the row; is_bot marks it as excluded from every count so
-    // the audit trail survives without polluting stats.
+    const trafficClass: "human" | "givt" | "sivt" = banned
+      ? "givt" // honeypot / blocklisted
+      : !verdict.allow
+        ? "sivt" // rate-tripped burst — segregated, never deleted
+        : "human";
+
+    // Always write the row; traffic_class marks it as excluded from every count
+    // so the audit trail survives without polluting stats.
     await logClick({
       type: clickType,
       vendorSlug,
@@ -54,6 +67,7 @@ export async function POST(request: NextRequest) {
       refPage: typeof refPage === "string" ? refPage : undefined,
       visitorId: vid,
       ip,
+      trafficClass,
       isBot: !counted,
     });
 

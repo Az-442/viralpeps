@@ -6,6 +6,7 @@ import { detectBot, visitorId } from "@/lib/click-guard";
 import { clientIp } from "@/lib/client-ip";
 import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
+import { checkNavigation } from "@/lib/click-nav-gate";
 import { isVendorDead, bestAlternativeForCompound } from "@/lib/vendor-alternative";
 
 export const runtime = "nodejs";
@@ -54,21 +55,33 @@ export async function GET(
   }
 
   // 5. Log the outbound product click BEFORE redirecting — but only for real
-  //    humans. Bots/prefetchers are redirected as normal, just not counted.
-  //    The logger never throws; a failure only means the click isn't counted.
+  //    humans. Prefetches, bots and rate-limited clicks are redirected as
+  //    normal, just not counted. The logger never throws; a failure only means
+  //    the click isn't counted.
   let clickId: number | null = null;
   try {
-    const bot = detectBot(request.headers);
-    if (!bot.isBot) {
+    const nav = checkNavigation(request.headers);
+    // An explicit prefetch/prerender is GIVT: never counted, still redirected.
+    if (nav.allow) {
+      const bot = detectBot(request.headers);
       const vid = visitorId(request.headers);
       const ip = clientIp(request.headers);
       // Debounce per (visitor, vendor+compound): repeat clicks on the same
       // product collapse to one, and durable per-IP/global ceilings stop
       // scrapers across every serverless instance.
-      const verdict = await allowClickDurable({ visitor: vid, ip, vendorSlug, compoundSlug: compound.slug });
+      const verdict = bot.isBot
+        ? { allow: false }
+        : await allowClickDurable({ visitor: vid, ip, vendorSlug, compoundSlug: compound.slug });
       // A honeypot hit is a positive bot identification — permanent, header-proof.
       const banned = await isBlocklisted(vid, ip);
-      // Always write the row; is_bot marks it as excluded from every count.
+
+      const trafficClass: "human" | "givt" | "sivt" = bot.isBot || banned
+        ? "givt" // declared bot / honeypot / header-identified crawler
+        : !verdict.allow
+          ? "sivt" // rate-tripped burst — segregated, never deleted
+          : "human";
+
+      // Always write the row; traffic_class marks it as excluded from every count.
       clickId = await logClick({
         type: "product",
         vendorSlug,
@@ -78,7 +91,8 @@ export async function GET(
         refPage: request.headers.get("referer") || undefined,
         visitorId: vid,
         ip,
-        isBot: banned || !verdict.allow,
+        trafficClass,
+        isBot: trafficClass !== "human",
       });
     }
   } catch {
@@ -117,5 +131,7 @@ export async function GET(
   // equity to supplier product pages. noindex requires crawlers to fetch the
   // URL, so robots.txt Disallow would be contradictory and is NOT used.
   res.headers.set("X-Robots-Tag", "noindex, nofollow");
+  // A cached 302 = the click route never runs again, silently undercounting.
+  res.headers.set("Cache-Control", "no-store, max-age=0, must-revalidate");
   return res;
 }

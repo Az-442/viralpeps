@@ -153,11 +153,17 @@ export async function POST(request: NextRequest) {
         const numeric = /^\d+$/.test(clickRef) ? Number(clickRef) : NaN;
         if (Number.isFinite(numeric)) {
           const clickQ = await sql`
-            SELECT id, created_at, is_bot FROM clicks
+            SELECT id, created_at, is_bot, traffic_class FROM clicks
             WHERE id = ${numeric} AND vendor_slug = ${vendorSlug}
           `;
           const click = clickQ.rows[0];
-          if (click && click.is_bot !== true) {
+          // Only a HUMAN click may be credited with a sale. MRC IVT 2.0 requires
+          // conversion attribution to be filtered for BOTH GIVT and SIVT — a
+          // prefetch, a declared bot or a rate-tripped burst must never earn
+          // commission, or the supplier is billed for traffic we invented.
+          const clickIsHuman = click && click.is_bot !== true &&
+            (click.traffic_class ?? "human") === "human";
+          if (clickIsHuman) {
             if (withinAttributionWindow(click.created_at)) {
               clickId = Number(click.id);
             } else {

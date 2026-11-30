@@ -83,29 +83,29 @@ export async function allowClickDurable(input: RateInput): Promise<RateVerdict> 
             AND vendor_slug = ${input.vendorSlug}
             AND coalesce(compound_slug, '') = coalesce(${input.compoundSlug ?? null}, '')
             AND created_at > now() - interval '30 minutes'
-            AND is_bot = false) AS debounced,
+            AND traffic_class = 'human') AS debounced,
         (SELECT count(*)::int FROM clicks
           WHERE visitor_id = ${input.visitor}
             AND created_at > now() - interval '1 minute'
-            AND is_bot = false) AS v_min,
+            AND traffic_class = 'human') AS v_min,
         (SELECT count(*)::int FROM clicks
           WHERE visitor_id = ${input.visitor}
             AND created_at > now() - interval '1 hour'
-            AND is_bot = false) AS v_hour,
+            AND traffic_class = 'human') AS v_hour,
         (SELECT count(*)::int FROM clicks
           WHERE ip = ${input.ip}
             AND created_at > now() - interval '1 minute'
-            AND is_bot = false) AS ip_min,
+            AND traffic_class = 'human') AS ip_min,
         (SELECT count(*)::int FROM clicks
           WHERE ip = ${input.ip}
             AND created_at > now() - interval '1 hour'
-            AND is_bot = false) AS ip_hour,
+            AND traffic_class = 'human') AS ip_hour,
         (SELECT count(*)::int FROM clicks
           WHERE created_at > now() - interval '1 minute'
-            AND is_bot = false) AS g_min,
+            AND traffic_class = 'human') AS g_min,
         (SELECT count(*)::int FROM clicks
           WHERE created_at > now() - interval '1 hour'
-            AND is_bot = false) AS g_hour
+            AND traffic_class = 'human') AS g_hour
     `;
     const c = r.rows[0] as Record<string, number>;
 

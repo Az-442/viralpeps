@@ -31,6 +31,21 @@ export interface ClickRow {
   isBot?: boolean; // true = identified non-human (blocklisted/honeypot/rate-tripped).
                    // Row is still written as an audit trail but is excluded from
                    // every dashboard/stat query, so it never inflates a count.
+                   // Kept in sync with trafficClass for older queries.
+  // MRC IVT 2.0 three-bucket classification. A boolean cannot express this.
+  //   human   — a real user navigation, counted.
+  //   givt    — Generally Invalid Traffic: prefetch/prerender, declared bots,
+  //             honeypot hits, datacenter IPs. REMOVED from all counts.
+  //   sivt    — Sophisticated Invalid Traffic: rate-tripped bursts. Segregated,
+  //             never deleted.
+  //   unknown — no usable signal (e.g. missing fetch metadata + no IP). Must
+  //             not enter a count as if it were human.
+  trafficClass?: "human" | "givt" | "sivt" | "unknown";
+}
+
+function resolveTrafficClass(row: ClickRow): string {
+  if (row.trafficClass) return row.trafficClass;
+  return row.isBot === true ? "givt" : "human";
 }
 
 /**
@@ -45,12 +60,12 @@ export async function logClick(row: ClickRow): Promise<number | null> {
     const q = await sql`
       INSERT INTO clicks (
         click_type, vendor_slug, vendor_name, compound_slug,
-        dest_url, ref_page, visitor_id, ip, is_bot
+        dest_url, ref_page, visitor_id, ip, is_bot, traffic_class
       ) VALUES (
         ${row.type}, ${row.vendorSlug}, ${row.vendorName ?? null},
         ${row.compoundSlug ?? null}, ${row.destUrl ?? null},
         ${row.refPage ?? null}, ${row.visitorId ?? null}, ${row.ip ?? null},
-        ${row.isBot === true}
+        ${row.isBot === true}, ${resolveTrafficClass(row)}
       )
       RETURNING id
     `;
