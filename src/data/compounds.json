@@ -225,8 +225,8 @@
       {
         "vendor": "Octagon Peptides",
         "url": "https://octagonpeptides.co.uk/product/tirze-30-mg/",
-        "price": "£80.00",
-        "inStock": true,
+        "price": "£100.00",
+        "inStock": false,
         "image": "/images/products/octagon-peptides/tirzepatide.png",
         "dosage": "30mg"
       },
@@ -256,7 +256,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/tirzepatide?format=vial&size=30mg",
-        "price": "£125.00",
+        "price": "£200.00",
         "inStock": true,
         "dosage": "30mg",
         "image": "/images/products/lab77-peptides/tirzepatide.webp"
@@ -264,7 +264,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/tirzepatide?format=vial&size=40mg",
-        "price": "£140.00",
+        "price": "£200.00",
         "inStock": true,
         "dosage": "40mg",
         "image": "/images/products/lab77-peptides/tirzepatide.webp"
@@ -272,7 +272,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/tirzepatide?format=vial&size=60mg",
-        "price": "£160.00",
+        "price": "£200.00",
         "inStock": true,
         "dosage": "60mg",
         "image": "/images/products/lab77-peptides/tirzepatide.webp"
@@ -327,7 +327,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/tirzepatide-20mg-research-peptide/",
-        "price": "£149.99",
+        "price": "£169.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/tirzepatide-20mg.webp",
         "dosage": "20mg"
@@ -335,7 +335,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/tirzepatide-40mg-research-peptide/",
-        "price": "£219.99",
+        "price": "£239.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/tirzepatide-40mg.webp",
         "dosage": "40mg"
@@ -400,8 +400,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/tirzepatide-10mg/",
-        "price": "£59.99",
-        "inStock": true,
+        "price": "£89.99",
+        "inStock": false,
         "dosage": "10mg",
         "image": "/images/products/mypep-biotech/tirzepatide.webp"
       },
@@ -512,16 +512,16 @@
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
-        "price": "£52.99",
-        "inStock": true,
+        "price": "£30.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/tirzepatide.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
-        "price": "£71.99",
-        "inStock": true,
+        "price": "£30.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/tirzepatide.webp",
         "dosage": "15mg"
       },
@@ -574,7 +574,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/tirz-60mg/",
-        "price": "£210.00",
+        "price": "£150.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/tirzepatide.webp",
         "dosage": "60mg"
@@ -582,7 +582,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tz2-60mg/",
-        "price": "£109.99",
+        "price": "£80.99",
         "inStock": false,
         "image": "/images/products/pyrox-labs/tz2-60mg.webp",
         "dosage": "60mg"
@@ -590,7 +590,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tz2-40mg/",
-        "price": "£79.99",
+        "price": "£59.99",
         "inStock": false,
         "image": "/images/products/pyrox-labs/tz2-40mg.webp",
         "dosage": "40mg"
@@ -598,7 +598,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tz2-20mg/",
-        "price": "£49.99",
+        "price": "£37.49",
         "inStock": false,
         "image": "/images/products/pyrox-labs/tz2-20mg.webp",
         "dosage": "20mg"
@@ -606,15 +606,15 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tz2-10mg/",
-        "price": "£32.99",
-        "inStock": true,
+        "price": "£24.74",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/tz2-10mg.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tz2-5mg/",
-        "price": "£24.99",
+        "price": "£18.74",
         "inStock": false,
         "image": "/images/products/pyrox-labs/tz2-5mg.webp",
         "dosage": "5mg"
@@ -652,32 +652,32 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/tirzepatide-20mg-vial/",
-        "price": "£65.00",
-        "inStock": true,
+        "price": "£64.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/tirzepatide-20mg.jpg",
         "dosage": "20mg"
       },
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/tirzepatide-40mg-vial/",
-        "price": "£95.00",
-        "inStock": true,
+        "price": "£94.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/tirzepatide-40mg.png",
         "dosage": "40mg"
       },
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/tirzepatide-20mg-pen/",
-        "price": "£75.00",
-        "inStock": true,
+        "price": "£74.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/tirzepatide-20mg-pen.jpg",
         "dosage": "20mg pen"
       },
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/tirzepatide-40mg-pen/",
-        "price": "£105.00",
-        "inStock": true,
+        "price": "£104.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/tirzepatide-40mg-pen.jpg",
         "dosage": "40mg pen"
       },
@@ -700,8 +700,8 @@
       {
         "vendor": "North Peptides UK",
         "url": "https://www.northpeptidesuk.com/products/tirzepatide/",
-        "price": "£39.00",
-        "inStock": true,
+        "price": "£42.00",
+        "inStock": false,
         "image": "/images/products/north-peptides-uk/tirzepatide.webp",
         "dosage": "15mg"
       },
@@ -740,7 +740,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/tirzepatide/",
-        "price": "£80.00",
+        "price": "£50.00",
         "inStock": true,
         "image": "/images/products/port-peptides/tirzepatide.webp",
         "dosage": "30mg"
@@ -748,7 +748,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/tirzepatide/",
-        "price": "£100.00",
+        "price": "£50.00",
         "inStock": true,
         "image": "/images/products/port-peptides/tirzepatide.webp",
         "dosage": "40mg"
@@ -756,7 +756,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/tirzepatide/",
-        "price": "£120.00",
+        "price": "£50.00",
         "inStock": true,
         "image": "/images/products/port-peptides/tirzepatide.webp",
         "dosage": "60mg"
@@ -965,8 +965,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/semaglutide-20mg/",
-        "price": "£59.99",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "dosage": "20mg",
         "image": "/images/products/mypep-biotech/semaglutide.webp"
       },
@@ -1382,7 +1382,7 @@
       {
         "vendor": "New Wave Peptides",
         "url": "https://newwavepeptides.co.uk/buy-peptide/peptides/bpc-157-5mg-10mg",
-        "price": "£29.50",
+        "price": "£16.85",
         "inStock": true,
         "image": "/images/products/new-wave-peptides/bpc-157.webp",
         "dosage": "10mg"
@@ -1414,16 +1414,16 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/bpc-5/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/bpc-157.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/bpc-5/",
-        "price": "£44.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/bpc-157.webp",
         "dosage": "500mcg"
       },
@@ -1462,7 +1462,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/bpc-157",
-        "price": "£60.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "/images/products/my-peptides/bpc-157.webp",
         "dosage": "10mg"
@@ -1514,7 +1514,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/bpc-157-10mg",
-        "price": "£26.99",
+        "price": "£21.59",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/bpc-157.png"
@@ -1633,7 +1633,7 @@
       {
         "vendor": "Prime Peptides",
         "url": "https://www.prime-peptides.co.uk/product/bpc-157/",
-        "price": "£59.99",
+        "price": "£24.99",
         "inStock": true,
         "image": "/images/products/prime-peptides/bpc-157.webp"
       },
@@ -1703,7 +1703,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/bpc-157/",
-        "price": "£27.95",
+        "price": "£42.95",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptidesx/bpc-157-10mg.webp"
@@ -1775,7 +1775,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/bpc-157-5mg-research-peptide/",
-        "price": "£49.99",
+        "price": "£29.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/bpc-157.webp",
         "dosage": "5mg"
@@ -1917,7 +1917,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/bpc-157-10mg/",
-        "price": "£38.00",
+        "price": "£14.99",
         "inStock": false,
         "image": "/images/products/claripep/bpc-157.webp",
         "dosage": "10mg"
@@ -1981,8 +1981,8 @@
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/bpc-157-10mg",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£16.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/bpc-157.webp",
         "dosage": "10mg"
       },
@@ -1997,7 +1997,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/bpc-157-5mg",
-        "price": "£15.99",
+        "price": "£16.95",
         "inStock": true,
         "image": "/images/products/ukpeptides/bpc-157.webp",
         "dosage": "5mg"
@@ -2005,7 +2005,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/bpc-157-5mg",
-        "price": "£22.99",
+        "price": "£16.95",
         "inStock": true,
         "image": "/images/products/ukpeptides/bpc-157.webp",
         "dosage": "10mg"
@@ -2013,7 +2013,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/bpc-157-5mg",
-        "price": "£34.99",
+        "price": "£16.95",
         "inStock": true,
         "image": "/images/products/ukpeptides/bpc-157.webp",
         "dosage": "20mg"
@@ -2053,15 +2053,15 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/bpc-157-10mg/",
-        "price": "£27.99",
-        "inStock": true,
+        "price": "£20.99",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/bpc-157-10mg.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/bpc-157-5mg/",
-        "price": "£17.99",
+        "price": "£13.49",
         "inStock": false,
         "image": "/images/products/pyrox-labs/bpc-157-5mg.webp",
         "dosage": "5mg"
@@ -2093,16 +2093,16 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/bpc-157-5mg-vial/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£22.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/bpc-157-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/bpc-157-10mg-vial/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£31.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/bpc-157-10mg.webp",
         "dosage": "10mg"
       },
@@ -2143,7 +2143,7 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/bpc-157-10mg-research-peptide/",
-        "price": "£30.00",
+        "price": "£29.99",
         "inStock": false,
         "image": "/images/products/na-peptides/bpc-157.png",
         "dosage": "10mg"
@@ -2183,8 +2183,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/bpc-157/",
-        "price": "£16.50",
-        "inStock": true,
+        "price": "£19.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/bpc-157.webp",
         "dosage": "10mg"
       },
@@ -2240,8 +2240,9 @@
       {
         "vendor": "Total Peptides",
         "url": "https://www.totalpeptides.uk/products/bpc-157",
-        "price": "12.99",
-        "image": "/images/products/total-peptides/bpc-157.webp"
+        "price": "£16.99",
+        "image": "/images/products/total-peptides/bpc-157.webp",
+        "inStock": true
       },
       {
         "vendor": "Elite Peptides",
@@ -2517,8 +2518,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/tb500-10mg/",
-        "price": "£24.95",
-        "inStock": true,
+        "price": "£19.95",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -2594,16 +2595,16 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/tb500-5mg/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/tb-500.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/tb500-5mg/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/tb-500.webp",
         "dosage": "10mg"
       },
@@ -2650,7 +2651,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/tb-500",
-        "price": "£60.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/my-peptides/tb-500.webp",
         "dosage": "10mg"
@@ -2687,7 +2688,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/tb-500-5mg",
-        "price": "£24.99",
+        "price": "£19.99",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/peptify/tb-500.png"
@@ -2767,8 +2768,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/tb-500",
-        "price": "£23.99",
-        "inStock": true,
+        "price": "£22.99",
+        "inStock": false,
         "dosage": "5mg",
         "image": "/images/products/uk-peptide-lab/tb-500.webp"
       },
@@ -2838,7 +2839,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/tb-500/",
-        "price": "£29.99",
+        "price": "£42.95",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/peptidesx/tb-500-5mg.webp"
@@ -2846,7 +2847,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/tb-500/",
-        "price": "£27.95",
+        "price": "£42.95",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptidesx/tb-500-10mg.webp"
@@ -2894,8 +2895,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/tb-500/",
-        "price": "£30.49",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/tb-500.webp",
         "dosage": "10mg"
       },
@@ -2918,7 +2919,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/tb-500-5mg-research-peptide-thymosin/",
-        "price": "£46.99",
+        "price": "£26.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/tb-500.webp",
         "dosage": "5mg"
@@ -3027,8 +3028,8 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/tb500-5mg-10mg/",
-        "price": "£22.00",
-        "inStock": true,
+        "price": "£17.99",
+        "inStock": false,
         "image": "/images/products/fat-pig-peptides/tb-500.webp"
       },
       {
@@ -3146,16 +3147,16 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/tb-500-5mg-vial/",
-        "price": "£32.99",
-        "inStock": true,
+        "price": "£29.69",
+        "inStock": false,
         "image": "/images/products/peptide-global/tb-500-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/tb-500-10mg-vial/",
-        "price": "£49.99",
-        "inStock": true,
+        "price": "£44.99",
+        "inStock": false,
         "image": "/images/products/peptide-global/tb-500-10mg.webp",
         "dosage": "10mg"
       },
@@ -3180,7 +3181,7 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/tb500-10mg/",
-        "price": "£27.50",
+        "price": "£27.49",
         "inStock": false,
         "image": "/images/products/na-peptides/tb-500.png",
         "dosage": "10mg"
@@ -3228,8 +3229,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/tb-500/",
-        "price": "£18.50",
-        "inStock": true,
+        "price": "£17.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/tb-500.webp",
         "dosage": "10mg"
       },
@@ -3469,7 +3470,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/melanotan-2",
-        "price": "£65.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "/images/products/my-peptides/melanotan-ii.webp",
         "dosage": "20mg"
@@ -3544,8 +3545,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/mt-ii-research-grade-peptide/",
-        "price": "£22.50",
-        "inStock": true,
+        "price": "£18.00",
+        "inStock": false,
         "image": "/images/products/alphamino/mt2.webp",
         "dosage": "5mg-10mg"
       },
@@ -3756,8 +3757,8 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/melanotan-ii-10mg/",
-        "price": "£26.59",
-        "inStock": true,
+        "price": "£19.94",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/melanotan-ii-10mg.webp",
         "dosage": "10mg"
       },
@@ -3788,8 +3789,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/mt2-pen/",
-        "price": "£70.00",
-        "inStock": true,
+        "price": "£63.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/melanotan-ii.webp",
         "dosage": "20mg"
       },
@@ -3901,7 +3902,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/melanotan-2/",
-        "price": "£13.00",
+        "price": "£20.00",
         "inStock": true,
         "image": "/images/products/genopept/melanotan-2.webp",
         "dosage": "5mg"
@@ -4428,8 +4429,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/aod9604/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/aod-9604.webp",
         "dosage": "5mg"
       },
@@ -4662,7 +4663,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/aod-9604",
-        "price": "£20.00",
+        "price": "£27.99",
         "inStock": true,
         "image": "/images/products/vialverse/aod-9604.webp",
         "dosage": "5mg"
@@ -5078,7 +5079,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/retatrutide?format=vial&size=40mg",
-        "price": "£168.00",
+        "price": "£233.00",
         "inStock": true,
         "dosage": "40mg",
         "image": "/images/products/lab77-peptides/retatrutide.webp"
@@ -5086,7 +5087,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/retatrutide?format=vial&size=60mg",
-        "price": "£198.00",
+        "price": "£233.00",
         "inStock": true,
         "dosage": "60mg",
         "image": "/images/products/lab77-peptides/retatrutide.webp"
@@ -5109,7 +5110,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/retatrutide",
-        "price": "£59.99",
+        "price": "£54.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/uk-peptide-lab/retatrutide.webp"
@@ -5117,7 +5118,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/retatrutide-20mg",
-        "price": "£99.99",
+        "price": "£89.99",
         "inStock": true,
         "dosage": "20mg",
         "image": "/images/products/uk-peptide-lab/retatrutide.webp"
@@ -5125,7 +5126,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/retatrutide-30mg",
-        "price": "£134.99",
+        "price": "£129.99",
         "inStock": true,
         "dosage": "30mg",
         "image": "/images/products/uk-peptide-lab/retatrutide.webp"
@@ -5165,7 +5166,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/retatrutide-5mg-research-peptide/",
-        "price": "£90.00",
+        "price": "£75.00",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/retatrutide-5mg.webp",
         "dosage": "5mg"
@@ -5173,7 +5174,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/retatrutide-10mg-research-peptide/",
-        "price": "£110.00",
+        "price": "£95.00",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/retatrutide-10mg.webp",
         "dosage": "10mg"
@@ -5181,7 +5182,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/retatrutide-20mg-research-peptide/",
-        "price": "£165.00",
+        "price": "£140.00",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/retatrutide-20mg.webp",
         "dosage": "20mg"
@@ -5258,7 +5259,7 @@
       {
         "vendor": "Apex Pharma",
         "url": "https://www.apex-pharma.co.uk/product/reta-40mg/",
-        "price": "£140.00",
+        "price": "£130.00",
         "inStock": true,
         "image": "/images/products/apex-pharma/retatrutide-40mg.webp",
         "dosage": "40mg"
@@ -5480,16 +5481,16 @@
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/retatrutide",
-        "price": "£89.00",
-        "inStock": true,
+        "price": "£49.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/retatrutide.webp",
         "dosage": "20mg"
       },
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/retatrutide",
-        "price": "£119.00",
-        "inStock": true,
+        "price": "£49.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/retatrutide.webp",
         "dosage": "30mg"
       },
@@ -5570,15 +5571,15 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/rt3-5mg/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£33.74",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/rt3-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/rt3-60mg/",
-        "price": "£208.99",
+        "price": "£199.99",
         "inStock": false,
         "image": "/images/products/pyrox-labs/rt3-60mg.webp",
         "dosage": "60mg"
@@ -5586,24 +5587,24 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/rt3-40mg/",
-        "price": "£149.99",
-        "inStock": true,
+        "price": "£112.49",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/rt3-40mg.webp",
         "dosage": "40mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/rt3-20mg/",
-        "price": "£82.99",
-        "inStock": true,
+        "price": "£62.24",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/rt3-20mg.webp",
         "dosage": "20mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/rt3-10mg/",
-        "price": "£50.99",
-        "inStock": true,
+        "price": "£43.49",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/rt3-10mg.webp",
         "dosage": "10mg"
       },
@@ -5666,8 +5667,8 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/retatrutide-20mg-uk/",
-        "price": "£75.00",
-        "inStock": true,
+        "price": "£74.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/retatrutide-20mg.jpg",
         "dosage": "20mg"
       },
@@ -5682,8 +5683,8 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/retatrutide-pen-20mg-uk/",
-        "price": "£100.00",
-        "inStock": true,
+        "price": "£99.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/retatrutide-20mg-pen.png",
         "dosage": "20mg pen"
       },
@@ -5706,7 +5707,7 @@
       {
         "vendor": "Nova Peptide Lab",
         "url": "https://novapeptidelab.co.uk/product/retatrutide-research-peptide-uk/",
-        "price": "£120.00",
+        "price": "£80.00",
         "inStock": true,
         "image": "/images/products/nova-peptide-lab/retatrutide.webp",
         "dosage": "20mg"
@@ -5730,8 +5731,8 @@
       {
         "vendor": "North Peptides UK",
         "url": "https://www.northpeptidesuk.com/products/retatrutide/",
-        "price": "£44.00",
-        "inStock": true,
+        "price": "£49.00",
+        "inStock": false,
         "image": "/images/products/north-peptides-uk/retatrutide.webp",
         "dosage": "10mg"
       },
@@ -5762,7 +5763,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/retatrutide/",
-        "price": "£60.00",
+        "price": "£45.00",
         "inStock": true,
         "image": "/images/products/port-peptides/retatrutide.webp",
         "dosage": "20mg"
@@ -5770,7 +5771,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/retatrutide/",
-        "price": "£80.00",
+        "price": "£45.00",
         "inStock": true,
         "image": "/images/products/port-peptides/retatrutide.webp",
         "dosage": "30mg"
@@ -5778,7 +5779,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/retatrutide/",
-        "price": "£120.00",
+        "price": "£45.00",
         "inStock": true,
         "image": "/images/products/port-peptides/retatrutide.webp",
         "dosage": "60mg"
@@ -6011,7 +6012,7 @@
       {
         "vendor": "New Wave Peptides",
         "url": "https://newwavepeptides.co.uk/buy-peptide/peptides/cjc-1295-without-dac",
-        "price": "£24.50",
+        "price": "£38.50",
         "inStock": true,
         "dosage": "5mg"
       },
@@ -6048,16 +6049,16 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/cjc-1295-dac.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/cjc-1295-dac.webp",
         "dosage": "10mg"
       },
@@ -6071,7 +6072,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/cjc-1295",
-        "price": "£60.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "/images/products/my-peptides/cjc-1295.webp",
         "dosage": "3mg"
@@ -6094,7 +6095,7 @@
       {
         "vendor": "ThePeptideCode",
         "url": "https://thepeptidecode.co.uk/products/cjc-1295-ipamorelin-uk-research",
-        "price": "£44.99",
+        "price": "£61.17",
         "inStock": true,
         "image": "/images/products/the-peptide-code/cjc-1295-ipamorelin.jpg"
       },
@@ -6195,8 +6196,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/cjc-1295",
-        "price": "£25.99",
-        "inStock": true,
+        "price": "£24.99",
+        "inStock": false,
         "dosage": "5mg",
         "image": "/images/products/uk-peptide-lab/cjc-1295.webp"
       },
@@ -6258,7 +6259,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/cjc-1295-10mg/",
-        "price": "£48.00",
+        "price": "£20.99",
         "inStock": false,
         "image": "/images/products/claripep/cjc-1295.webp",
         "dosage": "10mg"
@@ -6266,7 +6267,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/cjc-1295-5mg/",
-        "price": "£30.00",
+        "price": "£13.99",
         "inStock": false,
         "image": "/images/products/claripep/cjc-1295.webp",
         "dosage": "5mg"
@@ -6290,8 +6291,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/cjc-1295-no-dac-5mg-vial/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£31.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/cjc-1295-no-dac-5mg.webp",
         "dosage": "5mg"
       },
@@ -6681,7 +6682,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/igf-1-lr3/",
-        "price": "£39.95",
+        "price": "£40.95",
         "inStock": true,
         "dosage": "1mg",
         "image": "/images/products/peptidesx/igf-1-lr3.webp"
@@ -6824,8 +6825,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/igf-1-lr3/",
-        "price": "£29.50",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/igf-1-lr3.webp",
         "dosage": "1mg"
       },
@@ -6849,7 +6850,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/igf1-lr3-1mg",
-        "price": "£30.00",
+        "price": "£47.20",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/igf-1-lr3-1mg.webp",
         "dosage": "1mg"
@@ -7223,15 +7224,15 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/tesamorelin-5mg/",
-        "price": "£64.95",
-        "inStock": true,
+        "price": "£39.90",
+        "inStock": false,
         "dosage": "5mg"
       },
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/tesamorelin-5mg/",
-        "price": "£44.95",
-        "inStock": true,
+        "price": "£39.90",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -7357,7 +7358,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/tesamorelin-10mg",
-        "price": "£49.99",
+        "price": "£39.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/tesamorelin.png"
@@ -7412,7 +7413,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/tesamorelin/",
-        "price": "£50.00",
+        "price": "£70.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/midshirelabs/Tesamorelin-10mg-.png"
@@ -7452,7 +7453,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/tesamorelin?format=vial&size=30mg",
-        "price": "£140.00",
+        "price": "£175.00",
         "inStock": true,
         "dosage": "30mg",
         "image": "/images/products/lab77-peptides/tesamorelin.webp"
@@ -7610,7 +7611,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/tesamorelin-10mg-research-peptide/",
-        "price": "£79.99",
+        "price": "£59.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/tesamorelin.webp",
         "dosage": "10mg"
@@ -7711,7 +7712,7 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/tesamorelin/",
-        "price": "£35.00",
+        "price": "£25.89",
         "inStock": true,
         "image": "/images/products/fat-pig-peptides/tesamorelin.webp"
       },
@@ -7734,7 +7735,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/tesamorelin",
-        "price": "£34.99",
+        "price": "£54.99",
         "inStock": true,
         "image": "/images/products/vialverse/tesamorelin.webp",
         "dosage": "10mg"
@@ -7782,7 +7783,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/tesamorelin-10mg",
-        "price": "£65.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/tesamorelin.webp",
         "dosage": "10mg"
@@ -7806,16 +7807,16 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/tesamorelin-10mg/",
-        "price": "£62.99",
-        "inStock": true,
+        "price": "£47.24",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/tesamorelin-10mg.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Everything Peptides",
-        "price": "£24.45",
+        "price": "£14.25",
         "url": "https://everythingpeptides.co.uk/products/tesamorelin",
-        "inStock": true,
+        "inStock": false,
         "dosage": "5mg",
         "image": "/images/products/everything-peptides/tesamorelin.png"
       },
@@ -7838,8 +7839,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/tesamorelin-pen/",
-        "price": "£160.00",
-        "inStock": true,
+        "price": "£110.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/tesamorelin-pen.webp",
         "dosage": "20mg"
       },
@@ -8363,7 +8364,7 @@
       {
         "vendor": "Phoenix BioLabs",
         "url": "https://phoenixbiolabs.net/shop/ipamorelin-5mg-sermorelin-5mg-free-bac-water-research-bundle/",
-        "price": "£49.99",
+        "price": "£48.99",
         "inStock": true,
         "image": "/images/products/phoenix-biolabs/ipamorelin-5mg-sermorelin-5mg-free-bac-water-research-bundle.webp",
         "dosage": "5mg + ipamorelin 5mg"
@@ -8634,8 +8635,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/mots-c-10mg/",
-        "price": "£44.90",
-        "inStock": true,
+        "price": "£24.95",
+        "inStock": false,
         "dosage": "40mg"
       },
       {
@@ -8703,16 +8704,16 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/mots-10/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/mots-c.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/mots-10/",
-        "price": "£59.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/mots-c.webp",
         "dosage": "40mg"
       },
@@ -8758,7 +8759,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/mots-c",
-        "price": "£100.00",
+        "price": "£87.50",
         "inStock": true,
         "dosage": "20mg",
         "image": "/images/products/my-peptides/mots-c.webp"
@@ -8922,7 +8923,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/motsc?format=vial&size=40mg",
-        "price": "£135.00",
+        "price": "£210.00",
         "inStock": true,
         "dosage": "40mg",
         "image": "/images/products/lab77-peptides/mots-c.webp"
@@ -9055,7 +9056,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/mots-c-10mg-research-peptide/",
-        "price": "£54.99",
+        "price": "£34.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/mots-c.webp",
         "dosage": "10mg"
@@ -9135,8 +9136,8 @@
       {
         "vendor": "SPX Labs",
         "url": "https://spxlabs.co.uk/product/mots-c-uk-10mg/",
-        "price": "£26.99",
-        "inStock": true,
+        "price": "£14.50",
+        "inStock": false,
         "image": "/images/products/spx-labs/mots-c.webp"
       },
       {
@@ -9308,8 +9309,8 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/mots-c-40mg/",
-        "price": "£48.99",
-        "inStock": true,
+        "price": "£36.74",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/mots-c-40mg.webp",
         "dosage": "40mg"
       },
@@ -9340,16 +9341,16 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/mots-c-pen/",
-        "price": "£140.00",
-        "inStock": true,
+        "price": "£120.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/mots-c-pen.webp",
         "dosage": "60mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/mots-c-10mg-vial/",
-        "price": "£26.99",
-        "inStock": true,
+        "price": "£24.29",
+        "inStock": false,
         "image": "/images/products/peptide-global/mots-c-10mg.webp",
         "dosage": "10mg"
       },
@@ -9444,7 +9445,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/mots-c/",
-        "price": "£45.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/port-peptides/mots-c.webp",
         "dosage": "20mg"
@@ -9452,7 +9453,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/mots-c/",
-        "price": "£75.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/port-peptides/mots-c.webp",
         "dosage": "40mg"
@@ -9540,7 +9541,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/mots-c/",
-        "price": "£24.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/genopept/mots-c.webp",
         "dosage": "10mg"
@@ -9743,8 +9744,8 @@
       {
         "vendor": "Biohack Peptides",
         "url": "https://biohackpeptides.co.uk/product/ss-31-50mg-3ml-bac-water/",
-        "price": "£64.99",
-        "inStock": true,
+        "price": "£100.00",
+        "inStock": false,
         "dosage": "50mg"
       },
       {
@@ -9766,16 +9767,16 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ss31-10mg-2/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ss-31.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ss31-10mg-2/",
-        "price": "£59.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ss-31.webp",
         "dosage": "50mg"
       },
@@ -9821,7 +9822,7 @@
       {
         "vendor": "ThePeptideCode",
         "url": "https://thepeptidecode.co.uk/products/ss-31-10mg",
-        "price": "£34.99",
+        "price": "£39.00",
         "inStock": true,
         "image": "/images/products/the-peptide-code/ss31-10mg.png"
       },
@@ -9866,7 +9867,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/ss31/",
-        "price": "£40.00",
+        "price": "£50.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/midshirelabs/SS-31-10mg1.png"
@@ -10070,8 +10071,8 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/ss-31/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£24.00",
+        "inStock": false,
         "image": "/images/products/fat-pig-peptides/ss-31.webp"
       },
       {
@@ -10497,8 +10498,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/ghk-cu-50mg/",
-        "price": "£39.95",
-        "inStock": true,
+        "price": "£29.95",
+        "inStock": false,
         "dosage": "100mg"
       },
       {
@@ -10574,24 +10575,24 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ghk-cu-50mg/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ghk-cu.webp",
         "dosage": "50mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ghk-cu-50mg/",
-        "price": "£44.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ghk-cu.webp",
         "dosage": "100mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ghk-cu-50mg/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ghk-cu.webp",
         "dosage": "1250mcg"
       },
@@ -10690,7 +10691,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/ghk-cu-50mg",
-        "price": "£18.99",
+        "price": "£15.99",
         "inStock": true,
         "dosage": "50mg",
         "image": "/images/products/peptify/ghk-cu.png"
@@ -10753,7 +10754,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/ghk-cu/",
-        "price": "£25.00",
+        "price": "£20.00",
         "inStock": true,
         "dosage": "50mg",
         "image": "/images/products/midshirelabs/GHK-CU-50MG.png"
@@ -10809,7 +10810,7 @@
       {
         "vendor": "Prime Peptides",
         "url": "https://www.prime-peptides.co.uk/product/ghk-cu/",
-        "price": "£59.99",
+        "price": "£24.99",
         "inStock": true,
         "image": "/images/products/prime-peptides/ghk-cu.webp"
       },
@@ -10847,7 +10848,7 @@
       {
         "vendor": "Trutide",
         "url": "https://trutide.co.uk/product/ghk-cu-100mg/",
-        "price": "£39.95",
+        "price": "£32.95",
         "inStock": true,
         "image": "/images/products/trutide/ghk-cu.webp",
         "dosage": "100mg"
@@ -11000,15 +11001,15 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/ghk-cu/",
-        "price": "£17.99",
-        "inStock": true,
+        "price": "£24.99",
+        "inStock": false,
         "dosage": "50mg",
         "image": "/images/products/mypep-biotech/ghk-cu.webp"
       },
       {
         "vendor": "LeoLab Peptides UK",
         "url": "https://leolab.co.uk/peptides/ghk-cu/",
-        "price": "£15.00",
+        "price": "£20.00",
         "inStock": true,
         "image": "/images/products/leolab/ghk-cu.webp"
       },
@@ -11092,7 +11093,7 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/ghk-cu/",
-        "price": "£26.99",
+        "price": "£23.75",
         "inStock": true,
         "image": "/images/products/fat-pig-peptides/ghk-cu.webp"
       },
@@ -11131,7 +11132,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/ghk-cu",
-        "price": "£15.00",
+        "price": "£19.99",
         "inStock": true,
         "image": "/images/products/vialverse/ghk-cu.webp",
         "dosage": "50mg"
@@ -11155,8 +11156,8 @@
       {
         "vendor": "Peptides UK 4U",
         "url": "https://peptidesuk4u.co.uk/product/ghk-cu-100mg",
-        "price": "£42.99",
-        "inStock": true,
+        "price": "£26.99",
+        "inStock": false,
         "image": "/images/products/peptides-uk-4u/ghk-cu.webp",
         "dosage": "100mg"
       },
@@ -11179,7 +11180,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/ghk-cu-50mg/",
-        "price": "£20.00",
+        "price": "£30.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/ghk-cu.webp",
         "dosage": "50mg"
@@ -11187,7 +11188,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/ghk-cu-100mg/",
-        "price": "£35.00",
+        "price": "£30.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/ghk-cu.webp",
         "dosage": "100mg"
@@ -11195,7 +11196,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/ghk-cu-100mg",
-        "price": "£24.99",
+        "price": "£34.99",
         "inStock": true,
         "image": "/images/products/ukpeptides/ghk-cu.webp",
         "dosage": "50mg"
@@ -11203,7 +11204,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/ghk-cu-100mg",
-        "price": "£24.99",
+        "price": "£34.99",
         "inStock": true,
         "image": "/images/products/ukpeptides/ghk-cu.webp",
         "dosage": "100mg"
@@ -11235,7 +11236,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/ghk-cu-50mg/",
-        "price": "£11.99",
+        "price": "£8.99",
         "inStock": false,
         "image": "/images/products/pyrox-labs/ghk-cu-50mg.webp",
         "dosage": "50mg"
@@ -11267,24 +11268,24 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ghk-cu-pen/",
-        "price": "£90.00",
-        "inStock": true,
+        "price": "£81.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/ghk-cu-pen.webp",
         "dosage": "100mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ghk-cu-50mg-vial/",
-        "price": "£26.99",
-        "inStock": true,
+        "price": "£24.29",
+        "inStock": false,
         "image": "/images/products/peptide-global/ghk-cu-50mg.webp",
         "dosage": "50mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ghk-cu-100mg-vial/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£35.99",
+        "inStock": false,
         "image": "/images/products/peptide-global/ghk-cu-100mg.webp",
         "dosage": "100mg"
       },
@@ -11370,8 +11371,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/ghk-cu/",
-        "price": "£14.50",
-        "inStock": true,
+        "price": "£18.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/ghk-cu.webp",
         "dosage": "50mg"
       },
@@ -11476,8 +11477,9 @@
       {
         "vendor": "Total Peptides",
         "url": "https://www.totalpeptides.uk/products/ghk-cu",
-        "price": "15.99",
-        "image": "/images/products/total-peptides/ghk-cu.webp"
+        "price": "£24.99",
+        "image": "/images/products/total-peptides/ghk-cu.webp",
+        "inStock": true
       },
       {
         "vendor": "Elite Peptides",
@@ -11502,7 +11504,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/ghk-cu/",
-        "price": "£22.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/genopept/ghk-cu.webp",
         "dosage": "50mg"
@@ -11691,8 +11693,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/kpv-5mg/",
-        "price": "£32.95",
-        "inStock": true,
+        "price": "£24.95",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -11750,8 +11752,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/kpv-10mg/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/kpv.webp",
         "dosage": "10mg"
       },
@@ -11803,7 +11805,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/kpv-10mg",
-        "price": "£24.99",
+        "price": "£22.39",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/kpv.png"
@@ -11953,8 +11955,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/kpv-10mg/",
-        "price": "£17.99",
-        "inStock": true,
+        "price": "£18.99",
+        "inStock": false,
         "dosage": "10mg",
         "image": "/images/products/mypep-biotech/kpv.webp"
       },
@@ -12024,7 +12026,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/kpv",
-        "price": "£22.00",
+        "price": "£24.99",
         "inStock": true,
         "image": "/images/products/vialverse/kpv.webp",
         "dosage": "10mg"
@@ -12193,7 +12195,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/kpv/",
-        "price": "£23.00",
+        "price": "£26.00",
         "inStock": true,
         "image": "/images/products/genopept/kpv.webp",
         "dosage": "5mg"
@@ -12344,8 +12346,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/thymosin-alpha-1-5mg/",
-        "price": "£34.95",
-        "inStock": true,
+        "price": "£19.95",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -12451,8 +12453,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/thymosin-alpha-1/",
-        "price": "£37.99",
-        "inStock": true,
+        "price": "£35.00",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/thymosin-alpha-1.webp",
         "dosage": "10mg"
       },
@@ -13030,8 +13032,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/epitalon-20mg/",
-        "price": "£30.00",
-        "inStock": true,
+        "price": "£28.99",
+        "inStock": false,
         "dosage": "20mg",
         "image": "/images/products/mypep-biotech/epitalon.webp"
       },
@@ -13093,8 +13095,8 @@
       {
         "vendor": "Phoenix BioLabs",
         "url": "https://phoenixbiolabs.net/shop/epitalon-50mg/",
-        "price": "£69.99",
-        "inStock": true,
+        "price": "£49.99",
+        "inStock": false,
         "image": "/images/products/phoenix-biolabs/epitalon-50mg.webp",
         "dosage": "50mg"
       },
@@ -13117,8 +13119,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/epithalon-10mg-vial/",
-        "price": "£22.99",
-        "inStock": true,
+        "price": "£20.69",
+        "inStock": false,
         "image": "/images/products/peptide-global/epitalon-10mg.webp",
         "dosage": "10mg"
       },
@@ -13509,7 +13511,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/semax-10mg",
-        "price": "£34.99",
+        "price": "£23.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/semax.png"
@@ -13627,7 +13629,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/semax/",
-        "price": "£21.99",
+        "price": "£27.95",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/peptidesx/semax.webp"
@@ -13715,8 +13717,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/semax/",
-        "price": "£18.99",
-        "inStock": true,
+        "price": "£27.99",
+        "inStock": false,
         "image": "/images/products/mypep-biotech/semax.webp"
       },
       {
@@ -13799,8 +13801,8 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/semax/",
-        "price": "£22.99",
-        "inStock": false,
+        "price": "£19.99",
+        "inStock": true,
         "image": "/images/products/fat-pig-peptides/semax.webp"
       },
       {
@@ -13814,7 +13816,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/semax",
-        "price": "£25.00",
+        "price": "£19.99",
         "inStock": true,
         "image": "/images/products/vialverse/semax.webp",
         "dosage": "10mg"
@@ -13854,7 +13856,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/semax-10mg/",
-        "price": "£24.99",
+        "price": "£18.74",
         "inStock": false,
         "image": "/images/products/pyrox-labs/semax-10mg.webp",
         "dosage": "10mg"
@@ -13886,24 +13888,24 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/semax-pen/",
-        "price": "£110.00",
-        "inStock": true,
+        "price": "£85.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/semax-pen.webp",
         "dosage": "20mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/semax-5mg-vial/",
-        "price": "£26.99",
-        "inStock": true,
+        "price": "£24.29",
+        "inStock": false,
         "image": "/images/products/peptide-global/semax-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/semax-10mg-vial/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£31.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/semax-10mg.webp",
         "dosage": "10mg"
       },
@@ -14016,8 +14018,9 @@
       {
         "vendor": "Total Peptides",
         "url": "https://www.totalpeptides.uk/products/semax",
-        "price": "11.99",
-        "image": "/images/products/total-peptides/semax.webp"
+        "price": "£17.99",
+        "image": "/images/products/total-peptides/semax.webp",
+        "inStock": false
       },
       {
         "vendor": "Omnichems",
@@ -14353,7 +14356,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/selank-10mg",
-        "price": "£24.99",
+        "price": "£23.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/selank.png"
@@ -14551,8 +14554,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/selank/",
-        "price": "£18.99",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/mypep-biotech/selank.webp"
       },
       {
@@ -14635,7 +14638,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/selank",
-        "price": "£23.00",
+        "price": "£19.99",
         "inStock": true,
         "image": "/images/products/vialverse/selank.webp",
         "dosage": "10mg"
@@ -14691,7 +14694,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/selank-10mg/",
-        "price": "£24.99",
+        "price": "£18.74",
         "inStock": false,
         "image": "/images/products/pyrox-labs/selank-10mg.webp",
         "dosage": "10mg"
@@ -14723,24 +14726,24 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/selank-pen/",
-        "price": "£110.00",
-        "inStock": true,
+        "price": "£85.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/selank-pen.webp",
         "dosage": "20mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/selank-5mg-vial/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£22.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/selank-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/selank-10mg-vial/",
-        "price": "£32.99",
-        "inStock": true,
+        "price": "£29.69",
+        "inStock": false,
         "image": "/images/products/peptide-global/selank-10mg.webp",
         "dosage": "10mg"
       },
@@ -15425,7 +15428,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/hgh-fragment-176-191/",
-        "price": "£20.00",
+        "price": "£26.00",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/midshirelabs/HGH-FRAGMENT-176-191.png"
@@ -15616,7 +15619,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/hexarelin/",
-        "price": "£40.00",
+        "price": "£15.00",
         "inStock": true,
         "dosage": "2mg",
         "image": "/images/products/midshirelabs/HEXARELIN.png"
@@ -15849,15 +15852,15 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/ipamorelin-5mg/",
-        "price": "£19.95",
-        "inStock": true,
+        "price": "£24.95",
+        "inStock": false,
         "dosage": "5mg"
       },
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/ipamorelin-5mg/",
-        "price": "£29.95",
-        "inStock": true,
+        "price": "£24.95",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -15908,8 +15911,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/ipamorelin-10mg/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ipamorelin.webp",
         "dosage": "10mg"
       },
@@ -15948,7 +15951,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/ipamorelin",
-        "price": "£60.00",
+        "price": "£40.00",
         "inStock": true,
         "dosage": "6mg",
         "image": "/images/products/my-peptides/ipamorelin.webp"
@@ -15993,7 +15996,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/ipamorelin-10mg",
-        "price": "£29.99",
+        "price": "£23.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/ipamorelin.png"
@@ -16048,7 +16051,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/ipamorelin/",
-        "price": "£45.00",
+        "price": "£25.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/midshirelabs/Ipamorelin-10mg-.png"
@@ -16229,8 +16232,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/ipamorelin/",
-        "price": "£19.99",
-        "inStock": true,
+        "price": "£24.99",
+        "inStock": false,
         "dosage": "10mg",
         "image": "/images/products/mypep-biotech/ipamorelin.webp"
       },
@@ -16313,14 +16316,14 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/ipamorelin-5mg-10mg/",
-        "price": "£19.99",
-        "inStock": true,
+        "price": "£15.99",
+        "inStock": false,
         "image": "/images/products/fat-pig-peptides/ipamorelin.webp"
       },
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/ipamorelin-10mg/",
-        "price": "£38.00",
+        "price": "£17.24",
         "inStock": false,
         "image": "/images/products/claripep/ipamorelin.webp",
         "dosage": "10mg"
@@ -16416,24 +16419,24 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ipamorelin-pen/",
-        "price": "£110.00",
-        "inStock": true,
+        "price": "£95.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/ipamorelin-pen.webp",
         "dosage": "20mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ipamorelin-5mg-vial/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£22.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/ipamorelin-5mg.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/ipamorelin-10mg-vial/",
-        "price": "£39.99",
-        "inStock": true,
+        "price": "£35.99",
+        "inStock": false,
         "image": "/images/products/peptide-global/ipamorelin-10mg.webp",
         "dosage": "10mg"
       },
@@ -16789,7 +16792,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/ghrp-6/",
-        "price": "£15.00",
+        "price": "£13.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/midshirelabs/GHRP-6.png"
@@ -16907,8 +16910,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/ghrp-6/",
-        "price": "£12.50",
-        "inStock": true,
+        "price": "£10.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/ghrp-6.webp",
         "dosage": "10mg"
       },
@@ -16947,7 +16950,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/ghrp-6/",
-        "price": "£12.00",
+        "price": "£19.00",
         "inStock": true,
         "image": "/images/products/genopept/ghrp-6.webp",
         "dosage": "5mg"
@@ -17155,8 +17158,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£19.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/pt-141-bremelanotide.webp",
         "dosage": "10mg"
       },
@@ -17187,7 +17190,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/pt-141",
-        "price": "£65.00",
+        "price": "£40.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/my-peptides/pt-141-bremelanotide.webp"
@@ -17421,7 +17424,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/pt-141",
-        "price": "£20.99",
+        "price": "£19.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/uk-peptide-lab/pt-141.webp"
@@ -17445,7 +17448,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/pt-141-10mg-research-peptide/",
-        "price": "£49.99",
+        "price": "£29.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/pt-141.webp",
         "dosage": "10mg"
@@ -17693,8 +17696,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/kisspeptin.webp",
         "dosage": "10mg"
       },
@@ -17739,7 +17742,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/kisspeptin/",
-        "price": "£30.00",
+        "price": "£27.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/midshirelabs/KISSPEPTIN.png"
@@ -17763,7 +17766,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/kisspeptin-10",
-        "price": "£34.99",
+        "price": "£24.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/uk-peptide-lab/kisspeptin-10.webp"
@@ -17873,8 +17876,8 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/kisspeptin-10-10mg/",
-        "price": "£36.99",
-        "inStock": true,
+        "price": "£27.74",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/kisspeptin-10-10mg.webp",
         "dosage": "10mg"
       },
@@ -17897,8 +17900,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/kisspeptin-10-5mg-vial/",
-        "price": "£27.99",
-        "inStock": true,
+        "price": "£25.19",
+        "inStock": false,
         "image": "/images/products/peptide-global/kisspeptin-10-5mg.webp",
         "dosage": "5mg"
       },
@@ -17978,7 +17981,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/kisspeptin-10/",
-        "price": "£25.00",
+        "price": "£30.00",
         "inStock": true,
         "image": "/images/products/genopept/kisspeptin-10.webp",
         "dosage": "5mg"
@@ -18479,7 +18482,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/bpc-157-tb500-blend-20mg",
-        "price": "£59.99",
+        "price": "£47.99",
         "inStock": true,
         "dosage": "20mg",
         "image": "/images/products/peptify/wolverine-stack-bpc157-tb500-blend.png"
@@ -18502,7 +18505,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/bpc157-tb500/",
-        "price": "£40.00",
+        "price": "£32.00",
         "inStock": true,
         "dosage": "10mg+10mg",
         "image": "/images/products/midshirelabs/BPC157-TB500-10mg-10mg-.png"
@@ -18518,7 +18521,7 @@
       {
         "vendor": "Trutide",
         "url": "https://trutide.co.uk/product/wolverine/",
-        "price": "£49.95",
+        "price": "£41.97",
         "inStock": true,
         "image": "/images/products/trutide/wolverine.webp",
         "dosage": "20mg"
@@ -18550,7 +18553,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/bpc-157-tb-500-10mg-research-blend/",
-        "price": "£69.99",
+        "price": "£49.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/wolverine-stack-bpc157-tb500-blend.webp",
         "dosage": "10mg"
@@ -18582,7 +18585,7 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/wolverine-peptide-blend/",
-        "price": "£44.99",
+        "price": "£35.09",
         "inStock": true,
         "image": "/images/products/fat-pig-peptides/wolverine-stack-bpc157-tb500-blend.webp"
       },
@@ -19154,7 +19157,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/dsip",
-        "price": "£13.99",
+        "price": "£13.95",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/uk-peptide-lab/dsip.webp"
@@ -19336,7 +19339,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/dsip-5mg",
-        "price": "£13.99",
+        "price": "£13.95",
         "inStock": true,
         "image": "/images/products/ukpeptides/dsip.webp",
         "dosage": "5mg"
@@ -19352,15 +19355,15 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/dsip-10mg/",
-        "price": "£25.32",
-        "inStock": true,
+        "price": "£18.99",
+        "inStock": false,
         "image": "/images/products/pyrox-labs/dsip-10mg.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/dsip-5mg/",
-        "price": "£15.99",
+        "price": "£11.99",
         "inStock": false,
         "image": "/images/products/pyrox-labs/dsip-5mg.webp",
         "dosage": "5mg"
@@ -19384,8 +19387,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/dsip-5mg-vial/",
-        "price": "£22.99",
-        "inStock": true,
+        "price": "£20.69",
+        "inStock": false,
         "image": "/images/products/peptide-global/dsip-5mg.webp",
         "dosage": "5mg"
       },
@@ -19643,8 +19646,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/oxytocin/",
-        "price": "£29.95",
-        "inStock": true,
+        "price": "£25.99",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/oxytocin.webp",
         "dosage": "10mg"
       },
@@ -19659,8 +19662,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/oxytocin/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/mypep-biotech/oxytocin.webp"
       },
       {
@@ -19938,7 +19941,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/glow-blend-70mg",
-        "price": "£55.99",
+        "price": "£40.00",
         "inStock": true,
         "dosage": "70mg",
         "image": "/images/products/peptify/glow.png"
@@ -19969,7 +19972,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/glow50/",
-        "price": "£30.00",
+        "price": "£45.00",
         "inStock": true,
         "dosage": "50mg",
         "image": "/images/products/midshirelabs/GLOW50.png"
@@ -20047,8 +20050,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/glow-blend-bpc-157-tb-500-ghk-cu/",
-        "price": "£46.99",
-        "inStock": true,
+        "price": "£41.99",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/glow-blend-bpc-157-tb-500-ghk-cu.webp",
         "dosage": "70mg"
       },
@@ -20063,7 +20066,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/glow-blend-70mg-ghk-cu-bpc-157-tb-500/",
-        "price": "£89.99",
+        "price": "£109.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/glow.webp",
         "dosage": "70mg"
@@ -20079,8 +20082,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/glow-70mg/",
-        "price": "£80.00",
-        "inStock": true,
+        "price": "£79.99",
+        "inStock": false,
         "dosage": "70mg",
         "image": "/images/products/mypep-biotech/glow.webp"
       },
@@ -20133,8 +20136,8 @@
       {
         "vendor": "PS Labs",
         "url": "https://pslabs.uk/products/glow-70mg",
-        "price": "£60.00",
-        "inStock": true,
+        "price": "£50.00",
+        "inStock": false,
         "image": "/images/products/ps-labs/glow.webp"
       },
       {
@@ -20234,7 +20237,7 @@
       {
         "vendor": "Pyrox Labs",
         "url": "https://pyroxlabs.co.uk/product/glow-70-blend-70mg/",
-        "price": "£49.99",
+        "price": "£37.49",
         "inStock": false,
         "image": "/images/products/pyrox-labs/glow-70-blend-70mg.webp",
         "dosage": "70mg"
@@ -20258,8 +20261,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/glow-peptide-pen/",
-        "price": "£140.00",
-        "inStock": true,
+        "price": "£126.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/glow.webp",
         "dosage": "140mg"
       },
@@ -20314,7 +20317,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/glow",
-        "price": "£53.99",
+        "price": "£59.99",
         "inStock": true,
         "dosage": "70mg",
         "image": "/images/products/uk-peptide-lab/glow-stack.webp"
@@ -20509,8 +20512,8 @@
       {
         "vendor": "Biohack Peptides",
         "url": "https://biohackpeptides.co.uk/product/klow-blend-peptide-80mg-3ml-bac-water/",
-        "price": "£69.99",
-        "inStock": true,
+        "price": "£100.00",
+        "inStock": false,
         "dosage": "80mg"
       },
       {
@@ -20556,7 +20559,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/klow-blend-80mg",
-        "price": "£79.99",
+        "price": "£63.99",
         "inStock": true,
         "dosage": "80mg",
         "image": "/images/products/peptify/klow.png"
@@ -20587,7 +20590,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/klow80/",
-        "price": "£75.00",
+        "price": "£55.00",
         "inStock": true,
         "dosage": "80mg",
         "image": "/images/products/midshirelabs/KLOW80-10mg-10mg-50mg-10mg.png"
@@ -20625,7 +20628,7 @@
       {
         "vendor": "Trutide",
         "url": "https://trutide.co.uk/product/klow-80mg/",
-        "price": "£64.95",
+        "price": "£53.97",
         "inStock": true,
         "image": "/images/products/trutide/klow.webp",
         "dosage": "80mg"
@@ -20728,8 +20731,8 @@
       {
         "vendor": "PS Labs",
         "url": "https://pslabs.uk/products/klow-80mg",
-        "price": "£70.00",
-        "inStock": true,
+        "price": "£60.00",
+        "inStock": false,
         "image": "/images/products/ps-labs/klow.webp"
       },
       {
@@ -20774,7 +20777,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/klow-80mg",
-        "price": "£90.00",
+        "price": "£85.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/klow.webp",
         "dosage": "80mg"
@@ -20798,7 +20801,7 @@
       {
         "vendor": "Phoenix BioLabs",
         "url": "https://phoenixbiolabs.net/shop/klow-blend-pen/",
-        "price": "£139.99",
+        "price": "£105.99",
         "inStock": true,
         "image": "/images/products/phoenix-biolabs/klow-blend-pen.webp",
         "dosage": "80mg"
@@ -20830,8 +20833,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/klow-pen/",
-        "price": "£160.00",
-        "inStock": true,
+        "price": "£144.00",
+        "inStock": false,
         "image": "/images/products/peptide-global/klow-pen.webp",
         "dosage": "160mg"
       },
@@ -20854,7 +20857,7 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/klow-80mg-pen/",
-        "price": "£70.00",
+        "price": "£69.99",
         "inStock": false,
         "image": "/images/products/na-peptides/klow-80mg-pen.png",
         "dosage": "80mg pen"
@@ -21076,7 +21079,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/mazdutide/",
-        "price": "£45.00",
+        "price": "£69.00",
         "inStock": true,
         "image": "/images/products/genopept/mazdutide.webp",
         "dosage": "5mg"
@@ -21269,8 +21272,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/snap-8/",
-        "price": "£19.95",
-        "inStock": true,
+        "price": "£17.00",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/snap-8.webp",
         "dosage": "10mg"
       },
@@ -21561,7 +21564,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/bac-water-10ml/",
-        "price": "£7.99",
+        "price": "£6.39",
         "inStock": true,
         "dosage": "10ml",
         "image": "/images/products/peptify/bacteriostatic-water.png"
@@ -21824,8 +21827,8 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/10ml-bacteriostatic-water",
-        "price": "£4.95",
-        "inStock": true,
+        "price": "£4.76",
+        "inStock": false,
         "image": "/images/products/uk-peptides-com/bacteriostatic-water-10ml.webp",
         "dosage": "10ml"
       },
@@ -21840,7 +21843,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/bac-water-3ml/",
-        "price": "£2.00",
+        "price": "£3.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/bacteriostatic-water.webp",
         "dosage": "3ml"
@@ -21848,7 +21851,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/bac-water-10ml/",
-        "price": "£5.00",
+        "price": "£3.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/bacteriostatic-water.webp",
         "dosage": "10ml"
@@ -21864,7 +21867,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/bacteriostatic-water-3ml",
-        "price": "£3.99",
+        "price": "£4.99",
         "inStock": true,
         "image": "/images/products/ukpeptides/bacteriostatic-water.webp",
         "dosage": "10ml"
@@ -21872,8 +21875,8 @@
       {
         "vendor": "Phoenix BioLabs",
         "url": "https://phoenixbiolabs.net/shop/bacteriostatic-sterile-water-10ml/",
-        "price": "£7.99",
-        "inStock": true,
+        "price": "£6.99",
+        "inStock": false,
         "image": "/images/products/phoenix-biolabs/bacteriostatic-sterile-water-10ml.webp",
         "dosage": "10ml"
       },
@@ -21930,16 +21933,16 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/bacteriostatic-water-10ml/",
-        "price": "£8.99",
-        "inStock": true,
+        "price": "£8.09",
+        "inStock": false,
         "image": "/images/products/peptide-global/bacteriostatic-water-10ml.webp",
         "dosage": "10ml"
       },
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/bacteriostatic-water-3ml/",
-        "price": "£5.99",
-        "inStock": true,
+        "price": "£5.39",
+        "inStock": false,
         "image": "/images/products/peptide-global/bacteriostatic-water-3ml.webp",
         "dosage": "3ml"
       },
@@ -22034,7 +22037,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/bacteriostatic-water/",
-        "price": "£8.00",
+        "price": "£3.50",
         "inStock": true,
         "image": "/images/products/port-peptides/bacteriostatic-water.webp",
         "dosage": "10ml"
@@ -22255,8 +22258,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/nad-100mg/",
-        "price": "£74.95",
-        "inStock": true,
+        "price": "£54.95",
+        "inStock": false,
         "dosage": "500mg"
       },
       {
@@ -22314,8 +22317,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/nad.webp",
         "dosage": "500mg"
       },
@@ -22346,7 +22349,7 @@
       {
         "vendor": "My Peptides",
         "url": "https://my-peptides.co.uk/products/nad-kit",
-        "price": "£118.00",
+        "price": "£88.50",
         "inStock": true,
         "dosage": "1000mg",
         "image": "/images/products/my-peptides/nad-plus.webp"
@@ -22383,7 +22386,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/nad-500mg",
-        "price": "£44.99",
+        "price": "£35.99",
         "inStock": true,
         "dosage": "500mg",
         "image": "/images/products/peptify/nad-plus.png"
@@ -22423,7 +22426,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/nad/",
-        "price": "£55.00",
+        "price": "£43.00",
         "inStock": true,
         "dosage": "1000mg",
         "image": "/images/products/midshirelabs/NAD-1000mg.png"
@@ -22501,7 +22504,7 @@
       {
         "vendor": "Trutide",
         "url": "https://trutide.co.uk/product/nad-1000mg/",
-        "price": "£99.95",
+        "price": "£84.95",
         "inStock": true,
         "image": "/images/products/trutide/nad-plus.webp",
         "dosage": "1000mg"
@@ -22573,7 +22576,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/nad-500mg-research-compound/",
-        "price": "£104.99",
+        "price": "£84.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/nad-plus.webp",
         "dosage": "500mg"
@@ -22755,7 +22758,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/nad-plus-1000mg/",
-        "price": "£80.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/nad-plus.webp",
         "dosage": "1000mg"
@@ -22858,8 +22861,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/nad/",
-        "price": "£34.50",
-        "inStock": true,
+        "price": "£24.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/nad-plus.webp",
         "dosage": "500mg"
       },
@@ -22951,7 +22954,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/nad-plus/",
-        "price": "£29.00",
+        "price": "£39.00",
         "inStock": true,
         "image": "/images/products/genopept/nad-plus.webp",
         "dosage": "100mg"
@@ -23422,15 +23425,15 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/cjc-ipa/",
-        "price": "£38.00",
-        "inStock": true,
+        "price": "£39.50",
+        "inStock": false,
         "image": "/images/products/alphamino/cjc-ipa.webp",
         "dosage": "2mg-5mg"
       },
       {
         "vendor": "Trutide",
         "url": "https://trutide.co.uk/product/cjc-1295-no-dac-ipamorelin-10mg/",
-        "price": "£39.95",
+        "price": "£34.95",
         "inStock": true,
         "image": "/images/products/trutide/cjc-1295-ipamorelin-blend.webp",
         "dosage": "10mg"
@@ -23486,7 +23489,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/cjc-1295-no-dac-ipamorelin-5mg-blend/",
-        "price": "£74.99",
+        "price": "£54.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/cjc-1295-ipamorelin-blend.webp",
         "dosage": "5mg"
@@ -23534,7 +23537,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/cjc-ipa-blend-10mg",
-        "price": "£50.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/cjc-1295-ipamorelin-blend.webp",
         "dosage": "10mg"
@@ -23615,7 +23618,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/cjc-1295-ipamorelin/",
-        "price": "£35.00",
+        "price": "£55.00",
         "inStock": true,
         "image": "/images/products/genopept/cjc-1295-ipamorelin.webp",
         "dosage": "10mg (5mg + 5mg)"
@@ -24199,7 +24202,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/pinealon/",
-        "price": "£50.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/04/PINEALON-20MG.png",
         "dosage": "20mg"
@@ -24223,8 +24226,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/pinealon-10mg-vial/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£22.49",
+        "inStock": false,
         "image": "/images/products/peptide-global/pinealon-10mg.webp",
         "dosage": "10mg"
       },
@@ -24338,8 +24341,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://kensingtonlabs.co.uk/product/dermorphin-5mg/",
-        "price": "£28.90",
-        "inStock": true,
+        "price": "£28.95",
+        "inStock": false,
         "dosage": "5mg"
       },
       {
@@ -24507,8 +24510,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£84.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/slu-pp-332-300mcg.webp",
         "dosage": "50mg"
       },
@@ -24633,24 +24636,24 @@
       {
         "vendor": "Omnichems",
         "url": "https://omnichems.co.uk/product/slu-pp-332/",
-        "price": "69.99",
-        "inStock": true,
+        "price": "£54.99",
+        "inStock": false,
         "image": "/images/products/omnichems/slu-pp-332.webp",
         "dosage": "2.5mg"
       },
       {
         "vendor": "Omnichems",
         "url": "https://omnichems.co.uk/product/slu-pp-332/",
-        "price": "89.99",
-        "inStock": true,
+        "price": "£54.99",
+        "inStock": false,
         "image": "/images/products/omnichems/slu-pp-332.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Omnichems",
         "url": "https://omnichems.co.uk/product/slu-pp-332/",
-        "price": "129.99",
-        "inStock": true,
+        "price": "£54.99",
+        "inStock": false,
         "image": "/images/products/omnichems/slu-pp-332.webp",
         "dosage": "20mg"
       },
@@ -24712,8 +24715,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£45.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/l-carnitine.png",
         "dosage": "50ml"
       },
@@ -24898,15 +24901,15 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/5-amino-1mq-10mg/",
-        "price": "£44.95",
-        "inStock": true,
+        "price": "£27.45",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/5-amino-1mq-10mg/",
-        "price": "£54.95",
-        "inStock": true,
+        "price": "£27.45",
+        "inStock": false,
         "dosage": "50mg"
       },
       {
@@ -24942,24 +24945,24 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/5-amino-1-mq-5mg/",
-        "price": "£19.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/5-amino-1mq.webp",
         "dosage": "5mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/5-amino-1-mq-5mg/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/5-amino-1mq.webp",
         "dosage": "10mg"
       },
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/product/5-amino-1-mq-5mg/",
-        "price": "£79.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/5-amino-1mq.webp",
         "dosage": "50mg"
       },
@@ -25114,7 +25117,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/5-amino-1mq",
-        "price": "£30.00",
+        "price": "£44.99",
         "inStock": true,
         "image": "/images/products/vialverse/5-amino-1mq.webp",
         "dosage": "10mg"
@@ -25146,7 +25149,7 @@
       {
         "vendor": "Phoenix BioLabs",
         "url": "https://phoenixbiolabs.net/shop/5-amino-1mq/",
-        "price": "£89.99",
+        "price": "£69.99",
         "inStock": false,
         "image": "/images/products/phoenix-biolabs/5-amino-1mq.webp",
         "dosage": "50mg capsules"
@@ -25370,8 +25373,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£24.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/ll37-5mg.webp",
         "dosage": "5mg"
       },
@@ -25481,7 +25484,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/ll-37/",
-        "price": "£39.00",
+        "price": "£59.00",
         "inStock": true,
         "image": "/images/products/genopept/ll-37.webp",
         "dosage": "5mg"
@@ -25826,8 +25829,8 @@
       {
         "vendor": "Proforma Peptides",
         "url": "https://www.proformapeptides.co.uk/collections/all-products/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£30.00",
+        "inStock": false,
         "image": "/images/products/proforma-peptides/vip-10mg.png",
         "dosage": "10mg"
       },
@@ -26000,8 +26003,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/aicar-100mg/",
-        "price": "£29.00",
-        "inStock": true,
+        "price": "£19.99",
+        "inStock": false,
         "dosage": "100mg",
         "image": "/images/products/mypep-biotech/aicar.webp"
       },
@@ -26040,7 +26043,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/aicar/",
-        "price": "£35.00",
+        "price": "£49.00",
         "inStock": true,
         "image": "/images/products/genopept/aicar.webp",
         "dosage": "50mg"
@@ -26096,15 +26099,15 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/adamax-5mg/",
-        "price": "£29.95",
-        "inStock": true,
+        "price": "£34.99",
+        "inStock": false,
         "dosage": "5mg"
       },
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/adamax-5mg/",
-        "price": "£49.99",
-        "inStock": true,
+        "price": "£34.99",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -26142,7 +26145,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/adamax/",
-        "price": "£50.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/06/ADAMAX.png",
         "dosage": "5mg"
@@ -26321,8 +26324,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/glutathione",
-        "price": "£38.99",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "dosage": "1500mg",
         "image": "/images/products/uk-peptide-lab/glutathione.webp"
       },
@@ -26344,8 +26347,8 @@
       {
         "vendor": "Zentra Peptides UK",
         "url": "https://zentra-peptides.com/product/glutathione/",
-        "price": "£38.99",
-        "inStock": true,
+        "price": "£34.99",
+        "inStock": false,
         "image": "/images/products/zentra-peptides/glutathione.webp",
         "dosage": "1500mg"
       },
@@ -26382,7 +26385,7 @@
       {
         "vendor": "VialVerse",
         "url": "https://vialverse.com/peptides/glutathione",
-        "price": "£44.00",
+        "price": "£34.99",
         "inStock": true,
         "image": "/images/products/vialverse/glutathione.webp",
         "dosage": "1500mg"
@@ -26822,7 +26825,7 @@
       {
         "vendor": "GenoPept",
         "url": "https://genopept.co.uk/product/ahk-cu/",
-        "price": "£30.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/genopept/ahk-cu.webp",
         "dosage": "50mg"
@@ -27015,8 +27018,8 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/cartalax/",
-        "price": "£50.00",
-        "inStock": true,
+        "price": "£40.00",
+        "inStock": false,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/04/CARTALAX-20MG.png",
         "dosage": "20mg"
       },
@@ -27459,7 +27462,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/pancragen/",
-        "price": "£40.00",
+        "price": "£30.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/09/Pancragen.png",
         "dosage": "10mg"
@@ -27531,7 +27534,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/testagen/",
-        "price": "£50.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/04/TESTAGEN-20MG1.png",
         "dosage": "20mg"
@@ -27608,7 +27611,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/vesugen/",
-        "price": "£40.00",
+        "price": "£38.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/09/Vesugen.png",
         "dosage": "20mg"
@@ -28143,8 +28146,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/acetic-acid-water-10ml/",
-        "price": "£9.99",
-        "inStock": true,
+        "price": "£8.99",
+        "inStock": false,
         "image": "/images/products/peptide-global/acetic-acid-10ml.webp",
         "dosage": "10ml"
       },
@@ -28159,7 +28162,7 @@
       {
         "vendor": "Port Peptides",
         "url": "https://portpeptides.co.uk/peptides/acetic-acid-06/",
-        "price": "£9.99",
+        "price": "£5.00",
         "inStock": true,
         "image": "/images/products/port-peptides/acetic-acid-06.webp",
         "dosage": "10ml"
@@ -28396,7 +28399,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/bpc-157-5mg/",
-        "price": "£24.00",
+        "price": "£10.49",
         "inStock": false,
         "image": "/images/products/claripep/bpc-157-5mg.webp",
         "dosage": "5mg"
@@ -28762,7 +28765,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/epithalon-10mg/",
-        "price": "£28.00",
+        "price": "£13.49",
         "inStock": false,
         "image": "/images/products/claripep/epitalon-10mg.webp",
         "dosage": "10mg"
@@ -28902,7 +28905,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/ghk-cu-50mg",
-        "price": "£26.99",
+        "price": "£21.59",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/ghk-cu-50mg.webp",
         "dosage": "50mg"
@@ -29010,7 +29013,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/ghrp-6-5mg",
-        "price": "£9.95",
+        "price": "£7.96",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/ghrp-6-5mg.webp",
         "dosage": "5mg"
@@ -29153,7 +29156,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/ipamorelin-2000mcg",
-        "price": "£9.95",
+        "price": "£7.96",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/ipamorelin-2mg.webp",
         "dosage": "2mg"
@@ -29223,7 +29226,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/ipamorelin-5mg/",
-        "price": "£24.00",
+        "price": "£11.24",
         "inStock": false,
         "image": "/images/products/claripep/ipamorelin-5mg.webp",
         "dosage": "5mg"
@@ -29324,8 +29327,8 @@
       {
         "vendor": "Pure Peptides UK",
         "url": "https://purepeptidesuk.com/product/kpv-5mg/",
-        "price": "£21.50",
-        "inStock": true,
+        "price": "£18.98",
+        "inStock": false,
         "image": "https://purepeptidesuk.com/wp-content/uploads/2025/04/kpv-5mg-front.png"
       }
     ],
@@ -29564,8 +29567,8 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/mot-c-10mg-20mg/",
-        "price": "£29.99",
-        "inStock": true,
+        "price": "£22.99",
+        "inStock": false,
         "image": "/images/products/fat-pig-peptides/mots-c-10mg.webp"
       }
     ],
@@ -29920,7 +29923,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/n-acetyl-semax-amidate/",
-        "price": "£25.00",
+        "price": "£24.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/09/NA-Semax.png",
         "dosage": "10mg"
@@ -30012,8 +30015,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -30050,8 +30053,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -30095,7 +30098,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/uk-tesamorelin-peptide",
-        "price": "£29.00",
+        "price": "£23.20",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/tesamorelin-2mg.webp",
         "dosage": "2mg"
@@ -30142,8 +30145,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/tesamorelin/",
-        "price": "£52.50",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/alphamino/tesamorelin.webp"
       }
     ],
@@ -30307,7 +30310,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/thymosin-beta-4-2mg-tb500",
-        "price": "£16.95",
+        "price": "£13.56",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/tb-500-2mg.webp",
         "dosage": "2mg"
@@ -30377,7 +30380,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/tb-500-5mg/",
-        "price": "£28.00",
+        "price": "£13.99",
         "inStock": false,
         "image": "/images/products/claripep/thymosin-beta-4-tb500-5mg.webp",
         "dosage": "5mg"
@@ -30385,7 +30388,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/tb500-peptide-5mg",
-        "price": "£33.00",
+        "price": "£26.40",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/tb-500-5mg.webp",
         "dosage": "5mg"
@@ -31425,8 +31428,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/nad-plus",
-        "price": "£49.99",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "dosage": "500mg",
         "image": "/images/products/uk-peptide-lab/nad.webp"
       },
@@ -31574,8 +31577,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/cjc-1295-with-dac-5mg/",
-        "price": "£34.95",
-        "inStock": true,
+        "price": "£29.95",
+        "inStock": false,
         "dosage": "5mg"
       },
       {
@@ -31613,7 +31616,7 @@
       {
         "vendor": "Prime Peptides",
         "url": "https://www.prime-peptides.co.uk/product/cjc-1295/",
-        "price": "£41.99",
+        "price": "£39.99",
         "inStock": true,
         "image": "/images/products/prime-peptides/cjc-1295-dac.webp"
       },
@@ -31636,7 +31639,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/cjc-1295-with-dac/",
-        "price": "£39.50",
+        "price": "£56.95",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/peptidesx/cjc-1295-with-dac-5mg.webp"
@@ -31668,7 +31671,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/cjc-1295-with-dac-5mg-research-peptide/",
-        "price": "£64.99",
+        "price": "£44.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/cjc-1295-with-dac.webp",
         "dosage": "5mg"
@@ -31814,8 +31817,8 @@
       {
         "vendor": "Kensington Labs UK",
         "url": "https://www.kensingtonlabs.co.uk/product/cjc-1295-without-dac-5mg/",
-        "price": "£44.95",
-        "inStock": true,
+        "price": "£29.95",
+        "inStock": false,
         "dosage": "10mg"
       },
       {
@@ -31899,7 +31902,7 @@
       {
         "vendor": "PeptidesX",
         "url": "https://www.peptidesx.uk/product/cjc-1295-no-dac/",
-        "price": "£25.95",
+        "price": "£36.95",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/peptidesx/cjc-1295-no-dac-5mg.webp"
@@ -31947,7 +31950,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/cjc-1295-no-dac-5mg-research-peptide/",
-        "price": "£59.99",
+        "price": "£39.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/cjc-1295-no-dac.webp",
         "dosage": "5mg"
@@ -31992,7 +31995,7 @@
       {
         "vendor": "Fat Pig Peptides",
         "url": "https://fatpigpeptides.co.uk/product/cjc-1295-without-dac/",
-        "price": "£24.99",
+        "price": "£23.99",
         "inStock": false,
         "image": "/images/products/fat-pig-peptides/cjc-1295-no-dac.webp"
       },
@@ -32015,7 +32018,7 @@
       {
         "vendor": "UK-Peptides.com",
         "url": "https://www.uk-peptides.com/cjc-1295-mod-grf",
-        "price": "£12.95",
+        "price": "£10.36",
         "inStock": true,
         "image": "/images/products/uk-peptides-com/cjc-1295-no-dac-2mg.webp",
         "dosage": "2mg"
@@ -32071,8 +32074,8 @@
       {
         "vendor": "Optimus Labs",
         "url": "https://optimuslabs.co.uk/product/cjc-1295-without-dac/",
-        "price": "£19.50",
-        "inStock": true,
+        "price": "£18.50",
+        "inStock": false,
         "image": "/images/products/optimus-labs/cjc-1295-no-dac.webp",
         "dosage": "5mg"
       },
@@ -32530,8 +32533,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -33341,8 +33344,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/tesamorelin/",
-        "price": "£52.50",
-        "inStock": true,
+        "price": "£20.00",
+        "inStock": false,
         "image": "/images/products/alphamino/tesamorelin.webp"
       }
     ],
@@ -33933,8 +33936,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -33971,8 +33974,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -35017,7 +35020,7 @@
       {
         "vendor": "Research Peptides UK",
         "url": "https://researchpeptide.co.uk/product/tesofensine-500mcg-60-capsules/",
-        "price": "£169.00",
+        "price": "£120.00",
         "inStock": true,
         "image": "/images/products/research-peptide-uk/tesofensine-500mcg-60-capsules.webp"
       }
@@ -35075,8 +35078,8 @@
       {
         "vendor": "Research Peptides UK",
         "url": "https://researchpeptide.co.uk/product/kpv/",
-        "price": "£25.00 – £120.00",
-        "inStock": true,
+        "price": "£15.00",
+        "inStock": false,
         "image": "/images/products/research-peptide-uk/kpv-10mg.webp"
       }
     ],
@@ -35133,8 +35136,8 @@
       {
         "vendor": "Research Peptides UK",
         "url": "https://researchpeptide.co.uk/product/tesamorelin-13mg-ipamorelin-3mg-16mg-blend/",
-        "price": "£100.00",
-        "inStock": true,
+        "price": "£35.00",
+        "inStock": false,
         "image": "/images/products/research-peptide-uk/tesamorelin-13mg-ipamorelin-3mg-16mg-blend.webp"
       },
       {
@@ -35573,8 +35576,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/tesamorelin/",
-        "price": "£52.50",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/alphamino/tesamorelin.webp"
       }
     ],
@@ -35637,8 +35640,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/ss-31/",
-        "price": "£28.00",
-        "inStock": true,
+        "price": "£26.50",
+        "inStock": false,
         "image": "/images/products/alphamino/ss-31.webp"
       }
     ],
@@ -35666,14 +35669,14 @@
       {
         "vendor": "Research Peptides UK",
         "url": "https://researchpeptide.co.uk/product/tesamorelin/",
-        "price": "£29.00 – £59.00",
+        "price": "£35.00",
         "inStock": true,
         "image": "/images/products/research-peptide-uk/tesamorelin.webp"
       },
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/tesamorelin",
-        "price": "£32.99",
+        "price": "£49.99",
         "inStock": true,
         "dosage": "5mg",
         "image": "/images/products/uk-peptide-lab/tesamorelin.webp"
@@ -36277,7 +36280,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/tb-500-10mg/",
-        "price": "£42.00",
+        "price": "£20.99",
         "inStock": false,
         "image": "/images/products/claripep/thymosin-beta-4-tb500-10mg.webp",
         "dosage": "10mg"
@@ -36511,8 +36514,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/bpc-157",
-        "price": "£16.95",
-        "inStock": true,
+        "price": "£15.99",
+        "inStock": false,
         "dosage": "5mg",
         "image": "/images/products/uk-peptide-lab/bpc-157.webp"
       },
@@ -37247,8 +37250,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/tesamorelin/",
-        "price": "£52.50",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/alphamino/tesamorelin.webp"
       }
     ],
@@ -37320,7 +37323,7 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/mots-c-40mg",
-        "price": "£69.99",
+        "price": "£59.99",
         "inStock": true,
         "dosage": "40mg",
         "image": "/images/products/uk-peptide-lab/mots-c.webp"
@@ -38585,7 +38588,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/fox04/",
-        "price": "£80.00",
+        "price": "£74.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/06/FOX04.png",
         "dosage": "10mg"
@@ -38721,7 +38724,7 @@
       {
         "vendor": "Claripep",
         "url": "https://claripep.co.uk/product/epithalon-50mg/",
-        "price": "£85.00",
+        "price": "£44.99",
         "inStock": false,
         "image": "/images/products/claripep/epithalon.webp",
         "dosage": "50mg"
@@ -38780,8 +38783,8 @@
       {
         "vendor": "Alphamino",
         "url": "https://alphamino.co.uk/shop/mt-ii-research-grade-peptide/",
-        "price": "£22.50",
-        "inStock": true,
+        "price": "£18.00",
+        "inStock": false,
         "image": "/images/products/alphamino/mt2.webp"
       }
     ]
@@ -38814,7 +38817,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/glp-3-rt-10mg",
-        "price": "£59.99",
+        "price": "£47.99",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/peptify/glp-3.png"
@@ -38894,7 +38897,7 @@
       {
         "vendor": "Peptify UK",
         "url": "https://www.peptifyuk.com/product/selank-semax-blend-20mg",
-        "price": "£44.99",
+        "price": "£35.99",
         "inStock": true,
         "dosage": "20mg",
         "image": "/images/products/peptify/selank-semax-blend.png"
@@ -38909,7 +38912,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/semax-selank/",
-        "price": "£45.00",
+        "price": "£40.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/04/Semax-Selank-Bundle.png",
         "dosage": "5mg+5mg"
@@ -38976,7 +38979,7 @@
       {
         "vendor": "Lab77 Peptides",
         "url": "https://lab77peptides.uk/peptides/cagrilintide?format=vial&size=10mg",
-        "price": "£94.00",
+        "price": "£129.00",
         "inStock": true,
         "dosage": "10mg",
         "image": "/images/products/lab77-peptides/cagrilintide.webp"
@@ -39000,7 +39003,7 @@
       {
         "vendor": "PeptideLabUK",
         "url": "https://peptidelabuk.co.uk/product/cagrilintide-5mg-research-peptide/",
-        "price": "£69.99",
+        "price": "£49.99",
         "inStock": true,
         "image": "/images/products/peptide-lab-uk/cagrilintide.webp",
         "dosage": "5mg"
@@ -39016,8 +39019,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/cagrilintide/",
-        "price": "£54.99",
-        "inStock": true,
+        "price": "£58.99",
+        "inStock": false,
         "dosage": "10mg",
         "image": "/images/products/mypep-biotech/cagrilintide.webp"
       },
@@ -39087,7 +39090,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/cagrilintide-10mg/",
-        "price": "£110.00",
+        "price": "£50.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/cagrilintide.webp",
         "dosage": "10mg"
@@ -39219,8 +39222,8 @@
       {
         "vendor": "MyPep Biotech",
         "url": "https://mypepbiotech.co.uk/product/liraglutide-10mg/",
-        "price": "£34.99",
-        "inStock": true,
+        "price": "£43.99",
+        "inStock": false,
         "dosage": "10mg",
         "image": "/images/products/mypep-biotech/liraglutide.webp"
       },
@@ -39266,8 +39269,8 @@
       {
         "vendor": "UK Peptide Lab",
         "url": "https://ukpeptidelab.co.uk/product/cjc-1295-ipamorelin",
-        "price": "£42.99",
-        "inStock": true,
+        "price": "£39.99",
+        "inStock": false,
         "dosage": "5+5mg",
         "image": "/images/products/uk-peptide-lab/cjc-1295-ipamorelin.webp"
       },
@@ -39326,7 +39329,7 @@
       {
         "vendor": "UKPeptides.org",
         "url": "https://ukpeptides.org/buy/cjc-1295-ipamorelin",
-        "price": "£36.99",
+        "price": "£42.99",
         "inStock": true,
         "image": "/images/products/ukpeptides/cjc-1295-ipamorelin.webp",
         "dosage": "5+5mg"
@@ -39460,8 +39463,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/cjc-1295-dac-2mg-vial/",
-        "price": "£32.99",
-        "inStock": true,
+        "price": "£29.69",
+        "inStock": false,
         "image": "/images/products/peptide-global/cjc-1295-dac-2mg.webp",
         "dosage": "2mg"
       },
@@ -39603,8 +39606,8 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/mt-1-10mg-pen/",
-        "price": "£30.00",
-        "inStock": true,
+        "price": "£29.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/melanotan-i-10mg-pen.jpg",
         "dosage": "10mg pen"
       },
@@ -39787,7 +39790,7 @@
       {
         "vendor": "JGPep+",
         "url": "https://jgpeptidesplus.com/product/bpc-157-plus-tb-500-blend-20mg",
-        "price": "£65.00",
+        "price": "£50.00",
         "inStock": true,
         "image": "/images/products/jgpeptidesplus/bpc-157-tb-500.webp",
         "dosage": "20mg"
@@ -39795,8 +39798,8 @@
       {
         "vendor": "Peptide Global",
         "url": "https://peptideglobal.co.uk/product/bpc-157-tb-500-pen/",
-        "price": "£125.00",
-        "inStock": true,
+        "price": "£112.50",
+        "inStock": false,
         "image": "/images/products/peptide-global/bpc-157-tb-500-pen.webp",
         "dosage": "40mg"
       },
@@ -39811,8 +39814,8 @@
       {
         "vendor": "N&A Peptides",
         "url": "https://www.na-peptides.co.uk/product/bpc-157-tb-500-30mg-pen/",
-        "price": "£100.00",
-        "inStock": true,
+        "price": "£99.99",
+        "inStock": false,
         "image": "/images/products/na-peptides/bpc-157-tb-500-30mg-pen.png",
         "dosage": "30mg pen"
       },
@@ -39858,8 +39861,9 @@
       {
         "vendor": "Total Peptides",
         "url": "https://www.totalpeptides.uk/products/wolverine",
-        "price": "24.99",
-        "image": "/images/products/total-peptides/bpc-157-tb-500.webp"
+        "price": "£32.99",
+        "image": "/images/products/total-peptides/bpc-157-tb-500.webp",
+        "inStock": false
       },
       {
         "vendor": "Elite Peptides",
@@ -39915,8 +39919,8 @@
       {
         "vendor": "PS Labs",
         "url": "https://pslabs.uk/products/eloralintide",
-        "price": "£70.00",
-        "inStock": true,
+        "price": "£60.00",
+        "inStock": false,
         "image": "/images/products/ps-labs/eloralintide.webp"
       },
       {
@@ -40091,7 +40095,7 @@
       {
         "vendor": "Midshire Labs",
         "url": "https://midshirelabs.co.uk/products/tesamorelin-ipamorelin/",
-        "price": "£80.00",
+        "price": "£65.00",
         "inStock": true,
         "image": "https://midshirelabs.co.uk/wp-content/uploads/2026/04/Tesamoreling-Ipamorelin.png",
         "dosage": "10mg+5mg"
