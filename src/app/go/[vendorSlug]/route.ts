@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import vendorsData from "@/data/vendors.json";
 import { logClick } from "@/lib/click-logger";
 import { detectBot, visitorId } from "@/lib/click-guard";
+import { clientIp } from "@/lib/client-ip";
 import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
 import { isVendorDead, bestAlternativeVendor } from "@/lib/vendor-alternative";
@@ -29,10 +30,7 @@ export async function GET(
     const bot = detectBot(request.headers);
     if (!bot.isBot) {
       const vid = visitorId(request.headers);
-      const ip =
-        request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-        request.headers.get("x-real-ip") ||
-        "0.0.0.0";
+      const ip = clientIp(request.headers);
       const verdict = await allowClickDurable({ visitor: vid, ip, vendorSlug });
       // A honeypot hit is a positive bot identification — permanent, header-proof.
       const banned = await isBlocklisted(vid, ip);

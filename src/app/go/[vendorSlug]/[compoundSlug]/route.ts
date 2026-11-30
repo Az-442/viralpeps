@@ -3,6 +3,7 @@ import compoundsData from "@/data/compounds.json";
 import vendorsData from "@/data/vendors.json";
 import { logClick } from "@/lib/click-logger";
 import { detectBot, visitorId } from "@/lib/click-guard";
+import { clientIp } from "@/lib/client-ip";
 import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
 import { isVendorDead, bestAlternativeForCompound } from "@/lib/vendor-alternative";
@@ -60,10 +61,7 @@ export async function GET(
     const bot = detectBot(request.headers);
     if (!bot.isBot) {
       const vid = visitorId(request.headers);
-      const ip =
-        request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-        request.headers.get("x-real-ip") ||
-        "0.0.0.0";
+      const ip = clientIp(request.headers);
       // Debounce per (visitor, vendor+compound): repeat clicks on the same
       // product collapse to one, and durable per-IP/global ceilings stop
       // scrapers across every serverless instance.

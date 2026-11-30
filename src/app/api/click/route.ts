@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { logClick } from "@/lib/click-logger";
 import { detectBot, visitorId } from "@/lib/click-guard";
+import { clientIp } from "@/lib/client-ip";
 import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
 
@@ -28,10 +29,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ ok: true, skipped: "bot" });
     }
 
-    const ip =
-      request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-      request.headers.get("x-real-ip") ||
-      "0.0.0.0";
+    const ip = clientIp(request.headers);
 
     // Durable rate limit — skip the write if the visitor/IP is over a ceiling.
     const vid = visitorId(request.headers);

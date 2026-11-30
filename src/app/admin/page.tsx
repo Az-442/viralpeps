@@ -201,13 +201,20 @@ export default async function AdminPage() {
     };
   });
 
-  const affiliateRequests: AffiliateRequest[] = await getAffiliateRequests();
+  const allAffiliateRequests: AffiliateRequest[] = await getAffiliateRequests();
 
   // slug → affiliate_joined_at, so the Join requests tab can show approved state.
   const affiliateApproved: Record<string, string | null> = {};
   for (const s of sellersResult.rows) {
     affiliateApproved[s.slug] = s.affiliate_joined_at ?? null;
   }
+
+  // Only surface requests that are still outstanding. A request whose supplier
+  // already has affiliate_joined_at set has been dealt with, so it must not be
+  // counted in the banner badge or listed in the tab.
+  const affiliateRequests: AffiliateRequest[] = allAffiliateRequests.filter(
+    (r) => !affiliateApproved[r.slug]
+  );
 
   // Pending profile reviews (score-affecting entity/payment claims awaiting approval).
   const reviewResult = await sql`

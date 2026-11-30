@@ -32,6 +32,7 @@
 
 import { createHash } from "crypto";
 import { sql } from "@vercel/postgres";
+import { clientIp } from "@/lib/client-ip";
 
 /** Honeypot URL. Deliberately plausible to a scraper, useless to a human. */
 export const HONEYPOT_PATH = "/go/hp-8f2c1a";
@@ -87,10 +88,7 @@ export async function recordTrapHit(headers: Headers, trapPath: string): Promise
   try {
     await ensureTrapSchema();
 
-    const ip =
-      headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-      headers.get("x-real-ip") ||
-      "";
+    const ip = clientIp(headers);
     const ua = headers.get("user-agent") || "";
     const referer = headers.get("referer") || "";
 
