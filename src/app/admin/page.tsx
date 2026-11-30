@@ -201,8 +201,6 @@ export default async function AdminPage() {
       commission: sl.commission_all ?? 0,
       commissionRate: s.commission_rate ?? 20,
       affiliateJoinedAt: s.affiliate_joined_at ?? null,
-      apiKey: s.api_key ?? null,
-      badgeToken: s.badge_token ?? null,
       createdAt: s.created_at ? new Date(s.created_at as any).toISOString() : null,
       entityType: (s.entity_type as string) ?? null,
       entityTypeVerified: (s.entity_type_verified as string) ?? null,

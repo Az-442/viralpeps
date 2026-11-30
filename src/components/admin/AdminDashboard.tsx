@@ -52,8 +52,6 @@ export interface SellerAccount {
   commission: number;
   commissionRate: number;
   affiliateJoinedAt: string | null;
-  apiKey: string | null;
-  badgeToken: string | null;
   createdAt: string | null;
   entityType: string | null;
   entityTypeVerified: string | null;
@@ -950,8 +948,6 @@ function SellerManagePanel({
       </div>
 
       <div style={{ fontSize: ".75rem", color: "#111827" }}>
-        <div>API key: <code style={{ fontSize: ".72rem" }}>{seller.apiKey || "—"}</code></div>
-        <div>Badge token: <code style={{ fontSize: ".72rem" }}>{seller.badgeToken || "—"}</code></div>
         <div>Registered: {seller.createdAt ? new Date(seller.createdAt).toLocaleString("en-GB") : "—"}</div>
       </div>
 
