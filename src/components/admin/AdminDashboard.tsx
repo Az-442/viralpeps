@@ -830,9 +830,34 @@ function SellerManagePanel({
     </button>
   );
 
+    // Automated-signal toggle. Writes to seller_profiles; the score only moves
+  // once scripts/apply-auto-checks.mjs copies it into vendors.json and pushes.
+  const autoBtn = (label: string, key: string) => (
+    <button
+      key={"auto-" + key}
+      disabled={busy !== null}
+      onClick={() => call("set-verified", { autoCheck: key, autoValue: true })}
+      title="Queue this signal, then run: node scripts/apply-auto-checks.mjs"
+      style={{
+        fontSize: ".74rem",
+        padding: "5px 11px",
+        borderRadius: 8,
+        cursor: busy ? "default" : "pointer",
+        fontWeight: 600,
+        opacity: busy && busy !== "set-verified" ? 0.5 : 1,
+        border: "1px solid #bbf7d0",
+        background: "#f0fdf4",
+        color: "#047857",
+      }}
+    >
+      {busy === "set-verified" ? "…" : label}
+    </button>
+  );
+
   const rowStyle: React.CSSProperties = { display: "flex", flexWrap: "wrap", gap: ".4rem", marginBottom: ".7rem" };
   const labelStyle: React.CSSProperties = { fontSize: ".7rem", fontWeight: 700, color: "#374151", textTransform: "uppercase", letterSpacing: ".04em", marginBottom: ".25rem" };
   const inputStyle: React.CSSProperties = { fontSize: ".8rem", padding: "5px 8px", border: "1px solid #d1d5db", borderRadius: 8, color: "#111827", background: "#fff" };
+
 
   return (
     <div style={{ display: "grid", gap: ".8rem", maxWidth: 980 }}>
@@ -908,6 +933,19 @@ function SellerManagePanel({
           {btn("Set Card", "set-verified", { extra: { paymentMethod: "card" } })}
           {btn("Set Bank", "set-verified", { extra: { paymentMethod: "bank" } })}
           {btn("Set Crypto", "set-verified", { extra: { paymentMethod: "crypto" } })}
+        </div>
+
+        {/* Automated signals — each worth points in getTrustScore(). Setting one
+            queues it in seller_profiles; scripts/apply-auto-checks.mjs writes it
+            into vendors.json and pushes, which is what actually moves the score. */}
+        <div style={{ ...labelStyle, marginTop: ".7rem" }}>Automated signals</div>
+        <div style={rowStyle}>
+          {autoBtn("Lab-Tested (COA) +25", "coa")}
+          {autoBtn("Contact +15", "contact")}
+          {autoBtn("Reviews +10", "reviews")}
+          {autoBtn("Compliant (RUO) +10", "ruo")}
+          {autoBtn("Shipping +10", "shipping")}
+          {autoBtn("Domain +15", "domain")}
         </div>
       </div>
 

@@ -138,6 +138,49 @@ export async function POST(request: NextRequest) {
       case "set-verified": {
         const entityType = (body as Record<string, unknown>).entityType;
         const paymentMethod = (body as Record<string, unknown>).paymentMethod;
+        const autoCheck = (body as Record<string, unknown>).autoCheck; // "coa"|"contact"|"reviews"|"ruo"|"shipping"|"domain"
+        const autoValue = (body as Record<string, unknown>).autoValue;
+
+        // Automated score signals (Lab-Tested / Contact / Reviews / Compliant /
+        // Shipping / Domain) do NOT live in Postgres — getTrustScore() is a SYNC
+        // function that reads src/data/vendors.json, called from ~10 sites
+        // including client components. So an override here is queued into
+        // sellers, and `scripts/apply-auto-checks.mjs` writes it into
+        // vendors.json + commits + pushes (same shape as the entity flow).
+        if (typeof autoCheck === "string") {
+          const ALLOWED = new Set(["coa", "contact", "reviews", "ruo", "shipping", "domain"]);
+          if (!ALLOWED.has(autoCheck)) return bad("unknown autoCheck key");
+          const val = autoValue === true;
+          const existsA = await sql`SELECT 1 FROM seller_profiles WHERE seller_slug = ${slug}`;
+          if ((existsA.rowCount ?? 0) === 0) {
+            await sql`INSERT INTO seller_profiles (seller_slug) VALUES (${slug})`;
+          }
+          // seller_profiles already carries a dedicated column per signal.
+          // contact has no boolean column — it is proven by a contact_email or
+          // contact_phone being present, so it writes those instead.
+          switch (autoCheck) {
+            case "coa":
+              await sql`UPDATE seller_profiles SET coa_verified = ${val}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+            case "reviews":
+              await sql`UPDATE seller_profiles SET reviews_verified = ${val}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+            case "ruo":
+              await sql`UPDATE seller_profiles SET ruo_statement = ${val ? "verified by owner" : null}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+            case "shipping":
+              await sql`UPDATE seller_profiles SET shipping_info = ${val ? "verified by owner" : null}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+            case "domain":
+              await sql`UPDATE seller_profiles SET domain_verified = ${val}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+            case "contact":
+              await sql`UPDATE seller_profiles SET contact_email = ${val ? "verified by owner" : null}, updated_at = now() WHERE seller_slug = ${slug}`;
+              break;
+          }
+          return NextResponse.json({ ok: true, queued: { [autoCheck]: val } });
+        }
+
         const exists = await sql`SELECT 1 FROM seller_profiles WHERE seller_slug = ${slug}`;
         if ((exists.rowCount ?? 0) === 0) {
           await sql`INSERT INTO seller_profiles (seller_slug) VALUES (${slug})`;
