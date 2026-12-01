@@ -2491,6 +2491,30 @@ export const guides: ResearchArticle[] = [
     minutes: 11,
     tags: ["adamax", "price-comparison", "cost-per-mg", "uk", "coa", "research-hub"],
   },
+
+  {
+    title: "VIP Research Guide: The Two-Minute Problem",
+    desc: "Vasoactive intestinal peptide: 28 residues, C-terminal amide, a two-minute half-life. Two UK vendors publish the wrong formula and the biggest trial failed.",
+    category: "Guide",
+    section: "research-hub",
+    compound: "VIP",
+    slug: "vip-research-guide",
+    image: "vip-research-guide",
+    minutes: 13,
+    tags: ["vip", "vasoactive-intestinal-peptide", "aviptadil", "vpac1", "vpac2", "circadian", "research-hub", "peptide-research"],
+  },
+
+  {
+    title: "VIP UK Price Per mg: Two Bands, One Trap",
+    desc: "16 UK VIP listings, £2.90 to £11.00 per milligram. Why the 5 mg band costs 78% more per mg than the 10 mg band, and the formula two UK suppliers get wrong.",
+    category: "Guide",
+    section: "research-hub",
+    compound: "VIP",
+    slug: "vip-uk-price-guide",
+    image: "vip-uk-price-guide",
+    minutes: 11,
+    tags: ["vip", "price-per-mg", "uk", "sourcing", "suppliers", "certificate-of-analysis", "cost-per-milligram", "research-hub", "buy"],
+  },
 ];
 
 export const compoundList: string[] = [
