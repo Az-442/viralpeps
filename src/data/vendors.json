@@ -6027,7 +6027,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:04.905Z"
-    }
+    },
+    "logo": "/images/vendors/elevr.png"
   },
   {
     "id": "corex-vitality",
@@ -6071,7 +6072,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:07.202Z"
-    }
+    },
+    "logo": "/images/vendors/corex-vitality.png"
   },
   {
     "id": "nextcell-peptides",
@@ -6114,7 +6116,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:15.183Z"
-    }
+    },
+    "logo": "/images/vendors/nextcell-peptides.png"
   },
   {
     "id": "union-biolabs",
@@ -6157,7 +6160,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:17.677Z"
-    }
+    },
+    "logo": "/images/vendors/union-biolabs.png"
   },
   {
     "id": "apex-pharma-labs",
@@ -6200,7 +6204,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:18.667Z"
-    }
+    },
+    "logo": "/images/vendors/apex-pharma-labs.png"
   },
   {
     "id": "nel-peptides",
@@ -6243,7 +6248,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:21.767Z"
-    }
+    },
+    "logo": "/images/vendors/nel-peptides.png"
   },
   {
     "id": "novaryn-labs",
@@ -6287,7 +6293,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:32.391Z"
-    }
+    },
+    "logo": "/images/vendors/novaryn-labs.png"
   },
   {
     "id": "lynx-peptides",
@@ -6330,7 +6337,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:33.521Z"
-    }
+    },
+    "logo": "/images/vendors/lynx-peptides.png"
   },
   {
     "id": "synthetix-research",
@@ -6373,6 +6381,7 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-01T17:28:35.490Z"
-    }
+    },
+    "logo": "/images/vendors/synthetix-research.png"
   }
 ]
