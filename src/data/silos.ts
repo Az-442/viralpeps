@@ -49,6 +49,11 @@ import {
 import { HMG_SPOKES, getHmgStats, type HmgStats } from "@/data/hmg-silo";
 import { MT2_SPOKES, getMt2Stats, type Mt2Stats } from "@/data/melanotan-ii-silo";
 import { GLOW_SPOKES, getGlowStats, type GlowStats } from "@/data/glow-silo";
+import {
+  FRAG_SPOKES,
+  getFragStats,
+  type FragStats,
+} from "@/data/fragment-176-191-silo";
 
 /**
  * Silo registry — the SINGLE list of which compounds have a live silo.
@@ -307,6 +312,14 @@ export const SILOS: Silo[] = [
     spokes: GLOW_SPOKES as unknown as SiloSpoke[],
     getStats: () => getGlowStats() as unknown as SiloStats,
   },
+  {
+    compoundSlug: "fragment-176-191",
+    name: "Fragment 176-191",
+    blurb:
+      "Fragment 176-191 (HGH fragment 176-191) buying guides — verified UK suppliers, lowest price per mg, full price comparison, COA and batch-traceability checks and TrustScore rankings.",
+    spokes: FRAG_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getFragStats() as unknown as SiloStats,
+  },
 ];
 
 /** Every spoke slug across every silo — for generateStaticParams + sitemap. */
@@ -334,3 +347,4 @@ export type { OxStats };
 export type { HmgStats };
 export type { Mt2Stats };
 export type { GlowStats };
+export type { FragStats };
