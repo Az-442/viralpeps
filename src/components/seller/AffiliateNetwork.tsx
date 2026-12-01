@@ -43,7 +43,7 @@ export default function AffiliateNetwork(props: {
   const [copied, setCopied] = useState(false);
 
   const connected = props.connection?.connected;
-  const pluginUrl = "/downloads/viralpeps-affiliate-1.0.3.zip";
+  const pluginUrl = "/downloads/viralpeps-affiliate-1.0.4.zip";
 
   async function generateCode() {
     setBusy(true);
@@ -203,7 +203,7 @@ export default function AffiliateNetwork(props: {
                   className="mt-1 inline-block text-blue-700 hover:underline"
                   download
                 >
-                  viralpeps-affiliate-1.0.3.zip
+                  viralpeps-affiliate-1.0.4.zip
                 </a>
                 <p className="mt-1 text-xs text-gray-500">
                   Upload it as-is &mdash; no configuration or file editing needed.

@@ -58,7 +58,7 @@ class VP_Affiliate_Reporter {
 			'items'       => $this->items( $order ),
 			'shipping'    => $this->money( $order->get_shipping_total() ),
 			'discount'    => $this->money( $order->get_discount_total() ),
-			'refunded'    => $this->money( $order->get_total_refunded() ),
+			'refunded_amount' => $this->money( $order->get_total_refunded() ),
 			'test'        => false,
 		);
 

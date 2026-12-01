@@ -33,6 +33,13 @@ class VP_Affiliate_Tracker {
 		// Capture as early as possible so a cached page still records the hit.
 		add_action( 'init', array( $this, 'maybe_capture_click' ), 1 );
 
+		// Full-page caches (WP Engine, Kinsta, Cloudflare APO, LiteSpeed,
+		// Hostinger) serve stored HTML and never run PHP, so init above does
+		// not fire on the landing request. This inline fallback sets the same
+		// first-party cookie from the browser. httponly is false precisely so
+		// both paths can share one cookie.
+		add_action( 'wp_footer', array( $this, 'print_cookie_fallback' ), 99 );
+
 		// Persist the click id onto the order.
 		add_action( 'woocommerce_checkout_create_order', array( $this, 'stamp_order' ), 10, 2 );
 		add_action( 'woocommerce_store_api_checkout_order_processed', array( $this, 'stamp_order_blocks' ), 10, 1 );
@@ -56,6 +63,11 @@ class VP_Affiliate_Tracker {
 		add_action( 'woocommerce_order_status_failed', array( $this, 'on_order_failed' ), 10, 1 );
 		add_action( 'woocommerce_order_status_refunded', array( $this, 'on_order_refunded' ), 10, 1 );
 		add_action( 'woocommerce_order_status_cancelled', array( $this, 'on_order_cancelled' ), 10, 1 );
+
+		// A partial refund does NOT move the order status — it stays completed
+		// while the refunded total grows. Without this hook the network would
+		// keep paying commission on the full amount.
+		add_action( 'woocommerce_order_partially_refunded', array( $this, 'on_order_partially_refunded' ), 10, 2 );
 	}
 
 	/**
@@ -114,6 +126,38 @@ class VP_Affiliate_Tracker {
 	public function has_live_cookie() {
 		$name = VP_Affiliate_Plugin::COOKIE_NAME;
 		return ! empty( $_COOKIE[ $name ] );
+	}
+
+	/**
+	 * Browser-side cookie fallback for full-page cached requests.
+	 *
+	 * PHP never runs when the supplier's host serves HTML from cache, so the
+	 * click would be lost at the very first hop. This reads the same query
+	 * param in the browser and writes the identical cookie. First click still
+	 * wins: an existing cookie is never overwritten.
+	 */
+	public function print_cookie_fallback() {
+		$param  = VP_Affiliate_Plugin::TRACKING_PARAM;
+		$name   = VP_Affiliate_Plugin::COOKIE_NAME;
+		$days   = (int) VP_Affiliate_Plugin::COOKIE_DAYS;
+		$path   = COOKIEPATH ? COOKIEPATH : '/';
+		$domain = COOKIE_DOMAIN ? COOKIE_DOMAIN : '';
+		$secure = is_ssl() ? ';secure' : '';
+		?>
+<script>
+(function(){
+try{
+var p=new URLSearchParams(window.location.search).get(<?php echo wp_json_encode( $param ); ?>);
+if(!p)return;
+p=p.replace(/[^a-zA-Z0-9_-]/g,'');
+if(!p||p.length>64)return;
+if(document.cookie.indexOf(<?php echo wp_json_encode( $name . '=' ); ?>)!==-1)return;
+var e=new Date();e.setTime(e.getTime()+ <?php echo (int) $days; ?> *864e5);
+document.cookie=<?php echo wp_json_encode( $name ); ?>+'='+p+';expires='+e.toUTCString()+';path=<?php echo esc_js( $path ); ?><?php echo $domain ? ';domain=' . esc_js( $domain ) : ''; ?>;samesite=lax<?php echo $secure; ?>';
+}catch(e){}
+})();
+</script>
+		<?php
 	}
 
 	/**
@@ -274,6 +318,49 @@ class VP_Affiliate_Tracker {
 	 */
 	public function on_order_cancelled( $order_id ) {
 		$this->report_order( $order_id, 'cancelled' );
+	}
+
+	/**
+	 * Partial refund. The order stays in its current status (usually
+	 * completed) while the refunded total increases, so the usual
+	 * same-status guard would suppress the report. Refunds never earn
+	 * commission, so this bypasses that guard and re-reports the order
+	 * with its updated refunded_amount.
+	 *
+	 * @param int $order_id  Order id.
+	 * @param int $refund_id Refund id (unused).
+	 */
+	public function on_order_partially_refunded( $order_id, $refund_id = 0 ) {
+		$order = wc_get_order( $order_id );
+		if ( ! $order instanceof WC_Order ) {
+			return;
+		}
+		if ( ! $order->get_meta( '_vp_click_id' ) ) {
+			return;
+		}
+
+		// Report under the order's CURRENT status so the network recomputes
+		// commission against the new refunded total. It holds the original
+		// base, so this cannot resurrect a written-off order.
+		$status = $order->get_status();
+		$map    = array(
+			'pending'    => 'pending',
+			'on-hold'    => 'pending',
+			'failed'     => 'failed',
+			'processing' => 'completed',
+			'completed'  => 'completed',
+		);
+		$report = isset( $map[ $status ] ) ? $map[ $status ] : 'completed';
+
+		$result = $this->plugin->reporter->report_order( $order, $report );
+
+		if ( ! empty( $result['ok'] ) ) {
+			$order->update_meta_data( '_vp_reported_at', gmdate( 'c' ) );
+			$order->save();
+			$this->plugin->log( 'partial refund reported #' . $order_id . ' refunded=' . $order->get_total_refunded() );
+		} else {
+			$this->plugin->log( 'partial refund report failed #' . $order_id . ': ' . ( isset( $result['error'] ) ? $result['error'] : 'unknown' ) );
+		}
 	}
 
 	/**

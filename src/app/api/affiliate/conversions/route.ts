@@ -73,23 +73,27 @@ export async function POST(request: NextRequest) {
     }
 
     const tokenHash = hashToken(token);
-    const sellerQ = await sql`
+    // Direct indexed lookup first. The previous full-table scan read every
+    // seller's hash into memory on every request — fine at 2 sellers, a real
+    // cost at 100+. hashToken is a plain SHA-256, so the hash column is an
+    // exact match, not a candidate set.
+    const directQ = await sql`
       SELECT slug, name, commission_rate, postback_token_hash, active
-      FROM sellers
-      WHERE postback_token_hash IS NOT NULL
+      FROM sellers WHERE postback_token_hash = ${tokenHash}
     `;
-    const seller = sellerQ.rows.find(
-      (r) => r.postback_token_hash && tokenMatches(token, String(r.postback_token_hash))
-    );
-    // Belt and braces: the query above cannot use the hash index, so also try
-    // a direct lookup. Cheap, and it keeps the constant-time path honest.
-    const direct = seller
-      ? null
-      : (
-          await sql`SELECT slug, name, commission_rate, postback_token_hash, active
-                    FROM sellers WHERE postback_token_hash = ${tokenHash}`
-        ).rows[0];
-    const who = seller ?? direct;
+    let who: Record<string, unknown> | null = directQ.rows[0] ?? null;
+
+    // Fallback for any hash written with different casing/encoding before
+    // this change. Bounded to sellers that actually have a token.
+    if (!who) {
+      const scanQ = await sql`
+        SELECT slug, name, commission_rate, postback_token_hash, active
+        FROM sellers WHERE postback_token_hash IS NOT NULL
+      `;
+      who = scanQ.rows.find(
+        (r) => r.postback_token_hash && tokenMatches(token, String(r.postback_token_hash))
+      ) ?? null;
+    }
 
     if (!who) {
       return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
