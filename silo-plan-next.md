@@ -107,7 +107,22 @@ best-melanotan-ii-peptide}`.
   `melanotan 2 peptide pen uk`, `melanotan 2 vs 1` / `vs pt 141`,
   `where to buy melanotan 2 nasal spray uk`), each documented in the file header.
 
-**Next in queue: `fragment-176-191`** (Tier 2 — next unregistered after melanotan-ii).
+## ✅ DONE — FRAGMENT 176-191 SILO (commit `9c9e0add`, 1 Dec 2026)
+
+**Slug:** `fragment-176-191` (compound slug as registered in `compounds.json`; 18 live sources).
+- Data layer: `src/data/fragment-176-191-silo.ts` (FRAG_SPOKES, getFragRows/getFragStats, sort helpers).
+- Content: `src/data/fragment-176-191-spokes.ts` — 6 spokes, 1,630–1,969 words of body copy each.
+- Registered in `src/data/silos.ts`; hub tile on `/compounds/fragment-176-191`; spokes in sitemap.
+- Spokes: `where-to-buy-fragment-176-191-uk`, `cheapest-fragment-176-191-uk`,
+  `fragment-176-191-price-comparison-uk`, `buy-fragment-176-191-online-uk`,
+  `fragment-176-191-uk-supplier`, `best-fragment-176-191-peptide`.
+- All 6 curl 200 live; hub tile renders. No modifier substitutions required.
+
+**Next in queue: `thymosin-alpha-1`** (Tier 2 — next unregistered after fragment-176-191).
+
+---
+
+**Next in queue (superseded): `fragment-176-191`** (Tier 2 — next unregistered after melanotan-ii).
 
 ---
 
