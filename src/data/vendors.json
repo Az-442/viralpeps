@@ -5985,5 +5985,394 @@
       },
       "checkedAt": "2026-11-16T17:42:35.065Z"
     }
+  },
+  {
+    "id": "elevr",
+    "name": "Elevr",
+    "slug": "elevr",
+    "website": "https://www.elevr.co",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier operating a pen-first catalogue, with GLP-1 compounds supplied in pre-filled pen format rather than vials. Product pages carry batch-linked analytical data and a research-use-only statement, and the site publishes an independent review profile. Checkout accepts card payment.",
+    "highlights": [
+      "Pen-format GLP-1 catalogue",
+      "Batch-linked analytical data",
+      "Research-use-only statement published",
+      "Independent review profile linked",
+      "Card payment accepted"
+    ],
+    "shipping": [
+      "UK (tracked dispatch)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "info@elevr.co",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": true,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "laboratory research",
+        "reviews": "trustpilot",
+        "shipping": "tracking",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:04.905Z"
+    }
+  },
+  {
+    "id": "corex-vitality",
+    "name": "Corex Vitality",
+    "slug": "corex-vitality",
+    "website": "https://corexvitality.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier with a catalogue built around GLP-1 metabolic compounds supplied in pen format. Free Tracked 24 delivery applies to all pens, with other orders free over £50. Batch certificates of analysis are published, and the site carries a research-use-only disclaimer throughout. Bank transfer is offered at checkout.",
+    "highlights": [
+      "Pen-format GLP-1 focus",
+      "Free Tracked 24 on all pens",
+      "Free delivery over £50 on other orders",
+      "Batch COA published",
+      "Research-use-only disclaimer"
+    ],
+    "shipping": [
+      "UK (Tracked 24; free on pens, free over £50 otherwise)"
+    ],
+    "payment": [
+      "Card",
+      "Bank transfer"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "info@corexvitality.com",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "coa",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:07.202Z"
+    }
+  },
+  {
+    "id": "nextcell-peptides",
+    "name": "NextCell Peptides",
+    "slug": "nextcell-peptides",
+    "website": "https://www.nextcellpeptides.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "European research peptide supplier shipping into the UK, with a catalogue covering metabolic, growth hormone and cosmetic research compounds. Every order is dispatched tracked, and the site publishes certificates of analysis alongside product listings. Positioned on EU-based fulfilment rather than UK domestic stock.",
+    "highlights": [
+      "EU-based fulfilment shipping to UK",
+      "Tracked shipping on every order",
+      "Certificates of analysis published",
+      "Research-use-only statement",
+      "Metabolic and cosmetic peptide range"
+    ],
+    "shipping": [
+      "UK and EU (tracked on every order)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": false,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:15.183Z"
+    }
+  },
+  {
+    "id": "union-biolabs",
+    "name": "Union Biolabs",
+    "slug": "union-biolabs",
+    "website": "https://unionbiolabs.net",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Research peptide supplier with an HPLC-tested catalogue and free delivery on orders over £50. Analytical documentation is published against batches, and the site carries a research-use-only statement on product pages. Dispatch is tracked.",
+    "highlights": [
+      "HPLC-tested compounds",
+      "Free delivery over £50",
+      "Batch analytical documentation",
+      "Tracked dispatch",
+      "Research-use-only statement"
+    ],
+    "shipping": [
+      "UK (tracked; free over £50)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:17.677Z"
+    }
+  },
+  {
+    "id": "apex-pharma-labs",
+    "name": "Apex Pharma Labs",
+    "slug": "apex-pharma-labs",
+    "website": "https://www.apexpharmalabs.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier stocking both pens and vials across a GLP-1 and general research catalogue. Orders ship on Tracked 24 in discreet outer packaging, and certificates of analysis are published per batch. A research-use-only statement appears on product pages, with card payment at checkout.",
+    "highlights": [
+      "Pens and vials both stocked",
+      "Tracked 24 dispatch",
+      "Discreet outer packaging",
+      "Batch COA published",
+      "Card payment accepted"
+    ],
+    "shipping": [
+      "UK (Tracked 24)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "info@apexpharmalabs.co.uk",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:18.667Z"
+    }
+  },
+  {
+    "id": "nel-peptides",
+    "name": "NEL Peptides",
+    "slug": "nel-peptides",
+    "website": "https://www.nelpeptides.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier with free delivery within the UK across the catalogue. Product pages carry analytical documentation and a research-use-only statement, and the site publishes an independent review profile. A dedicated support route is published for order and technical queries.",
+    "highlights": [
+      "Free UK delivery",
+      "Independent review profile linked",
+      "Analytical documentation published",
+      "Research-use-only statement",
+      "Dedicated support contact"
+    ],
+    "shipping": [
+      "UK (free delivery)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "orders@nelpeptides.co.uk",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": true,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "third-party test",
+        "ruo": "research purposes",
+        "reviews": "trustpilot",
+        "shipping": "tracking",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:21.767Z"
+    }
+  },
+  {
+    "id": "novaryn-labs",
+    "name": "Novaryn Labs",
+    "slug": "novaryn-labs",
+    "website": "https://novarynlabs.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier offering Royal Mail Tracked 24 delivery at £3 across the UK. Batch certificates of analysis are published, and payments are confirmed by bank transfer as well as card. A research-use-only statement appears throughout the product catalogue.",
+    "highlights": [
+      "Royal Mail Tracked 24 at £3",
+      "Batch COA published",
+      "Bank transfer and card accepted",
+      "Research-use-only statement",
+      "UK domestic dispatch"
+    ],
+    "shipping": [
+      "UK (Royal Mail Tracked 24, £3)"
+    ],
+    "payment": [
+      "Card",
+      "Bank transfer"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "orders@novarynlabs.co.uk",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:32.391Z"
+    }
+  },
+  {
+    "id": "lynx-peptides",
+    "name": "Lynx Peptides",
+    "slug": "lynx-peptides",
+    "website": "https://www.lynxpeptides.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier with free UK delivery from £49 and tracked, insured shipping on every order. Product listings are supported by batch certificates of analysis and a research-use-only statement, and the site runs a referral programme for returning customers.",
+    "highlights": [
+      "Free UK delivery from £49",
+      "Tracked and insured shipping",
+      "Batch COA published",
+      "Research-use-only statement",
+      "Referral programme"
+    ],
+    "shipping": [
+      "UK (tracked and insured; free from £49)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "support@lynxpeptides.co.uk",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:33.521Z"
+    }
+  },
+  {
+    "id": "synthetix-research",
+    "name": "Synthetix Research",
+    "slug": "synthetix-research",
+    "website": "https://synthetixresearch.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "UK research peptide supplier with a catalogue spanning metabolic, regenerative and cosmetic research compounds. Product pages carry analytical documentation and a research-use-only statement, and card payment is accepted at checkout with tracked dispatch on orders.",
+    "highlights": [
+      "Metabolic and regenerative catalogue",
+      "Analytical documentation published",
+      "Research-use-only statement",
+      "Card payment accepted",
+      "Tracked dispatch"
+    ],
+    "shipping": [
+      "UK (tracked)"
+    ],
+    "payment": [
+      "Card"
+    ],
+    "labTested": null,
+    "founded": null,
+    "email": "",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "coa",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracking",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-01T17:28:35.490Z"
+    }
   }
 ]
