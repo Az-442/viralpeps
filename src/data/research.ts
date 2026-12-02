@@ -2518,7 +2518,7 @@ export const guides: ResearchArticle[] = [
 
   {
     title: "Tirzepatide User Reports: What Users Actually Describe",
-    desc: "Tirzepatide user reports checked against the trials: 410,198 posts analysed, why 43.5% is not a rate, and the muscle data nobody quotes.",
+    desc: "Tirzepatide user reports checked against the trials: 410,198 posts analysed, why 43.5% is not a rate, and the lean mass figures that no forum thread carries.",
     category: "Guide",
     section: "peptides",
     compound: "Tirzepatide",
