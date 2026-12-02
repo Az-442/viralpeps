@@ -37,6 +37,7 @@ import { adamaxContent } from "@/data/research-content-adamax";
 import { adamaxPriceContent } from "@/data/research-content-adamax-price";
 import { vipContent } from "@/data/research-content-vip";
 import { vipPriceContent } from "@/data/research-content-vip-uk-price";
+import { tirzepatideUserReportsContent } from "@/data/research-content-tirzepatide-user-reports";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -72,6 +73,7 @@ const EXTRA_CONTENT = {
   ...adamaxPriceContent,
   ...vipContent,
   ...vipPriceContent,
+  ...tirzepatideUserReportsContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -81,6 +83,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "adamax-uk-price-guide": "What Adamax Costs Per Milligram in the UK",
   "vip-research-guide": "Vasoactive Intestinal Peptide: What Is Documented and What Is Not",
   "vip-uk-price-guide": "What VIP Actually Costs Per Milligram in the UK",
+  "tirzepatide-user-reports": "What Users Say About Tirzepatide, Checked Against the Trials",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */

@@ -2515,6 +2515,18 @@ export const guides: ResearchArticle[] = [
     minutes: 11,
     tags: ["vip", "price-per-mg", "uk", "sourcing", "suppliers", "certificate-of-analysis", "cost-per-milligram", "research-hub", "buy"],
   },
+
+  {
+    title: "Tirzepatide User Reports: What Users Actually Describe",
+    desc: "Tirzepatide user reports checked against the trials: 410,198 posts analysed, why 43.5% is not a rate, and the muscle data nobody quotes.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Tirzepatide",
+    slug: "tirzepatide-user-reports",
+    image: "tirzepatide-user-reports",
+    minutes: 13,
+    tags: ["tirzepatide", "user-reports", "side-effects", "glp-1", "gip", "forum", "hair-loss", "lean-mass", "reddit", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [
