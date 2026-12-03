@@ -38,6 +38,7 @@ import { adamaxPriceContent } from "@/data/research-content-adamax-price";
 import { vipContent } from "@/data/research-content-vip";
 import { vipPriceContent } from "@/data/research-content-vip-uk-price";
 import { tirzepatideUserReportsContent } from "@/data/research-content-tirzepatide-user-reports";
+import { retatrutideUserReportsContent } from "@/data/research-content-retatrutide-user-reports";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -74,6 +75,7 @@ const EXTRA_CONTENT = {
   ...vipContent,
   ...vipPriceContent,
   ...tirzepatideUserReportsContent,
+  ...retatrutideUserReportsContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -84,6 +86,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "vip-research-guide": "Vasoactive Intestinal Peptide: What Is Documented and What Is Not",
   "vip-uk-price-guide": "What VIP Actually Costs Per Milligram in the UK",
   "tirzepatide-user-reports": "What Users Say About Tirzepatide, Checked Against the Trials",
+  "retatrutide-user-reports": "What Retatrutide Users Report, and Why the Numbers Do Not Add Up",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */

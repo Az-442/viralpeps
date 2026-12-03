@@ -2527,6 +2527,18 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["tirzepatide", "user-reports", "side-effects", "glp-1", "gip", "forum", "hair-loss", "lean-mass", "reddit", "pharmacovigilance"],
   },
+
+  {
+    title: "Retatrutide User Reports: What the Threads Say",
+    desc: "Retatrutide user reports against 150,000 screened posts: why increased appetite topped the symptom list, and what threads describe that trials never measured.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Retatrutide",
+    slug: "retatrutide-user-reports",
+    image: "retatrutide-user-reports",
+    minutes: 13,
+    tags: ["retatrutide", "user-reports", "side-effects", "glp-1", "gip", "glucagon", "forum", "reddit", "appetite", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [
