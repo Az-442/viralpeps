@@ -255,12 +255,21 @@ import {
   sortByTrust as fragSortByTrust,
 } from "@/data/fragment-176-191-silo";
 import { spokes as fragSpokes, getSpoke as getFragSpoke } from "@/data/fragment-176-191-spokes";
+import {
+  getTa1Rows,
+  getTa1Stats,
+  TA1_SPOKES,
+  sortByPrice as ta1SortByPrice,
+  sortByPricePerMg as ta1SortByPricePerMg,
+  sortByTrust as ta1SortByTrust,
+} from "@/data/thymosin-alpha-1-silo";
+import { spokes as ta1Spokes, getSpoke as getTa1Spoke } from "@/data/thymosin-alpha-1-spokes";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
 export const revalidate = 86400;
 
-type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191";
+type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1";
 
 const COMPOUND_NAMES: Record<CompoundKey, string> = {
   retatrutide: "Retatrutide",
@@ -291,6 +300,7 @@ const COMPOUND_NAMES: Record<CompoundKey, string> = {
   "melanotan-ii": "Melanotan II",
   glow: "GLOW",
   "fragment-176-191": "Fragment 176-191",
+  "thymosin-alpha-1": "Thymosin Alpha-1",
 };
 
 /** Resolve which compound a spoke slug belongs to. */
@@ -351,6 +361,8 @@ function resolveSpoke(slug: string) {
   if (glow) return { spoke: glow, compound: "glow" as const };
   const frag = getFragSpoke(slug);
   if (frag) return { spoke: frag, compound: "fragment-176-191" as const };
+  const ta1 = getTa1Spoke(slug);
+  if (ta1) return { spoke: ta1, compound: "thymosin-alpha-1" as const };
   return null;
 }
 
@@ -384,6 +396,7 @@ export async function generateStaticParams() {
     ...mt2Spokes.map((s) => ({ slug: s.slug })),
     ...glowSpokes.map((s) => ({ slug: s.slug })),
     ...fragSpokes.map((s) => ({ slug: s.slug })),
+    ...ta1Spokes.map((s) => ({ slug: s.slug })),
   ];
 }
 
@@ -825,6 +838,20 @@ function tableData(compound: CompoundKey, spoke: Spoke) {
     const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
     return { rows, bestKey };
   }
+  if (compound === "thymosin-alpha-1") {
+    const all = getTa1Rows();
+    let sorted = ta1SortByPrice(all);
+    let bestKey: string | null = sorted[0]?.key ?? null;
+    if (spoke.tableMode === "perMg" || spoke.tableMode === "full") {
+      sorted = ta1SortByPricePerMg(all);
+      bestKey = sorted[0]?.key ?? null;
+    } else if (spoke.tableMode === "trust") {
+      sorted = ta1SortByTrust(all);
+      bestKey = null;
+    }
+    const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
+    return { rows, bestKey };
+  }
   const all = getTrizRows();
   let sorted = trizSortByPrice(all);
   let bestKey: string | null = sorted[0]?.key ?? null;
@@ -901,6 +928,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? getGlowStats()
                                     : compound === "fragment-176-191"
                                       ? getFragStats()
+                                    : compound === "thymosin-alpha-1"
+                                      ? getTa1Stats()
                                     : getTrizStats();
   const { rows, bestKey } = tableData(compound, spoke);
 
@@ -940,6 +969,7 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
         case "melanotan-ii": return getMt2Rows();
         case "glow": return getGlowRows();
         case "fragment-176-191": return getFragRows();
+        case "thymosin-alpha-1": return getTa1Rows();
         default: return rows;
       }
     })();
@@ -1030,6 +1060,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? GLOW_SPOKES
                                     : compound === "fragment-176-191"
                                       ? FRAG_SPOKES
+                                    : compound === "thymosin-alpha-1"
+                                      ? TA1_SPOKES
                                     : TIRZ_SPOKES;
   const siblings: SiloSpoke[] = spokeManifest.filter((s) => s.slug !== slug) as unknown as SiloSpoke[];
 

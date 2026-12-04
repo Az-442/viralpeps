@@ -39,6 +39,11 @@ import { PT141_SPOKES, getPt141Stats, type Pt141Stats } from "@/data/pt-141-silo
 import { MAZ_SPOKES, getMazStats, type MazStats } from "@/data/mazdutide-silo";
 import { SURV_SPOKES, getSurvStats, type SurvStats } from "@/data/survodutide-silo";
 import { HCG_SPOKES, getHcgStats, type HcgStats } from "@/data/hcg-silo";
+import {
+  TA1_SPOKES,
+  getTa1Stats,
+  type Ta1Stats,
+} from "@/data/thymosin-alpha-1-silo";
 import { OX_SPOKES, getOxStats, type OxStats } from "@/data/oxytocin-nasal-spray-silo";
 import { CJC_SPOKES, getCjcStats, type CjcStats } from "@/data/cjc-1295-silo";
 import {
@@ -319,6 +324,14 @@ export const SILOS: Silo[] = [
       "Fragment 176-191 (HGH fragment 176-191) buying guides — verified UK suppliers, lowest price per mg, full price comparison, COA and batch-traceability checks and TrustScore rankings.",
     spokes: FRAG_SPOKES as unknown as SiloSpoke[],
     getStats: () => getFragStats() as unknown as SiloStats,
+  },
+  {
+    compoundSlug: "thymosin-alpha-1",
+    name: "Thymosin Alpha-1",
+    blurb:
+      "28-amino-acid thymic peptide buying guides — verified UK suppliers, lowest price per mg, full price comparison and TrustScore rankings.",
+    spokes: TA1_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getTa1Stats() as unknown as SiloStats,
   },
 ];
 
