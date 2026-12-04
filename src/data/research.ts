@@ -2539,6 +2539,18 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["retatrutide", "user-reports", "side-effects", "glp-1", "gip", "glucagon", "forum", "reddit", "appetite", "pharmacovigilance"],
   },
+
+  {
+    title: "Survodutide User Reports: Five Vendors, Few Voices",
+    desc: "Survodutide user reports examined: under ten real accounts exist, why appetite suppression complaints match the trial's dose curve, and the heart-rate claim nobody can check.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Survodutide",
+    slug: "survodutide-user-reports",
+    image: "survodutide-user-reports",
+    minutes: 12,
+    tags: ["survodutide", "user-reports", "bi-456906", "glucagon", "glp-1", "forum", "appetite", "heart-rate", "dose-response", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [

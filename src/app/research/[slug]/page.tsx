@@ -39,6 +39,7 @@ import { vipContent } from "@/data/research-content-vip";
 import { vipPriceContent } from "@/data/research-content-vip-uk-price";
 import { tirzepatideUserReportsContent } from "@/data/research-content-tirzepatide-user-reports";
 import { retatrutideUserReportsContent } from "@/data/research-content-retatrutide-user-reports";
+import { survodutideUserReportsContent } from "@/data/research-content-survodutide-user-reports";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -76,6 +77,7 @@ const EXTRA_CONTENT = {
   ...vipPriceContent,
   ...tirzepatideUserReportsContent,
   ...retatrutideUserReportsContent,
+  ...survodutideUserReportsContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -87,6 +89,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "vip-uk-price-guide": "What VIP Actually Costs Per Milligram in the UK",
   "tirzepatide-user-reports": "What Users Say About Tirzepatide, Checked Against the Trials",
   "retatrutide-user-reports": "What Retatrutide Users Report, and Why the Numbers Do Not Add Up",
+  "survodutide-user-reports": "What Survodutide Users Say, When Fewer Than Ten Have Said Anything",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */
