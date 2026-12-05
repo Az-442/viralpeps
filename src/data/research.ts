@@ -2551,6 +2551,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["survodutide", "user-reports", "bi-456906", "glucagon", "glp-1", "forum", "appetite", "heart-rate", "dose-response", "pharmacovigilance"],
   },
+  {
+    title: "Mazdutide User Reports: What Chinese and UK Threads Say",
+    desc: "Mazdutide user reports examined: 22 real accounts, why almost everyone stacks it with tirzepatide, and the heart-rate fear no trial measures.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Mazdutide",
+    slug: "mazdutide-user-reports",
+    image: "mazdutide-user-reports",
+    minutes: 12,
+    tags: ["mazdutide", "user-reports", "ibi362", "glucagon", "glp-1", "forum", "heart-rate", "stacking", "tirzepatide", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [

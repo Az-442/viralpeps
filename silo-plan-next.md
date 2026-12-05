@@ -118,7 +118,15 @@ best-melanotan-ii-peptide}`.
   `fragment-176-191-uk-supplier`, `best-fragment-176-191-peptide`.
 - All 6 curl 200 live; hub tile renders. No modifier substitutions required.
 
-**Next in queue: `thymosin-alpha-1`** (Tier 2 — next unregistered after fragment-176-191).
+## DONE — `thymosin-alpha-1` (commit `ad14fcd7`, 4 Dec 2026)
+- 6 spokes: `where-to-buy-thymosin-alpha-1-uk`, `cheapest-thymosin-alpha-1-uk`,
+  `thymosin-alpha-1-price-comparison-uk`, `buy-thymosin-alpha-1-online-uk`,
+  `thymosin-alpha-1-uk-supplier`, `best-thymosin-alpha-1-peptide`.
+- All 6 modifiers returned UK results; no substitutions. Collision check clean.
+- 1,240–1,339 words per spoke; descs 153–159 chars; titles 46–57 chars.
+- 41 compound sources read live. Local build pass, all 7 URLs 200, hub renders 6 tiles.
+
+**Next in queue: `ghrp-2`** (Tier 2 — next unregistered).
 
 ---
 
