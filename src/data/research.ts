@@ -2562,6 +2562,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["mazdutide", "user-reports", "ibi362", "glucagon", "glp-1", "forum", "heart-rate", "stacking", "tirzepatide", "pharmacovigilance"],
   },
+  {
+    title: "GHK-Cu User Reports: Two Counts and the Trial Nobody Ran",
+    desc: "GHK-Cu user reports examined: 528 users counted two different ways, why injection is the least tested route, and the topical hair trial that actually exists.",
+    category: "Guide",
+    section: "peptides",
+    compound: "GHK-Cu",
+    slug: "ghk-cu-user-reports",
+    image: "ghk-cu-user-reports",
+    minutes: 12,
+    tags: ["ghk-cu", "user-reports", "copper-peptide", "skin", "hair", "collagen", "injection", "topical", "forum", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [
