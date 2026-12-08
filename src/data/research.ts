@@ -2573,6 +2573,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["ghk-cu", "user-reports", "copper-peptide", "skin", "hair", "collagen", "injection", "topical", "forum", "pharmacovigilance"],
   },
+  {
+    title: "Semax User Reports: What Focus Threads Actually Describe",
+    desc: "Semax user reports examined: the day-one-then-nothing pattern, stacking that blurs every result, and the Val66Met self-diagnosis users invented with no data.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Semax",
+    slug: "semax-user-reports",
+    image: "semax-user-reports",
+    minutes: 12,
+    tags: ["semax", "user-reports", "nootropic", "bdnf", "focus", "headache", "tolerance", "selank", "val66met", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [

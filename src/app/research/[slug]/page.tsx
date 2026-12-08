@@ -42,6 +42,7 @@ import { retatrutideUserReportsContent } from "@/data/research-content-retatruti
 import { survodutideUserReportsContent } from "@/data/research-content-survodutide-user-reports";
 import { mazdutideUserReportsContent } from "@/data/research-content-mazdutide-user-reports";
 import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-reports";
+import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -82,6 +83,7 @@ const EXTRA_CONTENT = {
   ...survodutideUserReportsContent,
   ...mazdutideUserReportsContent,
   ...ghkCuUserReportsContent,
+  ...semaxUserReportsContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -96,6 +98,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "survodutide-user-reports": "What Survodutide Users Say, When Fewer Than Ten Have Said Anything",
   "mazdutide-user-reports": "What Mazdutide Users Report, and Why Almost All of Them Stack It",
   "ghk-cu-user-reports": "Copper Peptide User Reports, Counted Two Ways and Checked Once",
+  "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */
