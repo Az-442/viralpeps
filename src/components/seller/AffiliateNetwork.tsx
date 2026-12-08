@@ -252,7 +252,7 @@ export default function AffiliateNetwork(props: {
 
       {/* ── how commission works ───────────────────────────────────── */}
       <div className="rounded-lg border border-gray-200 bg-white p-5">
-        <h3 className="font-medium text-gray-900">How you earn</h3>
+        <h3 className="font-medium text-gray-900">How commission works</h3>
         <div className="mt-3 grid gap-4 sm:grid-cols-2">
           <div className="rounded-md bg-gray-50 p-4">
             <div className="text-2xl font-semibold text-gray-900">{commissionRate}%</div>
@@ -263,6 +263,9 @@ export default function AffiliateNetwork(props: {
             <div className="mt-1 text-xs text-gray-600">Attribution window per click</div>
           </div>
         </div>
+        <p className="mt-3 text-xs text-gray-500">
+          Commission is charged on the VAT-inclusive goods total (shipping excluded).
+        </p>
       </div>
 
       {/* ── recent conversions ─────────────────────────────────────── */}

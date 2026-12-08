@@ -18,6 +18,15 @@ class VP_Affiliate_Reporter {
 	/** @var VP_Affiliate_Plugin */
 	private $plugin;
 
+	/** Action Scheduler hook for a queued conversion report. */
+	const AS_HOOK = 'vp_affiliate_report_conversion';
+
+	/** Action Scheduler group, so the queue can be filtered by store owner. */
+	const AS_GROUP = 'viralpeps-affiliate';
+
+	/** How many times a failed report is retried. */
+	const MAX_ATTEMPTS = 3;
+
 	/**
 	 * Constructor.
 	 *
@@ -25,14 +34,23 @@ class VP_Affiliate_Reporter {
 	 */
 	public function __construct( $plugin ) {
 		$this->plugin = $plugin;
+
+		// Queued worker. Runs outside the checkout request, so a slow or dead
+		// network can never block a supplier's customer.
+		add_action( self::AS_HOOK, array( $this, 'run_queued' ), 10, 2 );
 	}
 
 	/**
-	 * Report a real order.
+	 * Queue a real order for reporting.
+	 *
+	 * Returning immediately is the whole point: checkout must never wait on
+	 * the network. If Action Scheduler is unavailable (WooCommerce older than
+	 * 3.5, or the standalone plugin removed) we fall through to a short
+	 * synchronous post so the sale is still reported — late beats lost.
 	 *
 	 * @param WC_Order $order  Order.
 	 * @param string   $status pending|completed|refunded|cancelled|failed.
-	 * @return array {ok:bool, error?:string, response?:array, http?:int}
+	 * @return array {ok:bool, queued?:bool, error?:string, response?:array, http?:int}
 	 */
 	public function report_order( $order, $status = 'completed' ) {
 		if ( ! $this->plugin->is_connected() ) {
@@ -62,7 +80,112 @@ class VP_Affiliate_Reporter {
 			'test'        => false,
 		);
 
+		if ( function_exists( 'as_enqueue_async_action' ) ) {
+			// NOT unique. Every status change is a distinct fact — pending,
+			// completed and refunded for the same order must all reach the
+			// network. A unique enqueue dedupes on hook+args and silently
+			// drops the refund, leaving commission on a refunded order.
+			// Idempotency is already guaranteed network-side by
+			// ON CONFLICT (vendor_slug, order_id), so duplicates are safe.
+			$queued = as_enqueue_async_action(
+				self::AS_HOOK,
+				array( $payload, 1 ),
+				self::AS_GROUP
+			);
+			if ( $queued ) {
+				return array( 'ok' => true, 'queued' => true );
+			}
+			$this->plugin->log( 'queue refused for #' . $order_id . ' — posting synchronously' );
+		}
+
+		// Fallback: no Action Scheduler, or the queue refused the job.
 		return $this->post( $payload );
+	}
+
+	/**
+	 * Action Scheduler worker: perform the POST and retry on failure.
+	 *
+	 * @param array $payload Payload built at enqueue time.
+	 * @param int   $attempt 1-based attempt number.
+	 */
+	public function run_queued( $payload, $attempt = 1 ) {
+		$attempt = max( 1, (int) $attempt );
+		$result  = $this->post( $payload );
+
+		if ( ! empty( $result['ok'] ) ) {
+			$this->plugin->log( 'queued report ok (attempt ' . $attempt . ') order ' . ( isset( $payload['order_id'] ) ? $payload['order_id'] : '?' ) );
+			return;
+		}
+
+		if ( $attempt >= self::MAX_ATTEMPTS ) {
+			$this->plugin->log(
+				'queued report GAVE UP after ' . $attempt . ' attempts on order ' .
+				( isset( $payload['order_id'] ) ? $payload['order_id'] : '?' ) . ': ' .
+				( isset( $result['error'] ) ? $result['error'] : 'unknown' )
+			);
+
+			// Clear the reported status so a later re-save can re-attempt.
+			// Without this the order stays marked 'completed' after a total
+			// outage, the duplicate guard skips it forever, and the sale is
+			// silently lost.
+			$failed_id = isset( $payload['order_id'] ) ? (int) $payload['order_id'] : 0;
+			if ( $failed_id ) {
+				$failed_order = wc_get_order( $failed_id );
+				if ( $failed_order instanceof WC_Order ) {
+					$failed_order->delete_meta_data( '_vp_reported_status' );
+					$failed_order->update_meta_data( '_vp_report_failed', 1 );
+					$failed_order->save();
+				}
+			}
+			return;
+		}
+
+		// Exponential-ish backoff: 5, 15 minutes.
+		$delay = 5 * (int) pow( 3, $attempt - 1 ) * MINUTE_IN_SECONDS;
+		as_schedule_single_action(
+			time() + $delay,
+			self::AS_HOOK,
+			array( $payload, $attempt + 1 ),
+			self::AS_GROUP
+		);
+	}
+
+	/**
+	 * Report a real order synchronously. Kept as a helper for callers that must
+	 * see the result inline. NOTE: not used by the admin test button — that
+	 * calls report_test(), which posts directly.
+	 *
+	 * @param WC_Order $order  Order.
+	 * @param string   $status Status.
+	 * @return array
+	 */
+	public function report_order_sync( $order, $status = 'completed' ) {
+		if ( ! $this->plugin->is_connected() ) {
+			return array( 'ok' => false, 'error' => 'Store is not connected.' );
+		}
+		$order_id = $order->get_id();
+		$tid      = $order->get_meta( '_vp_click_id' );
+		if ( '' === (string) $tid ) {
+			return array( 'ok' => false, 'error' => 'Order has no click id.' );
+		}
+
+		return $this->post(
+			array(
+				'vendor_slug' => $this->plugin->get_vendor_slug(),
+				'order_id'    => (string) $order_id,
+				'order_number'=> (string) $order->get_order_number(),
+				'status'      => $status,
+				'currency'    => $order->get_currency(),
+				'occurred_at' => $this->order_timestamp( $order ),
+				'click_ref'   => (string) $tid,
+				'customer_ref'=> $this->customer_ref( $order ),
+				'items'       => $this->items( $order ),
+				'shipping'    => $this->money( $order->get_shipping_total() ),
+				'discount'    => $this->money( $order->get_discount_total() ),
+				'refunded_amount' => $this->money( $order->get_total_refunded() ),
+				'test'        => false,
+			)
+		);
 	}
 
 	/**
@@ -93,7 +216,7 @@ class VP_Affiliate_Reporter {
 			),
 			'shipping'     => 0,
 			'discount'     => 0,
-			'refunded'     => 0,
+			'refunded_amount' => 0,
 			'test'         => true,
 		);
 
@@ -150,9 +273,11 @@ class VP_Affiliate_Reporter {
 	/**
 	 * Line items, excluding shipping and fees by construction.
 	 *
-	 * Prices are sent as the pre-discount line price plus the share of the
-	 * cart discount, so the network reconstructs what the customer actually
-	 * paid per item rather than the list price.
+	 * PRICE BASIS — deliberately POST-discount. `get_total()` is the line total
+	 * after cart discounts, so the network is told what the customer actually
+	 * paid per item, not the list price. Do NOT switch this to get_subtotal():
+	 * commission is charged on money the supplier received. A £100 order with a
+	 * £20 discount would otherwise bill commission on £100 the supplier never got.
 	 *
 	 * @param WC_Order $order Order.
 	 * @return array
@@ -174,8 +299,14 @@ class VP_Affiliate_Reporter {
 			$line_tax   = (float) $item->get_total_tax();
 			$unit       = ( $line_total + $line_tax ) / $qty;
 
+			// Resolve the actual variation product, not the parent — a 40mg and
+			// a 20mg variation of one variable product carry different SKUs, and
+			// get_product_id() would report the parent's SKU for both.
+			$product = $item->get_product();
+			$sku     = $product ? (string) $product->get_sku() : '';
+
 			$items[] = array(
-				'sku'      => (string) $item->get_product_id() ? (string) get_post_meta( $item->get_product_id(), '_sku', true ) : '',
+				'sku'      => $sku,
 				'name'     => (string) $item->get_name(),
 				'quantity' => $qty,
 				'price'    => $this->money( $unit ),

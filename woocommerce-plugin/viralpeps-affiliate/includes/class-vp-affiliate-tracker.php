@@ -230,6 +230,16 @@ document.cookie=<?php echo wp_json_encode( $name ); ?>+'='+p+';expires='+e.toUTC
 	 * @param int $order_id Order id.
 	 */
 	public function on_order_pending( $order_id ) {
+		$order = wc_get_order( $order_id );
+		if ( ! $order instanceof WC_Order ) {
+			return;
+		}
+		// Only a genuinely unpaid order may report pending. A transition hook
+		// can fire late on an order that has already been paid, and a pending
+		// arriving after a completed would demote a credited sale.
+		if ( ! $order->has_status( array( 'pending', 'on-hold' ) ) ) {
+			return;
+		}
 		$this->report_order( $order_id, 'pending' );
 	}
 
@@ -262,6 +272,15 @@ document.cookie=<?php echo wp_json_encode( $name ); ?>+'='+p+';expires='+e.toUTC
 		if ( (float) $order->get_subtotal() <= 0 ) {
 			return;
 		}
+
+		// Only an unpaid order may report pending. An order created directly
+		// in processing/completed (free order, zero-total gateway, admin-created)
+		// would otherwise send pending AFTER the completed report and demote a
+		// credited sale to zero.
+		if ( ! $order->has_status( array( 'pending', 'on-hold' ) ) ) {
+			return;
+		}
+
 		$this->report_order( $order_id, 'pending' );
 	}
 
@@ -272,6 +291,13 @@ document.cookie=<?php echo wp_json_encode( $name ); ?>+'='+p+';expires='+e.toUTC
 	 * @param int $order_id Order id.
 	 */
 	public function on_order_on_hold( $order_id ) {
+		$order = wc_get_order( $order_id );
+		if ( ! $order instanceof WC_Order ) {
+			return;
+		}
+		if ( ! $order->has_status( array( 'pending', 'on-hold' ) ) ) {
+			return;
+		}
 		$this->report_order( $order_id, 'pending' );
 	}
 
@@ -393,6 +419,15 @@ document.cookie=<?php echo wp_json_encode( $name ); ?>+'='+p+';expires='+e.toUTC
 		// refund on a previously-completed order may move from completed.
 		if ( ( 'refunded' === $last || 'cancelled' === $last ) && 'completed' === $status ) {
 			$this->plugin->log( 'ignoring ' . $status . ' on #' . $order_id . ' — already ' . $last );
+			return;
+		}
+
+		// No demotion. A completed sale must never be knocked back to pending
+		// by a late or out-of-order hook — the network would zero the
+		// commission. Refunds and cancellations are still allowed through,
+		// because they legitimately reduce a completed sale.
+		if ( 'completed' === $last && ! in_array( $status, array( 'completed', 'refunded', 'cancelled' ), true ) ) {
+			$this->plugin->log( 'ignoring ' . $status . ' on #' . $order_id . ' — already completed' );
 			return;
 		}
 
