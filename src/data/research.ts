@@ -2584,6 +2584,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["semax", "user-reports", "nootropic", "bdnf", "focus", "headache", "tolerance", "selank", "val66met", "pharmacovigilance"],
   },
+  {
+    title: "Selank User Reports: What Users Say About Calm and Tolerance",
+    desc: "Selank user reports analysed: why a non-response is the most common result, what the second-week drop really shows, and the variants no human trial tested.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Selank",
+    slug: "selank-user-reports",
+    image: "selank",
+    minutes: 12,
+    tags: ["selank", "user-reports", "anxiolytic", "calm", "tolerance", "gaba", "tuftsin", "n-acetyl-selank", "pharmacovigilance"],
+  },
 ];
 
 export const compoundList: string[] = [
