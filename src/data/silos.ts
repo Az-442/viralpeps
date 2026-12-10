@@ -54,6 +54,7 @@ import {
 import { HMG_SPOKES, getHmgStats, type HmgStats } from "@/data/hmg-silo";
 import { MT2_SPOKES, getMt2Stats, type Mt2Stats } from "@/data/melanotan-ii-silo";
 import { GLOW_SPOKES, getGlowStats, type GlowStats } from "@/data/glow-silo";
+import { GHRP2_SPOKES, getGhrp2Stats, type Ghrp2Stats } from "@/data/ghrp-2-silo";
 import {
   FRAG_SPOKES,
   getFragStats,
@@ -332,6 +333,14 @@ export const SILOS: Silo[] = [
       "28-amino-acid thymic peptide buying guides — verified UK suppliers, lowest price per mg, full price comparison and TrustScore rankings.",
     spokes: TA1_SPOKES as unknown as SiloSpoke[],
     getStats: () => getTa1Stats() as unknown as SiloStats,
+  },
+  {
+    compoundSlug: "ghrp-2",
+    name: "GHRP-2",
+    blurb:
+      "GHRP-2 (pralmorelin) buying guides — verified UK suppliers of the hexapeptide GHS-R1a research agonist, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
+    spokes: GHRP2_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getGhrp2Stats() as unknown as SiloStats,
   },
 ];
 
