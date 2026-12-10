@@ -2595,6 +2595,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["selank", "user-reports", "anxiolytic", "calm", "tolerance", "gaba", "tuftsin", "n-acetyl-selank", "pharmacovigilance"],
   },
+  {
+    title: "Oxytocin User Reports: What Users Report vs Trials",
+    desc: "Oxytocin user reports read against the evidence: the modal 'did nothing' spray response, a long account that ends badly, and two failed trust replications.",
+    category: "Guide",
+    section: "peptides",
+    compound: "Oxytocin",
+    slug: "oxytocin-user-reports",
+    image: "oxytocin",
+    minutes: 12,
+    tags: ["oxytocin", "user-reports", "nasal-spray", "trust", "replication", "erowid", "cognitive", "pharmacovigilance", "oxytocin-receptor"],
+  },
 ];
 
 export const compoundList: string[] = [

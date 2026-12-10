@@ -44,6 +44,7 @@ import { mazdutideUserReportsContent } from "@/data/research-content-mazdutide-u
 import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-reports";
 import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 import { selankUserReportsContent } from "@/data/research-content-selank-user-reports";
+import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -86,6 +87,7 @@ const EXTRA_CONTENT = {
   ...ghkCuUserReportsContent,
   ...semaxUserReportsContent,
   ...selankUserReportsContent,
+  ...oxytocinUserReportsContent,
 };
 import compounds from "@/data/compounds.json";
 
