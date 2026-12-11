@@ -39,6 +39,7 @@ import { vipContent } from "@/data/research-content-vip";
 import { vipPriceContent } from "@/data/research-content-vip-uk-price";
 import { tirzepatideUserReportsContent } from "@/data/research-content-tirzepatide-user-reports";
 import { retatrutideUserReportsContent } from "@/data/research-content-retatrutide-user-reports";
+import { retatrutideFatLossResultsContent } from "@/data/research-content-retatrutide-fat-loss-results";
 import { survodutideUserReportsContent } from "@/data/research-content-survodutide-user-reports";
 import { mazdutideUserReportsContent } from "@/data/research-content-mazdutide-user-reports";
 import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-reports";
@@ -82,6 +83,7 @@ const EXTRA_CONTENT = {
   ...vipPriceContent,
   ...tirzepatideUserReportsContent,
   ...retatrutideUserReportsContent,
+  ...retatrutideFatLossResultsContent,
   ...survodutideUserReportsContent,
   ...mazdutideUserReportsContent,
   ...ghkCuUserReportsContent,

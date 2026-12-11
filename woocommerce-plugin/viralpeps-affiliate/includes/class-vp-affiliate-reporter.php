@@ -87,9 +87,15 @@ class VP_Affiliate_Reporter {
 			// drops the refund, leaving commission on a refunded order.
 			// Idempotency is already guaranteed network-side by
 			// ON CONFLICT (vendor_slug, order_id), so duplicates are safe.
+			//
+			// ARGS ARE STORED AS JSON by Action Scheduler. A nested array
+			// survives, but passing the payload as args[0] alongside an int
+			// as args[1] produced corrupted rows in testing ([null,2] and a
+			// bare hash), leaving the worker with null. Pass ONE argument:
+			// an associative array containing both.
 			$queued = as_enqueue_async_action(
 				self::AS_HOOK,
-				array( $payload, 1 ),
+				array( 'payload' => $payload, 'attempt' => 1 ),
 				self::AS_GROUP
 			);
 			if ( $queued ) {
@@ -105,12 +111,28 @@ class VP_Affiliate_Reporter {
 	/**
 	 * Action Scheduler worker: perform the POST and retry on failure.
 	 *
-	 * @param array $payload Payload built at enqueue time.
-	 * @param int   $attempt 1-based attempt number.
+	 * Accepts ONE associative array ({payload, attempt}) because Action
+	 * Scheduler JSON-encodes args and a positional [array, int] mix corrupted
+	 * in testing. Also tolerates the old positional shape for jobs already in
+	 * the queue from a previous version.
+	 *
+	 * @param array $args {payload: array, attempt: int} or legacy positional.
 	 */
-	public function run_queued( $payload, $attempt = 1 ) {
-		$attempt = max( 1, (int) $attempt );
-		$result  = $this->post( $payload );
+	public function run_queued( $args = array() ) {
+		// Legacy shape: (payload, attempt) passed as two positional args.
+		if ( func_num_args() > 1 ) {
+			$args = array( 'payload' => func_get_arg( 0 ), 'attempt' => func_get_arg( 1 ) );
+		}
+
+		$payload = isset( $args['payload'] ) && is_array( $args['payload'] ) ? $args['payload'] : null;
+		$attempt = isset( $args['attempt'] ) ? max( 1, (int) $args['attempt'] ) : 1;
+
+		if ( ! $payload || empty( $payload['order_id'] ) ) {
+			$this->plugin->log( 'queued report ABORTED — payload missing or corrupt (attempt ' . $attempt . ')' );
+			return;
+		}
+
+		$result = $this->post( $payload );
 
 		if ( ! empty( $result['ok'] ) ) {
 			$this->plugin->log( 'queued report ok (attempt ' . $attempt . ') order ' . ( isset( $payload['order_id'] ) ? $payload['order_id'] : '?' ) );
@@ -145,7 +167,7 @@ class VP_Affiliate_Reporter {
 		as_schedule_single_action(
 			time() + $delay,
 			self::AS_HOOK,
-			array( $payload, $attempt + 1 ),
+			array( 'payload' => $payload, 'attempt' => $attempt + 1 ),
 			self::AS_GROUP
 		);
 	}

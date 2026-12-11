@@ -2541,6 +2541,18 @@ export const guides: ResearchArticle[] = [
   },
 
   {
+    title: "Retatrutide Fat Loss: What the Trial Data Measured",
+    desc: "Retatrutide fat loss results: the 24.2% figure was a secondary endpoint. What the 24-week primary showed, and where body-composition data actually comes from.",
+    category: "Guide",
+    section: "goals",
+    compound: "Retatrutide",
+    slug: "retatrutide-fat-loss-results",
+    image: "retatrutide-fat-loss-results",
+    minutes: 12,
+    tags: ["retatrutide", "fat-loss", "weight-loss", "glp-1", "gip", "glucagon", "phase-2", "clinical-trial", "body-composition", "dose-response"],
+  },
+
+  {
     title: "Survodutide User Reports: Five Vendors, Few Voices",
     desc: "Survodutide user reports examined: under ten real accounts exist, why appetite suppression complaints match the trial's dose curve, and the heart-rate claim nobody can check.",
     category: "Guide",

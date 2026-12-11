@@ -2097,3 +2097,10 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - commit `4533b2d5` · deploy `dpl_5M7mNrtfLEPF3bGHwF8AEE4SJRjd`
 - 6 spokes live, all 200 verified live: where-to-buy-glow-uk, cheapest-glow-uk, glow-price-comparison-uk, buy-glow-online-uk, glow-uk-supplier, best-glow-peptide
 - Hub tiles live on /compounds/glow. Data: src/data/glow-{silo,spokes}.ts. No spokes substituted.
+
+## ✅ DONE — GHRP-2 silo (10 Dec 2026)
+- commit `c8ac1028` · 6 spokes, all 200 verified locally before push
+- where-to-buy-ghrp-2-uk · cheapest-ghrp-2-uk · ghrp-2-price-comparison-uk · buy-ghrp-2-online-uk · ghrp-2-uk-supplier · best-ghrp-2-peptide
+- Data: src/data/ghrp-2-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (pralmorelin) framing, 32 listings, per-mg IS comparable.
+- Hub tiles wired in /compounds/[slug] (bg-indigo-50) + spoken manifest/stats/rows in /compound-guides/[slug].
+- **Next in queue: `hexarelin`** (Tier 2 — next unregistered after ghrp-2).
