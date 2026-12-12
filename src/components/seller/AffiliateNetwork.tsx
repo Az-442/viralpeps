@@ -43,7 +43,13 @@ export default function AffiliateNetwork(props: {
   const [copied, setCopied] = useState(false);
 
   const connected = props.connection?.connected;
-  const pluginUrl = "/downloads/viralpeps-affiliate-1.0.4.zip";
+  // Version is defined ONCE here. It was previously hardcoded as a literal in
+  // three separate places (href, link text, download filename) and drifted:
+  // the dashboard still offered 1.0.4 for a week after 1.0.5 shipped, so every
+  // supplier downloaded the build without the async-reporting fixes.
+  const PLUGIN_VERSION = "1.0.5";
+  const PLUGIN_FILE = `viralpeps-affiliate-${PLUGIN_VERSION}.zip`;
+  const pluginUrl = `/downloads/${PLUGIN_FILE}`;
 
   async function generateCode() {
     setBusy(true);
@@ -188,8 +194,12 @@ export default function AffiliateNetwork(props: {
       </div>
 
       {/* ── install steps ──────────────────────────────────────────── */}
-      {!connected && (
-        <div className="rounded-lg border border-gray-200 bg-white p-5">
+      {/* Always shown. Previously this was gated on {!connected && ...}, which
+          meant the moment a supplier's store connected the download link and
+          the instructions vanished — so a connected supplier (e.g. Raccoon)
+          could not find the plugin file at all, and anyone who needed to
+          reinstall or update on a second store had no route back to it. */}
+      <div className="rounded-lg border border-gray-200 bg-white p-5">
           <h3 className="font-medium text-gray-900">Set up in four steps</h3>
           <ol className="mt-3 space-y-4 text-sm text-gray-700">
             <li className="flex gap-3">
@@ -201,9 +211,9 @@ export default function AffiliateNetwork(props: {
                 <a
                   href={pluginUrl}
                   className="mt-1 inline-block text-blue-700 hover:underline"
-                  download
+                  download={PLUGIN_FILE}
                 >
-                  viralpeps-affiliate-1.0.4.zip
+                  {PLUGIN_FILE}
                 </a>
                 <p className="mt-1 text-xs text-gray-500">
                   Upload it as-is &mdash; no configuration or file editing needed.
@@ -248,7 +258,6 @@ export default function AffiliateNetwork(props: {
             </li>
           </ol>
         </div>
-      )}
 
       {/* ── how commission works ───────────────────────────────────── */}
       <div className="rounded-lg border border-gray-200 bg-white p-5">
