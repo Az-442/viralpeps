@@ -2553,6 +2553,18 @@ export const guides: ResearchArticle[] = [
   },
 
   {
+    title: "Tirzepatide Fat Loss: Muscle Retention and What Changed",
+    desc: "Tirzepatide fat loss data: the 75/25 fat-to-lean split came from a 160-person substudy, and placebo showed the same ratio. What a DXA scan did and did not show.",
+    category: "Guide",
+    section: "goals",
+    compound: "Tirzepatide",
+    slug: "tirzepatide-fat-loss-results",
+    image: "tirzepatide-fat-loss-results",
+    minutes: 12,
+    tags: ["tirzepatide", "fat-loss", "weight-loss", "muscle-retention", "body-composition", "dxa", "glp-1", "gip", "surmount-1"],
+  },
+
+  {
     title: "Survodutide User Reports: Five Vendors, Few Voices",
     desc: "Survodutide user reports examined: under ten real accounts exist, why appetite suppression complaints match the trial's dose curve, and the heart-rate claim nobody can check.",
     category: "Guide",
