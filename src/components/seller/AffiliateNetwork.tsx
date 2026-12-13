@@ -319,9 +319,6 @@ export default function AffiliateNetwork(props: {
             <div className="mt-1 text-xs text-gray-600">Attribution window per click</div>
           </div>
         </div>
-        <p className="mt-3 text-xs text-gray-500">
-          Commission is charged on the VAT-inclusive goods total (shipping excluded).
-        </p>
       </div>
 
       {/* ── recent conversions ─────────────────────────────────────── */}
