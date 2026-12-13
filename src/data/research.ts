@@ -2575,6 +2575,18 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["survodutide", "user-reports", "bi-456906", "glucagon", "glp-1", "forum", "appetite", "heart-rate", "dose-response", "pharmacovigilance"],
   },
+
+  {
+    title: "Survodutide Fat Loss: The Liver Data Beats the Scale",
+    desc: "Survodutide fat loss results, read by estimand: 13.0% treatment-regimen, 84.2% liver-fat response, a 5,530-person CVOT, and no body-composition data at all.",
+    category: "Guide",
+    section: "goals",
+    compound: "Survodutide",
+    slug: "survodutide-fat-loss-results",
+    image: "survodutide-fat-loss-results",
+    minutes: 14,
+    tags: ["survodutide", "fat-loss", "weight-loss", "glucagon", "glp-1", "estimand", "synchronize", "liver-fat", "masld", "cvot", "body-composition"],
+  },
   {
     title: "Mazdutide User Reports: What Chinese and UK Threads Say",
     desc: "Mazdutide user reports examined: 22 real accounts, why almost everyone stacks it with tirzepatide, and the heart-rate fear no trial measures.",

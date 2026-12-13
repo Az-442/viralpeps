@@ -43,6 +43,7 @@ import { retatrutideFatLossResultsContent } from "@/data/research-content-retatr
 import { tirzepatideFatLossResultsContent } from "@/data/research-content-tirzepatide-fat-loss-results";
 import { survodutideUserReportsContent } from "@/data/research-content-survodutide-user-reports";
 import { mazdutideUserReportsContent } from "@/data/research-content-mazdutide-user-reports";
+import { survodutideFatLossResultsContent } from "@/data/research-content-survodutide-fat-loss-results";
 import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-reports";
 import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 import { selankUserReportsContent } from "@/data/research-content-selank-user-reports";
@@ -87,6 +88,7 @@ const EXTRA_CONTENT = {
   ...retatrutideFatLossResultsContent,
   ...tirzepatideFatLossResultsContent,
   ...survodutideUserReportsContent,
+  ...survodutideFatLossResultsContent,
   ...mazdutideUserReportsContent,
   ...ghkCuUserReportsContent,
   ...semaxUserReportsContent,
@@ -104,6 +106,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "tirzepatide-user-reports": "What Users Say About Tirzepatide, Checked Against the Trials",
   "retatrutide-user-reports": "What Retatrutide Users Report, and Why the Numbers Do Not Add Up",
   "survodutide-user-reports": "What Survodutide Users Say, When Fewer Than Ten Have Said Anything",
+  "survodutide-fat-loss-results": "What Survodutide Trials Measured, and What They Left Out",
   "mazdutide-user-reports": "What Mazdutide Users Report, and Why Almost All of Them Stack It",
   "ghk-cu-user-reports": "Copper Peptide User Reports, Counted Two Ways and Checked Once",
   "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
