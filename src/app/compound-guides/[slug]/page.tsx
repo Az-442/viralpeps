@@ -273,12 +273,21 @@ import {
   sortByTrust as ghrp2SortByTrust,
 } from "@/data/ghrp-2-silo";
 import { spokes as ghrp2Spokes, getSpoke as getGhrp2Spoke } from "@/data/ghrp-2-spokes";
+import {
+  getHexRows,
+  getHexStats,
+  HEX_SPOKES,
+  sortByPrice as hexSortByPrice,
+  sortByPricePerMg as hexSortByPricePerMg,
+  sortByTrust as hexSortByTrust,
+} from "@/data/hexarelin-silo";
+import { spokes as hexSpokes, getSpoke as getHexSpoke } from "@/data/hexarelin-spokes";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
 export const revalidate = 86400;
 
-type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2";
+type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "hexarelin";
 
 const COMPOUND_NAMES: Record<CompoundKey, string> = {
   retatrutide: "Retatrutide",
@@ -308,6 +317,7 @@ const COMPOUND_NAMES: Record<CompoundKey, string> = {
   hmg: "HMG",
   "melanotan-ii": "Melanotan II",
   "ghrp-2": "GHRP-2",
+  hexarelin: "Hexarelin",
   glow: "GLOW",
   "fragment-176-191": "Fragment 176-191",
   "thymosin-alpha-1": "Thymosin Alpha-1",
@@ -375,6 +385,8 @@ function resolveSpoke(slug: string) {
   if (ta1) return { spoke: ta1, compound: "thymosin-alpha-1" as const };
   const ghrp2 = getGhrp2Spoke(slug);
   if (ghrp2) return { spoke: ghrp2, compound: "ghrp-2" as const };
+  const hex = getHexSpoke(slug);
+  if (hex) return { spoke: hex, compound: "hexarelin" as const };
   return null;
 }
 
@@ -410,6 +422,7 @@ export async function generateStaticParams() {
     ...fragSpokes.map((s) => ({ slug: s.slug })),
     ...ta1Spokes.map((s) => ({ slug: s.slug })),
     ...ghrp2Spokes.map((s) => ({ slug: s.slug })),
+    ...hexSpokes.map((s) => ({ slug: s.slug })),
   ];
 }
 
@@ -879,6 +892,20 @@ function tableData(compound: CompoundKey, spoke: Spoke) {
     const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
     return { rows, bestKey };
   }
+  if (compound === "hexarelin") {
+    const all = getHexRows();
+    let sorted = hexSortByPrice(all);
+    let bestKey: string | null = sorted[0]?.key ?? null;
+    if (spoke.tableMode === "perMg" || spoke.tableMode === "full") {
+      sorted = hexSortByPricePerMg(all);
+      bestKey = sorted[0]?.key ?? null;
+    } else if (spoke.tableMode === "trust") {
+      sorted = hexSortByTrust(all);
+      bestKey = null;
+    }
+    const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
+    return { rows, bestKey };
+  }
   const all = getTrizRows();
   let sorted = trizSortByPrice(all);
   let bestKey: string | null = sorted[0]?.key ?? null;
@@ -959,6 +986,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? getTa1Stats()
                                     : compound === "ghrp-2"
                                       ? getGhrp2Stats()
+                                    : compound === "hexarelin"
+                                      ? getHexStats()
                                     : getTrizStats();
   const { rows, bestKey } = tableData(compound, spoke);
 
@@ -1000,6 +1029,7 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
         case "fragment-176-191": return getFragRows();
         case "thymosin-alpha-1": return getTa1Rows();
         case "ghrp-2": return getGhrp2Rows();
+        case "hexarelin": return getHexRows();
         default: return rows;
       }
     })();
@@ -1094,6 +1124,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? TA1_SPOKES
                                     : compound === "ghrp-2"
                                       ? GHRP2_SPOKES
+                                    : compound === "hexarelin"
+                                      ? HEX_SPOKES
                                     : TIRZ_SPOKES;
   const siblings: SiloSpoke[] = spokeManifest.filter((s) => s.slug !== slug) as unknown as SiloSpoke[];
 
