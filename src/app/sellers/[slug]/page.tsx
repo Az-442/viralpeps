@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { sql } from "@vercel/postgres";
 import { findSellerBySession } from "@/lib/seller-auth";
 import { getTrustScore } from "@/lib/trust-score";
+import { getPluginRegistry, type PluginRelease } from "@/lib/plugin-release";
 import vendorsData from "@/data/vendors.json";
 import compoundsData from "@/data/compounds.json";
 import SellerDashboard from "@/components/seller/SellerDashboard";
@@ -135,6 +136,9 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
     }
   }
 
+  // Plugin releases are discovered from public/downloads, not hardcoded here.
+  const plugin = getPluginRegistry();
+
   const perProduct = await sql`
     SELECT compound_slug, count(*)::int AS n
     FROM clicks WHERE vendor_slug = ${slug} AND compound_slug IS NOT NULL AND traffic_class = 'human'
@@ -227,6 +231,8 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
       badgeToken={seller.badge_token ?? ""}
       email={seller.email}
       affiliateJoinedAt={seller.affiliate_joined_at ?? null}
+      pluginRelease={plugin.latest}
+      pluginReleases={plugin.all}
       affiliateConnection={{
         connected: !!seller.postback_token_hint,
         token_hint: seller.postback_token_hint ?? null,

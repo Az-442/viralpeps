@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { PluginRelease } from "@/lib/plugin-release";
 
 export interface AffiliateSale {
   id: number;
@@ -35,6 +36,8 @@ export default function AffiliateNetwork(props: {
   connection: AffiliateConnection;
   sales: AffiliateSale[];
   commissionRate: number;
+  pluginRelease?: PluginRelease | null;
+  pluginReleases?: PluginRelease[];
 }) {
   const [claimCode, setClaimCode] = useState<string | null>(null);
   const [expiresAt, setExpiresAt] = useState<string | null>(null);
@@ -43,13 +46,17 @@ export default function AffiliateNetwork(props: {
   const [copied, setCopied] = useState(false);
 
   const connected = props.connection?.connected;
-  // Version is defined ONCE here. It was previously hardcoded as a literal in
-  // three separate places (href, link text, download filename) and drifted:
-  // the dashboard still offered 1.0.4 for a week after 1.0.5 shipped, so every
-  // supplier downloaded the build without the async-reporting fixes.
-  const PLUGIN_VERSION = "1.0.5";
-  const PLUGIN_FILE = `viralpeps-affiliate-${PLUGIN_VERSION}.zip`;
-  const pluginUrl = `/downloads/${PLUGIN_FILE}`;
+  // The release comes from the plugin registry (src/lib/plugin-release.ts),
+  // which discovers the newest viralpeps-affiliate-<version>.zip in
+  // public/downloads and reads the version out of the plugin header itself.
+  // Nothing here is hardcoded: publishing a new build is just dropping the zip
+  // in. Previously the version was a literal in this file and it drifted — the
+  // dashboard offered 1.0.4 for a week after 1.0.5 shipped.
+  const release = props.pluginRelease ?? null;
+  const pluginUrl = release?.url ?? null;
+  const PLUGIN_FILE = release?.file ?? null;
+  const PLUGIN_VERSION = release?.version ?? null;
+  const superseded = (props.pluginReleases ?? []).slice(1);
 
   async function generateCode() {
     setBusy(true);
@@ -207,17 +214,57 @@ export default function AffiliateNetwork(props: {
                 1
               </span>
               <div>
-                <div className="font-medium text-gray-900">Download the plugin</div>
-                <a
-                  href={pluginUrl}
-                  className="mt-1 inline-block text-blue-700 hover:underline"
-                  download={PLUGIN_FILE}
-                >
-                  {PLUGIN_FILE}
-                </a>
-                <p className="mt-1 text-xs text-gray-500">
-                  Upload it as-is &mdash; no configuration or file editing needed.
-                </p>
+                <div className="font-medium text-gray-900">
+                  Download the plugin
+                  {PLUGIN_VERSION && (
+                    <span className="ml-2 rounded bg-gray-100 px-1.5 py-0.5 text-xs font-normal text-gray-600">
+                      v{PLUGIN_VERSION}
+                    </span>
+                  )}
+                </div>
+                {pluginUrl && PLUGIN_FILE ? (
+                  <>
+                    <a
+                      href={pluginUrl}
+                      className="mt-1 inline-block text-blue-700 hover:underline"
+                      download={PLUGIN_FILE ?? undefined}
+                    >
+                      {PLUGIN_FILE}
+                    </a>
+                    <p className="mt-1 text-xs text-gray-500">
+                      Upload it as-is &mdash; no configuration or file editing needed.
+                      {release?.sizeLabel ? ` ${release.sizeLabel}.` : ""}
+                    </p>
+                    {release?.sha256 && (
+                      <p className="mt-1 break-all text-[11px] text-gray-400">
+                        SHA-256 {release.sha256.slice(0, 16)}&hellip;
+                      </p>
+                    )}
+                    {superseded.length > 0 && (
+                      <p className="mt-1 text-[11px] text-gray-400">
+                        Older builds:{" "}
+                        {superseded.map((r, i) => (
+                          <span key={r.version}>
+                            {i > 0 ? ", " : ""}
+                            <a className="hover:underline" href={r.url}>
+                              {r.version}
+                            </a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
+                  </>
+                ) : (
+                  <p className="mt-1 text-xs text-amber-700">
+                    No plugin build is published yet. Contact us and we will send the
+                    current release directly.
+                  </p>
+                )}
+                {release?.warnings?.map((w) => (
+                  <p key={w} className="mt-1 text-[11px] text-amber-700">
+                    {w}
+                  </p>
+                ))}
               </div>
             </li>
             <li className="flex gap-3">

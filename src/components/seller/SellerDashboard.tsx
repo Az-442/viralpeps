@@ -6,6 +6,7 @@ import AffiliateNetwork from "./AffiliateNetwork";
 import TrustScoreIcon from "../TrustScoreIcon";
 import SellerSidebar from "./SellerSidebar";
 import DateRangeFilter, { DEFAULT_RANGE, type DateRange } from "../shared/DateRangeFilter";
+import type { PluginRelease } from "@/lib/plugin-release";
 
 export interface ClickRow {
   click_type: string;
@@ -319,6 +320,8 @@ export default function SellerDashboard(props: {
   badgeToken: string;
   email: string;
   affiliateJoinedAt: string | null;
+  pluginRelease: PluginRelease | null;
+  pluginReleases: PluginRelease[];
   affiliateConnection?: {
     connected: boolean;
     token_hint: string | null;
@@ -1279,6 +1282,8 @@ export default function SellerDashboard(props: {
               ignored_reason: (s as any).ignored_reason ?? null,
             }))}
             commissionRate={props.commissionRate}
+            pluginRelease={props.pluginRelease}
+            pluginReleases={props.pluginReleases}
           />
         )}
 
