@@ -474,7 +474,9 @@
         "contact": null
       },
       "checkedAt": "2026-11-16T17:37:03.968Z"
-    }
+    },
+    "entityType": "ltd",
+    "paymentMethod": "bank"
   },
   {
     "id": "kensington-labs",
