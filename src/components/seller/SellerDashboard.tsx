@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, type ReactNode } from "react";
+import { useState, useMemo, useEffect, type ReactNode } from "react";
 import SellerProfile from "./SellerProfile";
 import AffiliateNetwork from "./AffiliateNetwork";
 import TrustScoreIcon from "../TrustScoreIcon";
@@ -546,13 +546,34 @@ export default function SellerDashboard(props: {
   }, [props.products, productSearch, stockFilter, coaFilter, visibleFilter, hiddenProducts]);
 
   function toggleHidden(key: string) {
-    setHiddenProducts((prev) => {
-      const next = new Set(prev);
-      if (next.has(key)) next.delete(key);
-      else next.add(key);
-      return next;
-    });
+    const next = new Set(hiddenProducts);
+    if (next.has(key)) next.delete(key);
+    else next.add(key);
+    setHiddenProducts(next);
+
+    // Persist — the switch used to be client-only state and reset on refresh.
+    const [compoundSlug, dosage] = key.split("__");
+    fetch("/api/sellers/product", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ compoundSlug, dosage: dosage ?? "", hidden: next.has(key) }),
+    }).catch(() => {});
   }
+
+  // Load which listings the seller has hidden so the toggles survive a reload.
+  useEffect(() => {
+    let alive = true;
+    fetch("/api/sellers/product")
+      .then((r) => r.json())
+      .then((j) => {
+        if (!alive || !j?.ok || !Array.isArray(j.hidden)) return;
+        setHiddenProducts(new Set<string>(j.hidden));
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const embedSnippet = props.badgeToken
     ? `<script src="https://www.viralpeps.co.uk/trust-score.js" data-token="${props.badgeToken}" data-position="bottom-right" defer></script>`

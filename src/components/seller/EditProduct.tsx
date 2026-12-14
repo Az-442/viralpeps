@@ -25,6 +25,28 @@ export default function EditProduct(props: {
   const [provider, setProvider] = useState(props.provider);
   const [resultsUrl, setResultsUrl] = useState(props.coaUrl);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [detailsState, setDetailsState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+
+  async function saveDetails() {
+    setDetailsState("saving");
+    try {
+      const res = await fetch("/api/sellers/product", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          compoundSlug: props.compoundSlug,
+          dosage: props.dosage,
+          url: productUrl,
+          inStock: stock !== "Out of Stock",
+          active,
+        }),
+      });
+      const data = await res.json();
+      setDetailsState(data.ok ? "saved" : "error");
+    } catch {
+      setDetailsState("error");
+    }
+  }
 
   async function saveCoa() {
     setSaveState("saving");
@@ -108,6 +130,18 @@ export default function EditProduct(props: {
             <span className="text-sm text-gray-900 font-medium">Active</span>
           </label>
           <p className="text-xs text-gray-600 mt-1.5 ml-6.5">Uncheck to hide this product from the comparison site.</p>
+
+          <div className="flex items-center gap-3 mt-5">
+            <button
+              onClick={saveDetails}
+              disabled={detailsState === "saving"}
+              className="text-sm bg-[#0d3b66] text-white rounded-lg px-4 py-2 font-medium disabled:opacity-60"
+            >
+              {detailsState === "saving" ? "Saving…" : "Save details"}
+            </button>
+            {detailsState === "saved" && <span className="text-sm text-emerald-600 font-medium">Saved ✓</span>}
+            {detailsState === "error" && <span className="text-sm text-rose-600 font-medium">Save failed — try again.</span>}
+          </div>
         </div>
 
         {/* Pricing */}

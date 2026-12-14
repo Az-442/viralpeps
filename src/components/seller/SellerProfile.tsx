@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function SellerProfile(props: {
   slug: string;
@@ -21,6 +21,30 @@ export default function SellerProfile(props: {
   const [status, setStatus] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
+  // Load the seller's saved profile so the fields show what is actually stored
+  // (previously the form always opened blank — every visit looked unsaved).
+  useEffect(() => {
+    let alive = true;
+    fetch("/api/sellers/me")
+      .then((r) => r.json())
+      .then((j) => {
+        if (!alive || !j?.ok || !j.profile) return;
+        const p = j.profile;
+        if (p.company_name) setCompanyName(p.company_name);
+        if (p.contact_email) setContactEmail(p.contact_email);
+        if (p.contact_phone) setContactPhone(p.contact_phone);
+        if (p.address) setAddress(p.address);
+        if (p.ruo_statement) setRuo(p.ruo_statement);
+        if (p.shipping_info) setShipping(p.shipping_info);
+        if (p.entity_type) setEntityType(p.entity_type);
+        if (p.payment_method) setPaymentMethod(p.payment_method);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   async function save() {
     setSaving(true);
     setStatus(null);
@@ -40,7 +64,10 @@ export default function SellerProfile(props: {
         }),
       });
       const j = await r.json();
-      setStatus(j.ok ? "Saved ✓" : `Error: ${j.error ?? "unknown"}`);
+      if (!j.ok) setStatus(`Error: ${j.error ?? "unknown"}`);
+      else if (j.review === "pending")
+        setStatus("Saved ✓ — entity/payment claim sent for review. Points are added once approved.");
+      else setStatus("Saved ✓");
     } catch (e) {
       setStatus("Network error");
     } finally {

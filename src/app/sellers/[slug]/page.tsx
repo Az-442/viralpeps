@@ -38,10 +38,12 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
   if (!vendor) notFound();
   const trust = getTrustScore(vendor.name);
 
+  // No LIMIT: the seller needs their full click history. The stats block below
+  // still uses SQL aggregates, so this only affects the raw event list.
   const clicks = await sql`
     SELECT click_type, compound_slug, ref_page, visitor_id, created_at
     FROM clicks WHERE vendor_slug = ${slug} AND traffic_class = 'human'
-    ORDER BY created_at DESC LIMIT 500
+    ORDER BY created_at DESC
   `;
   const clickRows = (clicks.rows as Array<{
     click_type: string;
