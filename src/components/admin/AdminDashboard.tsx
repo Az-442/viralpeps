@@ -217,7 +217,7 @@ export default function AdminDashboard({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ slug, action }),
       });
-      if (r.ok) setReviewDecided((p) => ({ ...p, [slug]: action }));
+      if (r.ok) setReviewDecided((p) => ({ ...p, [slug]: action === "approve" ? "approved" : "rejected" }));
     } catch {
       /* no-op */
     }
@@ -234,7 +234,7 @@ export default function AdminDashboard({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ id, action }),
       });
-      if (r.ok) setClaimDecided((p) => ({ ...p, [id]: action }));
+      if (r.ok) setClaimDecided((p) => ({ ...p, [id]: action === "approve" ? "approved" : "rejected" }));
     } catch {
       /* no-op */
     }
