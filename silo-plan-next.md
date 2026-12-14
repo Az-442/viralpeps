@@ -2104,3 +2104,10 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Data: src/data/ghrp-2-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (pralmorelin) framing, 32 listings, per-mg IS comparable.
 - Hub tiles wired in /compounds/[slug] (bg-indigo-50) + spoken manifest/stats/rows in /compound-guides/[slug].
 - **Next in queue: `hexarelin`** (Tier 2 — next unregistered after ghrp-2).
+
+## ✅ DONE — Hexarelin silo (13 Dec 2026)
+- commit `3861f6d1` · 6 spokes, build passed, all 6 prerendered + in sitemap, 6 hub tiles verified in static HTML
+- where-to-buy-hexarelin-uk · cheapest-hexarelin-uk · hexarelin-price-comparison-uk · buy-hexarelin-online-uk · hexarelin-uk-supplier · best-hexarelin-peptide
+- Data: src/data/hexarelin-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (examorelin) framing, 17 vendors / 37 source entries, per-mg comparable. Word counts 1244–1687.
+- Hub tiles wired in /compounds/[slug] (bg-indigo-50) + spoke manifest/stats/rows in /compound-guides/[slug]. CompoundKey union extended with "hexarelin".
+- **Next in queue: `dsip`** (Tier 2 — next unregistered after hexarelin).

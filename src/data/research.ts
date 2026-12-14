@@ -2588,6 +2588,17 @@ export const guides: ResearchArticle[] = [
     tags: ["survodutide", "fat-loss", "weight-loss", "glucagon", "glp-1", "estimand", "synchronize", "liver-fat", "masld", "cvot", "body-composition"],
   },
   {
+    title: "Mazdutide Fat Loss: What GLORY-1 and GLORY-2 Recorded",
+    desc: "Mazdutide fat loss, read by estimand: 16mg US phase 2 at −18.1%, a 20% discontinuation rate at that dose, and no body-composition data published at all.",
+    category: "Guide",
+    section: "goals",
+    compound: "Mazdutide",
+    slug: "mazdutide-fat-loss-results",
+    image: "mazdutide-fat-loss-results",
+    minutes: 13,
+    tags: ["mazdutide", "fat-loss", "weight-loss", "glucagon", "glp-1", "estimand", "glory-1", "glory-2", "body-composition", "lean-mass", "ibi362"],
+  },
+  {
     title: "Mazdutide User Reports: What Chinese and UK Threads Say",
     desc: "Mazdutide user reports examined: 22 real accounts, why almost everyone stacks it with tirzepatide, and the heart-rate fear no trial measures.",
     category: "Guide",

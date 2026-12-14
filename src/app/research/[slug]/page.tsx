@@ -48,6 +48,7 @@ import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-rep
 import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 import { selankUserReportsContent } from "@/data/research-content-selank-user-reports";
 import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
+import { mazdutideFatLossResultsContent } from "@/data/research-content-mazdutide-fat-loss-results";
 
 const EXTRA_CONTENT = {
   ...dsipContent,
@@ -89,6 +90,7 @@ const EXTRA_CONTENT = {
   ...tirzepatideFatLossResultsContent,
   ...survodutideUserReportsContent,
   ...survodutideFatLossResultsContent,
+  ...mazdutideFatLossResultsContent,
   ...mazdutideUserReportsContent,
   ...ghkCuUserReportsContent,
   ...semaxUserReportsContent,
@@ -107,6 +109,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "retatrutide-user-reports": "What Retatrutide Users Report, and Why the Numbers Do Not Add Up",
   "survodutide-user-reports": "What Survodutide Users Say, When Fewer Than Ten Have Said Anything",
   "survodutide-fat-loss-results": "What Survodutide Trials Measured, and What They Left Out",
+  "mazdutide-fat-loss-results": "What Mazdutide Trials Weighed, and What They Never Measured",
   "mazdutide-user-reports": "What Mazdutide Users Report, and Why Almost All of Them Stack It",
   "ghk-cu-user-reports": "Copper Peptide User Reports, Counted Two Ways and Checked Once",
   "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
