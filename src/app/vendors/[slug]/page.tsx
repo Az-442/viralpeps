@@ -13,6 +13,7 @@ import { getBreadcrumbs } from "@/data/breadcrumbs";
 import { getVendorStats } from "@/data/vendor-stats";
 import { getTrustScore } from "@/lib/trust-score";
 import { JsonLd, vendorOrganization } from "@/components/JsonLd";
+import VendorCoaList from "@/components/VendorCoaList";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
@@ -571,6 +572,9 @@ export default async function VendorPage({ params }: { params: Promise<{ slug: s
           </div>
         </div>
       </div>
+
+      {/* PER-PRODUCT COAs saved by the supplier */}
+      <VendorCoaList vendorSlug={vendor.slug} />
 
       {/* TRUSTSCORE EXPLANATION */}
       <div className="max-w-[76rem] mx-auto px-4 pb-12">

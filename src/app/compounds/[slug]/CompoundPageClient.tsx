@@ -371,6 +371,24 @@ export default function CompoundPageClient({
   // FAQ accordion — first item open by default
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
+  // Supplier-managed listing overrides (hidden rows, stock flag, buy link).
+  // The comparison page is force-static so these cannot be read at build time;
+  // fetch them once client-side and apply to the table.
+  type Override = { vendorSlug: string; compoundSlug: string; dosage: string; hidden: boolean; url: string | null; inStock: boolean | null };
+  const [overrides, setOverrides] = useState<Override[]>([]);
+  useEffect(() => {
+    let alive = true;
+    fetch("/api/vendors/overrides")
+      .then((r) => r.json())
+      .then((d) => {
+        if (alive && d?.ok && Array.isArray(d.overrides)) setOverrides(d.overrides);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   // Compare mode — active when 2+ vendors selected
   const isCompareMode = selectedVendors.size >= 2;
 
@@ -441,6 +459,34 @@ export default function CompoundPageClient({
   const displayedSources = useMemo(() => {
     let list = [...sortedSources];
 
+    // Apply supplier-managed overrides: drop hidden rows, swap URL / stock.
+    if (overrides.length > 0) {
+      const slugByVendorName = new Map(vendors.map((v) => [v.name, v.slug]));
+      const key = (vendorName: string, slug: string, dosage: string) =>
+        `${vendorName}__${slug}__${String(dosage ?? "").trim()}`;
+      const byKey = new Map<string, Override>();
+      for (const o of overrides) byKey.set(key(o.vendorSlug, o.compoundSlug, o.dosage), o);
+      const compoundSlug = String(compound?.slug ?? "");
+      list = list
+        .filter((s: any) => {
+          const vSlug = slugByVendorName.get(s.vendor);
+          if (!vSlug) return true;
+          const o = byKey.get(key(vSlug, compoundSlug, s.dosage));
+          return !(o && o.hidden);
+        })
+        .map((s: any) => {
+          const vSlug = slugByVendorName.get(s.vendor);
+          if (!vSlug) return s;
+          const o = byKey.get(key(vSlug, compoundSlug, s.dosage));
+          if (!o) return s;
+          return {
+            ...s,
+            url: o.url ?? s.url,
+            inStock: o.inStock == null ? s.inStock : o.inStock,
+          };
+        });
+    }
+
     // Compare mode — filter to only selected vendors
     if (isCompareMode) {
       list = list.filter((s) => selectedVendors.has(s.vendor));
@@ -491,7 +537,7 @@ export default function CompoundPageClient({
       }
     }
     return list;
-  }, [sortedSources, selectedDosage, sortBy, vendors, isCompareMode, selectedVendors]);
+  }, [sortedSources, selectedDosage, sortBy, vendors, isCompareMode, selectedVendors, overrides, compound]);
 
   // Stats (use props instead of recalculating)
   const supplierCount = uniqueSuppliers;

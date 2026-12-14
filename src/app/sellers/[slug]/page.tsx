@@ -38,6 +38,15 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
   if (!vendor) notFound();
   const trust = getTrustScore(vendor.name);
 
+  // Seller self-edited company details live in seller_profiles. The display
+  // name uses the supplier's own company_name when they've set one, so the
+  // dashboard header reflects their edit immediately (vendors.json stays the
+  // canonical public name until the owner applies it).
+  const profRow = await sql`SELECT * FROM seller_profiles WHERE seller_slug = ${slug}`;
+  const prof = (profRow.rows[0] ?? null) as Record<string, unknown> | null;
+  const displayName =
+    (typeof prof?.company_name === "string" && prof.company_name.trim()) || vendor.name;
+
   // No LIMIT: the seller needs their full click history. The stats block below
   // still uses SQL aggregates, so this only affects the raw event list.
   const clicks = await sql`
@@ -225,7 +234,7 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
   return (
     <SellerDashboard
       slug={slug}
-      name={vendor.name}
+      name={displayName}
       trustScore={trust.score}
       trustTicks={trust.ticks}
       commissionRate={seller.commission_rate == null ? 20 : Number(seller.commission_rate)}
