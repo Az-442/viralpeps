@@ -1,0 +1,688 @@
+[
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "BPC-157 / TB-500 Mix",
+  "slug": "bpc-157-tb-500-mix",
+  "url": "https://peptidesuk4u.co.uk/product/the-wolverine-stack-bpc-157-tb-500",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Melanotan II",
+  "slug": "melanotan-ii",
+  "url": "https://www.proformapeptides.co.uk/product/mt2/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Reta Research",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://retaresearch.co/products/tirz-20mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Midshire Labs",
+  "compound": "Bacteriostatic Water",
+  "slug": "bacteriostatic-water",
+  "url": "https://midshirelabs.co.uk/products/bacteriostatic-water/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Semaglutide",
+  "slug": "semaglutide",
+  "url": "https://peptidesuk4u.co.uk/product/semaglutide-30mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "SLU-PP-332 5mg",
+  "slug": "slu-pp-332",
+  "url": "https://drpresearch.co.uk/product/dr-p-slu-pp-332-5mg-research-only-peptide-for-laboratory-use-only/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Melanotan II",
+  "slug": "melanotan-ii",
+  "url": "https://peptidesuk4u.co.uk/product/mt2-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "IGF-1 DES",
+  "slug": "igf-1-des",
+  "url": "https://www.proformapeptides.co.uk/product/igf-1-des-1mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Bacteriostatic Water",
+  "slug": "bacteriostatic-water",
+  "url": "https://bluewellpeptides.com/product/10ml-bacteriostatic-mixing-water/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "NAD+",
+  "slug": "nad-plus",
+  "url": "https://peptidesuk4u.co.uk/product/nad-plus-500mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Tide Labs",
+  "compound": "BPC-157 + TB500 Research Kit",
+  "slug": "bpc-157-tb500-bacteriostatic-water-research-kit",
+  "url": "https://tidelabs.co.uk/products/bpc-157-tb500-bacteriostatic-water-research-kit",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://peptidesuk4u.co.uk/product/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Union Biolabs",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://unionbiolabs.net/product/selank-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "ARA-290",
+  "slug": "ara-290",
+  "url": "https://bluewellpeptides.com/product/ara-290-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "ADAMAX 5mg",
+  "slug": "adamax",
+  "url": "https://bluewellpeptides.com/product/adamax-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "BPC-157",
+  "slug": "bpc-157",
+  "url": "https://peptidesuk4u.co.uk/product/bpc-157-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Epitalon",
+  "slug": "epitalon",
+  "url": "https://peptidesuk4u.co.uk/product/epithalon-50mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Cagrilintide",
+  "slug": "cagrilintide",
+  "url": "https://peptidesuk4u.co.uk/product/cagrilintide-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "Sermorelin",
+  "slug": "sermorelin",
+  "url": "https://drpresearch.co.uk/product/dr-p-sermorelin-5mg-research-only-peptide-for-laboratory-use-only/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Reta Research",
+  "compound": "Semaglutide",
+  "slug": "semaglutide",
+  "url": "https://retaresearch.co/products/sema",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Acetic Acid 0.6% Solution 10ml",
+  "slug": "acetic-acid-reconstitution-solvent-10ml",
+  "url": "https://peptidesuk4u.co.uk/product/acetic-acid-water-3ml",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Glow",
+  "slug": "glow",
+  "url": "https://peptidesuk4u.co.uk/product/glow",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Ipamorelin",
+  "slug": "ipamorelin",
+  "url": "https://peptidesuk4u.co.uk/product/ipamorelin-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Semaglutide",
+  "slug": "semaglutide",
+  "url": "https://peptidesuk4u.co.uk/product/semaglutide-30mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tesamorelin",
+  "slug": "tesamorelin",
+  "url": "https://peptidesuk4u.co.uk/product/tesamorelin-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Omnichems",
+  "compound": "Melanotan II",
+  "slug": "melanotan-ii",
+  "url": "https://omnichems.co.uk/product/mt-ii-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://peptidesuk4u.co.uk/product/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "Tesamorelin",
+  "slug": "tesamorelin",
+  "url": "https://drpresearch.co.uk/product/dr-p-tesamorelin-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Bacteriostatic Water",
+  "slug": "bacteriostatic-water",
+  "url": "https://peptidesuk4u.co.uk/product/bacteriostatic-water-10ml",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Apex Pharma",
+  "compound": "NAD+",
+  "slug": "nad-plus",
+  "url": "https://www.apex-pharma.co.uk/product/nad-100mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Ascend Peptides UK",
+  "compound": "AOD-9604",
+  "slug": "aod-9604",
+  "url": "https://ascendpeptidesuk.com/products/aod-9604-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "GHK-Cu",
+  "slug": "ghk-cu",
+  "url": "https://peptidesuk4u.co.uk/product/ghk-cu-100mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "CJC-1295 + Ipamorelin Blend",
+  "slug": "cjc-1295-ipamorelin-blend",
+  "url": "https://peptidesuk4u.co.uk/product/cjc-1295-ipamorelin-blend",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Semax",
+  "slug": "semax",
+  "url": "https://peptidesuk4u.co.uk/product/semax-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "ADAMAX 5mg",
+  "slug": "adamax",
+  "url": "https://peptidesuk4u.co.uk/product/adamax-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "PT-141 (Bremelanotide)",
+  "slug": "pt-141-bremelanotide",
+  "url": "https://bluewellpeptides.com/product/pt-141-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "BPC-157",
+  "slug": "bpc-157",
+  "url": "https://peptidesuk4u.co.uk/product/bpc-157-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Sermorelin",
+  "slug": "sermorelin",
+  "url": "https://bluewellpeptides.com/product/sermorelin-grf-1-29-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Polygon Peptides",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://polygonpeptides.co.uk/product/tr10/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Glutathione 1500mg",
+  "slug": "glutathione",
+  "url": "https://peptidesuk4u.co.uk/product/glutathione-1500",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "PT-141 (Bremelanotide)",
+  "slug": "pt-141-bremelanotide",
+  "url": "https://peptidesuk4u.co.uk/product/pt-141-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "IGF-1 LR3",
+  "slug": "igf-1-lr3",
+  "url": "https://peptidesuk4u.co.uk/product/igf-1-lr3-1mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Reta Research",
+  "compound": "Bacteriostatic Water",
+  "slug": "bacteriostatic-water",
+  "url": "https://retaresearch.co/products/bacteriorastic-water-10ml",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Melanotan I",
+  "slug": "melanotan-i",
+  "url": "https://peptidesuk4u.co.uk/product/melanotan-1-mt-1-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Cagrilintide",
+  "slug": "cagrilintide",
+  "url": "https://peptidesuk4u.co.uk/product/cagrilintide-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Thymosin Alpha-1",
+  "slug": "thymosin-alpha-1",
+  "url": "https://www.proformapeptides.co.uk/product/thymosin-alpha-1-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://www.proformapeptides.co.uk/product/selank-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Melanotan II",
+  "slug": "melanotan-ii",
+  "url": "https://bluewellpeptides.com/product/melanotan-2-mt2-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "SLU-PP-332 5mg",
+  "slug": "slu-pp-332",
+  "url": "https://drpresearch.co.uk/product/dr-p-slu-pp-332-5mg-research-only-peptide-for-laboratory-use-only/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://peptidesuk4u.co.uk/product/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Reta Research",
+  "compound": "Cagrilintide",
+  "slug": "cagrilintide",
+  "url": "https://retaresearch.co/products/cagrilintide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Oxytocin",
+  "slug": "oxytocin",
+  "url": "https://bluewellpeptides.com/product/oxytocin-acetate-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "CJC-1295 + Ipamorelin Blend",
+  "slug": "cjc-1295-ipamorelin-blend",
+  "url": "https://drpresearch.co.uk/product/dr-p-hulk-stack-10mg-ipamorelin-5mg-cjc-w-o-dac-5mg-research-grade-material-for-laboratory-use-only/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "AOD-9604",
+  "slug": "aod-9604",
+  "url": "https://peptidesuk4u.co.uk/product/aod-9604-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Apex Pharma Labs",
+  "compound": "GHK-Cu",
+  "slug": "ghk-cu",
+  "url": "https://apexpharmalabs.co.uk/shop/peptide-pens/ghk-cu-pen-100mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Semax",
+  "slug": "semax",
+  "url": "https://bluewellpeptides.com/product/semax-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Eloralintide",
+  "slug": "eloralintide",
+  "url": "https://peptidesuk4u.co.uk/product/eloralintide-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Ascend Peptides UK",
+  "compound": "AOD-9604",
+  "slug": "aod-9604",
+  "url": "https://ascendpeptidesuk.com/products/aod-9604/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://peptidesuk4u.co.uk/product/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "AllMyPeptides",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://allmypeptides.com/product/retatrutide/",
+  "err": "HTTPError: HTTP Error 410: Gone"
+ },
+ {
+  "vendor": "Stratford Peptides",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://www.stratfordpeptides.com/products/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "SS-31",
+  "slug": "ss-31",
+  "url": "https://peptidesuk4u.co.uk/product/ss-31-50mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Semax",
+  "slug": "semax",
+  "url": "https://www.proformapeptides.co.uk/product/semax-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "MyPep Biotech",
+  "compound": "DSIP (Delta Sleep-Inducing Peptide)",
+  "slug": "dsip",
+  "url": "https://mypepbiotech.co.uk/product/dsip-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "KPV",
+  "slug": "kpv",
+  "url": "https://peptidesuk4u.co.uk/product/kpv-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "SS-31",
+  "slug": "ss-31",
+  "url": "https://bluewellpeptides.com/product/ss-31-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "DSIP (Delta Sleep-Inducing Peptide)",
+  "slug": "dsip",
+  "url": "https://www.proformapeptides.co.uk/product/dsip-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Apex Pharma",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://www.apex-pharma.co.uk/product/selank-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Reta Research",
+  "compound": "Retatrutide",
+  "slug": "retatrutide",
+  "url": "https://retaresearch.co/products/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Thymosin Alpha-1",
+  "slug": "thymosin-alpha-1",
+  "url": "https://bluewellpeptides.com/product/thymosin-alpha-1-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "ARA-290",
+  "slug": "ara-290",
+  "url": "https://www.proformapeptides.co.uk/product/ara-290-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Semaglutide",
+  "slug": "semaglutide",
+  "url": "https://peptidesuk4u.co.uk/product/semaglutide-30mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "DSIP (Delta Sleep-Inducing Peptide)",
+  "slug": "dsip",
+  "url": "https://peptidesuk4u.co.uk/product/dsip-15mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "PE-22-28 10mg",
+  "slug": "pe-22-28",
+  "url": "https://peptidesuk4u.co.uk/product/pe-22-28-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Tesamorelin",
+  "slug": "tesamorelin",
+  "url": "https://bluewellpeptides.com/product/tesamorelin-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Dermorphin 5mg",
+  "slug": "dermorphin",
+  "url": "https://bluewellpeptides.com/product/dermorphin-5mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Stratford Peptides",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://www.stratfordpeptides.com/products/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Mazdutide",
+  "slug": "mazdutide",
+  "url": "https://peptidesuk4u.co.uk/product/mazdutide-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Ascend Peptides UK",
+  "compound": "Tesamorelin",
+  "slug": "tesamorelin",
+  "url": "https://ascendpeptidesuk.com/products/tesamorelin-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Semax",
+  "slug": "semax",
+  "url": "https://www.proformapeptides.co.uk/product/semax-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Tesamorelin",
+  "slug": "tesamorelin",
+  "url": "https://www.proformapeptides.co.uk/product/tesamorelin-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Dr P Research",
+  "compound": "Sermorelin",
+  "slug": "sermorelin",
+  "url": "https://drpresearch.co.uk/product/dr-p-sermorelin-5mg-research-only-peptide-for-laboratory-use-only/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Proforma Peptides",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://www.proformapeptides.co.uk/product/selank-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Bluewell Peptides",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://bluewellpeptides.com/product/selank-10mg-peptide/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "JGPep+",
+  "compound": "NAD+",
+  "slug": "nad-plus",
+  "url": "https://jgpeptidesplus.com/product/nad-plus-1000mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "ARA-290",
+  "slug": "ara-290",
+  "url": "https://peptidesuk4u.co.uk/product/ara290-16mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Tirzepatide",
+  "slug": "tirzepatide",
+  "url": "https://peptidesuk4u.co.uk/product/tirzepatide",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "MOTS-c",
+  "slug": "mots-c",
+  "url": "https://peptidesuk4u.co.uk/product/mots-c-40mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Apex Pharma Labs",
+  "compound": "MOTS-c",
+  "slug": "mots-c",
+  "url": "https://apexpharmalabs.co.uk/shop/peptide-pens/mots-c-pen-20mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "KLOW",
+  "slug": "klow",
+  "url": "https://peptidesuk4u.co.uk/product/klow",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Peptides UK 4U",
+  "compound": "Selank",
+  "slug": "selank",
+  "url": "https://peptidesuk4u.co.uk/product/selank-10mg",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Tide Labs",
+  "compound": "KLOW",
+  "slug": "klow",
+  "url": "https://tidelabs.co.uk/products/systemic-repair-kit-ghk-bpc-tb-kpv",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "vendor": "Apex Pharma",
+  "compound": "Semax",
+  "slug": "semax",
+  "url": "https://www.apex-pharma.co.uk/product/semax-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ }
+]
