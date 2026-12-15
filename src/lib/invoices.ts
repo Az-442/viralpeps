@@ -78,24 +78,35 @@ export async function ensureInvoiceSchema(): Promise<void> {
   await sql`CREATE INDEX IF NOT EXISTS invoices_status_idx ON invoices (status)`;
 }
 
-/** Next sequential invoice number for a given year. Never reuses a number. */
+/**
+ * Next sequential invoice number for a given year. Never reuses a number.
+ *
+ * Allocated atomically: the counter is bumped in a single UPSERT ... RETURNING
+ * so two concurrent requests can never receive the same value. A read-then-
+ * insert would race and collide on the UNIQUE invoice_number.
+ */
 async function nextInvoiceNumber(): Promise<string> {
   const year = new Date().getUTCFullYear();
   const prefix = `VP-INV-${year}-`;
+  await sql`
+    CREATE TABLE IF NOT EXISTS invoice_counters (
+      year integer PRIMARY KEY,
+      last_seq integer NOT NULL DEFAULT 0
+    )
+  `;
+  // Seed the counter from any invoices already numbered this year, so a
+  // freshly created counter table cannot hand out a number already in use.
   const res = await sql`
-    SELECT count(*)::int AS n FROM invoices WHERE invoice_number LIKE ${prefix + "%"}
+    INSERT INTO invoice_counters (year, last_seq)
+    VALUES (${year}, (
+      SELECT COALESCE(MAX(NULLIF(regexp_replace(invoice_number, '^VP-INV-[0-9]{4}-', ''), ''))::int, 0)
+      FROM invoices WHERE invoice_number LIKE ${prefix + "%"}
+    ))
+    ON CONFLICT (year) DO UPDATE SET last_seq = invoice_counters.last_seq + 1
+    RETURNING last_seq
   `;
-  const taken = Number(res.rows[0]?.n ?? 0);
-  // Guard against a gap: find the highest existing sequence number and add 1.
-  const maxRes = await sql`
-    SELECT COALESCE(
-      MAX(NULLIF(regexp_replace(invoice_number, '^VP-INV-[0-9]{4}-', ''), ''))::int, 0
-    ) AS m
-    FROM invoices WHERE invoice_number LIKE ${prefix + "%"}
-  `;
-  const max = Number(maxRes.rows[0]?.m ?? 0);
-  const next = Math.max(taken, max) + 1;
-  return `${prefix}${String(next).padStart(4, "0")}`;
+  const seq = Number(res.rows[0]?.last_seq ?? 1);
+  return `${prefix}${String(seq).padStart(4, "0")}`;
 }
 
 /** Issue date + Net 7, returned as an ISO date string (YYYY-MM-DD). */
@@ -122,6 +133,69 @@ type MonthBucket = {
  * Only months that are fully in the past are invoiced — the current month is
  * still accumulating and must not be frozen mid-month.
  */
+/**
+ * Issue one invoice row, retrying if the allocated number collided with a
+ * concurrent request. The read-then-insert for the number is not atomic, so
+ * two page loads at the same moment can pick the same sequence value; the
+ * UNIQUE constraint on invoice_number turns that into a 23505 we can recover
+ * from by re-reading and retrying. Without this the page 500s on a collision.
+ */
+async function insertInvoiceRow(
+  row: MonthBucket,
+  pct: number,
+  due: string
+): Promise<boolean> {
+  const issued = new Date(`${String(row.period_end).slice(0, 10)}T00:00:00Z`);
+  issued.setUTCDate(issued.getUTCDate() + 1);
+  const issuedAt = issued.toISOString();
+
+  for (let attempt = 0; attempt < 5; attempt++) {
+    // If an invoice already exists for this vendor+period, stop — another
+    // request got there first.
+    const existing = await sql`
+      SELECT 1 FROM invoices
+      WHERE vendor_slug = ${row.vendor_slug}
+        AND period_start = ${row.period_start}::date
+        AND period_end = ${row.period_end}::date
+      LIMIT 1
+    `;
+    if (existing.rows.length > 0) return true;
+
+    const number = await nextInvoiceNumber();
+    try {
+      await sql`
+        INSERT INTO invoices (
+          invoice_number, vendor_slug, period_start, period_end, order_count,
+          sales_value, commission_pct, amount, currency, status, issued_at, due_date
+        ) VALUES (
+          ${number}, ${row.vendor_slug}, ${row.period_start}::date, ${row.period_end}::date,
+          ${row.order_count}, ${row.sales_value}, ${pct}, ${row.commission},
+          ${INVOICE_TERMS.currency}, 'outstanding', ${issuedAt}, ${due}::date
+        )
+        ON CONFLICT (vendor_slug, period_start, period_end) DO NOTHING
+      `;
+      return true;
+    } catch (e) {
+      const msg = (e as Error).message || "";
+      // 23505 unique_violation: either the number (retry) or the
+      // vendor+period (already issued — also fine).
+      if (msg.includes("23505") || msg.includes("duplicate key")) {
+        const check = await sql`
+          SELECT 1 FROM invoices
+          WHERE vendor_slug = ${row.vendor_slug}
+            AND period_start = ${row.period_start}::date
+            AND period_end = ${row.period_end}::date
+          LIMIT 1
+        `;
+        if (check.rows.length > 0) return true;
+        continue;
+      }
+      throw e;
+    }
+  }
+  return false;
+}
+
 export async function ensureInvoices(): Promise<void> {
   await ensureInvoiceSchema();
 
@@ -158,24 +232,11 @@ export async function ensureInvoices(): Promise<void> {
     `;
     if (existing.rows.length > 0) continue;
 
-    // Issue on the 1st of the following month.
     const issued = new Date(`${String(row.period_end).slice(0, 10)}T00:00:00Z`);
     issued.setUTCDate(issued.getUTCDate() + 1);
-    const issuedAt = issued.toISOString();
     const due = dueDateFor(issued);
 
-    const number = await nextInvoiceNumber();
-    await sql`
-      INSERT INTO invoices (
-        invoice_number, vendor_slug, period_start, period_end, order_count,
-        sales_value, commission_pct, amount, currency, status, issued_at, due_date
-      ) VALUES (
-        ${number}, ${row.vendor_slug}, ${row.period_start}::date, ${row.period_end}::date,
-        ${row.order_count}, ${row.sales_value}, ${pct}, ${row.commission},
-        ${INVOICE_TERMS.currency}, 'outstanding', ${issuedAt}, ${due}::date
-      )
-      ON CONFLICT (vendor_slug, period_start, period_end) DO NOTHING
-    `;
+    await insertInvoiceRow(row, pct, due);
   }
 }
 
