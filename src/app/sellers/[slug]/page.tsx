@@ -4,6 +4,7 @@ import { sql } from "@vercel/postgres";
 import { findSellerBySession } from "@/lib/seller-auth";
 import { getTrustScore } from "@/lib/trust-score";
 import { getPluginRegistry, type PluginRelease } from "@/lib/plugin-release";
+import { getAffiliateRequests } from "@/lib/affiliate-requests";
 import vendorsData from "@/data/vendors.json";
 import compoundsData from "@/data/compounds.json";
 import SellerDashboard from "@/components/seller/SellerDashboard";
@@ -150,6 +151,17 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
   // Plugin releases are discovered from public/downloads, not hardcoded here.
   const plugin = getPluginRegistry();
 
+  // Has this supplier already requested to join? Read straight from the same
+  // repo log the join endpoint writes to, so the button shows "Request sent"
+  // across page reloads instead of letting them request twice.
+  const affiliateRequests = await getAffiliateRequests();
+  const myRequest = affiliateRequests.find((r) => r.slug === slug) ?? null;
+  const pendingRequest =
+    myRequest && (!seller.affiliate_joined_at ||
+      new Date(myRequest.requestedAt) > new Date(seller.affiliate_joined_at))
+      ? myRequest.requestedAt
+      : null;
+
   const perProduct = await sql`
     SELECT compound_slug, count(*)::int AS n
     FROM clicks WHERE vendor_slug = ${slug} AND compound_slug IS NOT NULL AND traffic_class = 'human'
@@ -242,6 +254,7 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
       badgeToken={seller.badge_token ?? ""}
       email={seller.email}
       affiliateJoinedAt={seller.affiliate_joined_at ?? null}
+      affiliateRequestedAt={pendingRequest}
       pluginRelease={plugin.latest}
       pluginReleases={plugin.all}
       affiliateConnection={{

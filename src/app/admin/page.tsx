@@ -218,12 +218,16 @@ export default async function AdminPage() {
     affiliateApproved[s.slug] = s.affiliate_joined_at ?? null;
   }
 
-  // Only surface requests that are still outstanding. A request whose supplier
-  // already has affiliate_joined_at set has been dealt with, so it must not be
-  // counted in the banner badge or listed in the tab.
-  const affiliateRequests: AffiliateRequest[] = allAffiliateRequests.filter(
-    (r) => !affiliateApproved[r.slug]
-  );
+  // Surface every request from the repo log unless it has been superseded: a
+  // supplier is only "dealt with" once approved AFTER they asked. Comparing the
+  // two timestamps means a supplier who joined earlier and re-requests today
+  // shows up again — filtering on affiliate_joined_at alone silently swallowed
+  // Raccoon's 15 Dec request because they were approved on 27 Nov.
+  const affiliateRequests: AffiliateRequest[] = allAffiliateRequests.filter((r) => {
+    const approvedAt = affiliateApproved[r.slug];
+    if (!approvedAt) return true;
+    return new Date(r.requestedAt).getTime() > new Date(approvedAt).getTime();
+  });
 
   // Pending profile reviews (score-affecting entity/payment claims awaiting approval).
   const reviewResult = await sql`

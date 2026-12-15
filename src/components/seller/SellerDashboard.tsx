@@ -599,6 +599,7 @@ export default function SellerDashboard(props: {
   badgeToken: string;
   email: string;
   affiliateJoinedAt: string | null;
+  affiliateRequestedAt?: string | null;
   pluginRelease: PluginRelease | null;
   pluginReleases: PluginRelease[];
   affiliateConnection?: {
@@ -626,7 +627,9 @@ export default function SellerDashboard(props: {
   const [productFilter, setProductFilter] = useState<string>("all");
   const [tab, setTab] = useState<Tab>("dashboard");
   const [copied, setCopied] = useState(false);
-  const [joinState, setJoinState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [joinState, setJoinState] = useState<"idle" | "sending" | "sent" | "error">(
+    props.affiliateRequestedAt ? "sent" : "idle"
+  );
   const [hoverBar, setHoverBar] = useState<{ x: number; y: number; label: string; n: number } | null>(null);
   const [hoverHeat, setHoverHeat] = useState<{ x: number; y: number; label: string; n: number } | null>(null);
   const [rankSearch, setRankSearch] = useState("");
@@ -920,7 +923,7 @@ export default function SellerDashboard(props: {
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900">
       {/* ── Sidebar ── */}
-      <SellerSidebar name={props.name} slug={props.slug} active={tab} onSelect={(id) => setTab(id as Tab)} />
+      <SellerSidebar name={props.name} slug={props.slug} active={tab} onSelect={(id) => setTab(id as Tab)} affiliateJoined={!!props.affiliateJoinedAt} />
 
       {/* ── Main ── */}
       <div className="ml-64 p-6">
@@ -957,6 +960,11 @@ export default function SellerDashboard(props: {
             <div className="bg-white border border-gray-200 rounded-xl p-5 mb-5">
               <div className="flex items-center justify-between mb-2">
                 <h2 className="font-semibold">Affiliate program</h2>
+                {props.affiliateJoinedAt ? (
+                  <span className="text-xs font-medium px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
+                    Active ✓
+                  </span>
+                ) : (
                 <button
                   onClick={joinAffiliate}
                   disabled={joinState === "sending" || joinState === "sent"}
@@ -976,9 +984,14 @@ export default function SellerDashboard(props: {
                     ? "Retry"
                     : "Join program"}
                 </button>
+                )}
               </div>
               <p className="text-sm text-gray-700">
-                Pay only for the sales we actually send you. No monthly fees, no minimums.
+                {props.affiliateJoinedAt
+                  ? "You're on the affiliate programme. Your store is connected below."
+                  : joinState === "sent"
+                  ? "Request received — we'll review and approve your store shortly."
+                  : "Pay only for the sales we actually send you. No monthly fees, no minimums."}
               </p>
               <div className="grid grid-cols-3 gap-4 mt-4">
                 <div className="bg-gray-50 border border-gray-100 rounded-lg p-3">
@@ -1560,7 +1573,7 @@ export default function SellerDashboard(props: {
           </div>
         )}
 
-        {tab === "affiliate" && (
+        {tab === "affiliate" && props.affiliateJoinedAt && (
           <AffiliateNetwork
             slug={props.slug}
             connection={

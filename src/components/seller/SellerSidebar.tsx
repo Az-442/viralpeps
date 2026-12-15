@@ -184,11 +184,13 @@ export default function SellerSidebar({
   slug,
   active,
   onSelect,
+  affiliateJoined = false,
 }: {
   name: string;
   slug: string;
   active: string;
   onSelect?: (id: string) => void;
+  affiliateJoined?: boolean;
 }) {
   return (
     <aside className="fixed inset-y-0 left-0 w-64 bg-white border-r border-gray-200 flex flex-col overflow-y-auto">
@@ -223,12 +225,21 @@ export default function SellerSidebar({
 
       {/* Nav */}
       <nav className="flex-1 px-2 py-3 text-sm">
-        {NAV_SECTIONS.map((section) => (
+        {NAV_SECTIONS.map((section) => {
+          // Hide the whole Growth / Affiliate Network group until the owner has
+          // approved the supplier's affiliate request. Showing the install
+          // block + plugin download beforehand invites stores to connect before
+          // they are actually on the programme.
+          const items = section.items.filter(
+            (it) => affiliateJoined || it.id !== "affiliate"
+          );
+          if (items.length === 0) return null;
+          return (
           <div key={section.label} className="mt-2 first:mt-0">
             <div className="px-3 pb-1 text-[10px] font-semibold tracking-widest text-gray-600 uppercase">
               {section.label}
             </div>
-            {section.items.map(({ id, label, Icon }) =>
+            {items.map(({ id, label, Icon }) =>
               onSelect ? (
                 <button
                   key={id}
@@ -252,7 +263,8 @@ export default function SellerSidebar({
               )
             )}
           </div>
-        ))}
+          );
+        })}
       </nav>
 
       {/* Get Featured CTA */}
