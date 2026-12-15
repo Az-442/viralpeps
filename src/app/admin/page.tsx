@@ -6,6 +6,8 @@ import vendorsData from "@/data/vendors.json";
 import { getAffiliateRequests, type AffiliateRequest } from "@/lib/affiliate-requests";
 import AdminDashboard, { type VendorPerf, type SellerAccount, type OwnerOrder } from "@/components/admin/AdminDashboard";
 import { getOwnerFromRequest } from "@/lib/owner-auth";
+import { getAllInvoices } from "@/lib/invoices";
+import InvoiceRegister from "@/components/admin/InvoiceRegister";
 
 export const dynamic = "force-dynamic";
 
@@ -279,5 +281,11 @@ export default async function AdminPage() {
     createdAt: x.created_at ? new Date(x.created_at as any).toISOString() : null,
   }));
 
-  return <AdminDashboard vendors={vendors} sellers={sellers} ordersBySeller={ordersBySeller} affiliateRequests={affiliateRequests} affiliateApproved={affiliateApproved} profileReviews={profileReviews} claims={claims} dataRange={dataRange} ownerName={ownerName} />;
+  // Owner invoice register — every issued supplier invoice, plus supplier names
+  // for display. getAllInvoices() also closes out any elapsed month on read.
+  const allInvoices = await getAllInvoices();
+  const invoiceVendors: Record<string, { name: string; email?: string }> = {};
+  for (const s of sellers) invoiceVendors[s.slug] = { name: s.name, email: s.email };
+
+  return <AdminDashboard vendors={vendors} sellers={sellers} ordersBySeller={ordersBySeller} affiliateRequests={affiliateRequests} affiliateApproved={affiliateApproved} profileReviews={profileReviews} claims={claims} dataRange={dataRange} ownerName={ownerName} invoices={allInvoices} invoiceVendors={invoiceVendors} />;
 }

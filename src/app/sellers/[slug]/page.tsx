@@ -5,6 +5,7 @@ import { findSellerBySession } from "@/lib/seller-auth";
 import { getTrustScore } from "@/lib/trust-score";
 import { getPluginRegistry, type PluginRelease } from "@/lib/plugin-release";
 import { getAffiliateRequests } from "@/lib/affiliate-requests";
+import { getInvoicesForVendor } from "@/lib/invoices";
 import vendorsData from "@/data/vendors.json";
 import compoundsData from "@/data/compounds.json";
 import SellerDashboard from "@/components/seller/SellerDashboard";
@@ -148,6 +149,9 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
     }
   }
 
+  // Issued commission invoices for this supplier (numbered, dated, status-tracked).
+  const invoiceRows = await getInvoicesForVendor(slug);
+
   // Plugin releases are discovered from public/downloads, not hardcoded here.
   const plugin = getPluginRegistry();
 
@@ -274,6 +278,7 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
       }}
       clicks={clickRows}
       sales={saleRows}
+      invoices={invoiceRows}
       products={products}
       productClicks={productClicks}
       ranking={ranking}

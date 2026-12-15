@@ -7,6 +7,9 @@ import TrustScoreIcon from "../TrustScoreIcon";
 import SellerSidebar from "./SellerSidebar";
 import DateRangeFilter, { DEFAULT_RANGE, type DateRange } from "../shared/DateRangeFilter";
 import type { PluginRelease } from "@/lib/plugin-release";
+import { downloadInvoicePdf } from "@/lib/invoice-pdf";
+import type { InvoiceRecord } from "@/lib/invoices";
+import { INVOICE_TERMS } from "@/lib/invoices";
 
 export interface ClickRow {
   click_type: string;
@@ -299,156 +302,110 @@ function timeAgo(iso: string): string {
 }
 
 /* ── Invoices tab ────────────────────────────────────────────────────────
- * A real monthly statement built from the seller's commissionable sales.
- * "Billable" = completed sales; refunded/ignored rows are excluded from the
- * payable total. There is no PDF issue pipeline yet, so the download is a
- * CSV the supplier can keep for their own records.
+ * Issued invoices, read from the `invoices` ledger. Each row is a numbered,
+ * dated document with a due date and a status. The ledger closes out elapsed
+ * months on read (see lib/invoices.ts) — no cron — so a completed month
+ * appears here as a numbered invoice automatically.
+ *
+ * The PDF is rendered in the browser from the stored invoice fields; the
+ * invoice number is the immutable artefact.
  */
-function InvoicesTab({ sales, commissionRate }: { sales: SaleRow[]; commissionRate: number }) {
-  const billable = sales.filter(
-    (s) => !s.ignored_reason && (s.status === "completed" || s.status == null)
+function IssuedInvoices(
+  { invoices, vendorName, email }: { invoices: InvoiceRecord[]; vendorName: string; email: string }
+) {
+  if (invoices.length === 0) {
+    return (
+      <div className="bg-white border border-gray-200 rounded-xl p-10 text-center">
+        <h2 className="font-semibold text-gray-900">No invoices issued yet</h2>
+        <p className="text-sm text-gray-600 mt-1 max-w-md mx-auto">
+          Invoices are issued on the 1st of each month for the previous month&apos;s commission.
+          Your first invoice will appear here once a full month has completed.
+        </p>
+      </div>
+    );
+  }
+  const totals = invoices.reduce(
+    (a, i) => {
+      a.billed += i.amount;
+      if (i.status === "paid") a.paid += i.amount;
+      if (i.status === "overdue") a.overdue += i.amount;
+      return a;
+    },
+    { billed: 0, paid: 0, overdue: 0 }
   );
 
-  // Group by calendar month (YYYY-MM).
-  const months = new Map<
-    string,
-    { orders: number; value: number; commission: number; rows: SaleRow[] }
-  >();
-  for (const s of billable) {
-    const d = new Date(s.created_at);
-    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
-    const m = months.get(key) ?? { orders: 0, value: 0, commission: 0, rows: [] };
-    m.orders += 1;
-    m.value += Number(s.order_value ?? 0);
-    m.commission += Number(s.commission_amount ?? 0);
-    m.rows.push(s);
-    months.set(key, m);
-  }
-  const monthList = [...months.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1));
-
-  const totalValue = billable.reduce((a, s) => a + Number(s.order_value ?? 0), 0);
-  const totalCommission = billable.reduce((a, s) => a + Number(s.commission_amount ?? 0), 0);
-
-  function downloadCsv() {
-    const head = "Month,Order ID,Order value,Commission,Status\r\n";
-    const body = [...billable]
-      .sort((a, b) => (a.created_at < b.created_at ? 1 : -1))
-      .map((s) => {
-        const d = new Date(s.created_at);
-        const month = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
-        return [
-          month,
-          s.order_id,
-          Number(s.order_value ?? 0).toFixed(2),
-          Number(s.commission_amount ?? 0).toFixed(2),
-          s.status ?? "completed",
-        ].join(",");
-      })
-      .join("\r\n");
-    const blob = new Blob([head + body], { type: "text/csv;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "viralpeps-commission-statement.csv";
-    a.click();
-    URL.revokeObjectURL(url);
-  }
+  const badge = (s: string) =>
+    s === "paid"
+      ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+      : s === "overdue"
+        ? "bg-red-50 text-red-700 border-red-200"
+        : "bg-amber-50 text-amber-700 border-amber-200";
 
   return (
     <div className="space-y-4">
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <h1 className="text-xl font-bold mb-1">Invoices &amp; statements</h1>
-          <p className="text-sm text-gray-700">
-            Commission earned from sales referred through ViralPeps, grouped by calendar month. Your
-            rate is {commissionRate}% of the order value, VAT-inclusive.
-          </p>
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div className="bg-white border border-gray-200 rounded-xl p-4">
+          <div className="text-xs text-gray-600">Total billed</div>
+          <div className="text-2xl font-bold">£{totals.billed.toFixed(2)}</div>
         </div>
-        {billable.length > 0 && (
-          <button
-            onClick={downloadCsv}
-            className="shrink-0 text-xs px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
-          >
-            Download CSV
-          </button>
-        )}
+        <div className="bg-white border border-gray-200 rounded-xl p-4">
+          <div className="text-xs text-gray-600">Paid</div>
+          <div className="text-2xl font-bold text-emerald-600">£{totals.paid.toFixed(2)}</div>
+        </div>
+        <div className="bg-white border border-gray-200 rounded-xl p-4">
+          <div className="text-xs text-gray-600">Outstanding</div>
+          <div className={`text-2xl font-bold ${totals.overdue > 0 ? "text-red-600" : ""}`}>
+            £{(totals.billed - totals.paid).toFixed(2)}
+          </div>
+        </div>
       </div>
 
-      {billable.length === 0 ? (
-        <div className="bg-white border border-gray-200 rounded-xl p-10 text-center">
-          <h2 className="font-semibold text-gray-900">No statements yet</h2>
-          <p className="text-sm text-gray-600 mt-1 max-w-md mx-auto">
-            Once a sale is attributed to your store, the commission record appears here and a
-            monthly statement is generated automatically.
-          </p>
-        </div>
-      ) : (
-        <>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-            <div className="bg-white border border-gray-200 rounded-xl p-4">
-              <div className="text-xs text-gray-600">Billable orders</div>
-              <div className="text-2xl font-bold">{billable.length}</div>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-xl p-4">
-              <div className="text-xs text-gray-600">Referred sales value</div>
-              <div className="text-2xl font-bold">£{totalValue.toFixed(2)}</div>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-xl p-4">
-              <div className="text-xs text-gray-600">Commission owed to you</div>
-              <div className="text-2xl font-bold text-emerald-600">£{totalCommission.toFixed(2)}</div>
-            </div>
-          </div>
+      <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <table className="w-full text-sm">
+          <thead>
+            <tr className="border-b-2 border-gray-200 text-left">
+              <th className="py-2 px-4 font-semibold">Invoice</th>
+              <th className="py-2 px-3 font-semibold">Period</th>
+              <th className="py-2 px-3 font-semibold">Issued</th>
+              <th className="py-2 px-3 font-semibold">Due</th>
+              <th className="py-2 px-3 font-semibold">Amount</th>
+              <th className="py-2 px-3 font-semibold">Status</th>
+              <th className="py-2 px-3" />
+            </tr>
+          </thead>
+          <tbody>
+            {invoices.map((inv) => (
+              <tr key={inv.id} className="border-b border-gray-100">
+                <td className="py-2 px-4 font-mono text-xs">{inv.invoice_number}</td>
+                <td className="py-2 px-3 text-xs">
+                  {new Date(inv.period_start).toLocaleDateString("en-GB", { month: "short", year: "numeric" })}
+                </td>
+                <td className="py-2 px-3 text-xs">{new Date(inv.issued_at).toLocaleDateString("en-GB")}</td>
+                <td className="py-2 px-3 text-xs">{new Date(inv.due_date).toLocaleDateString("en-GB")}</td>
+                <td className="py-2 px-3 font-semibold">£{inv.amount.toFixed(2)}</td>
+                <td className="py-2 px-3">
+                  <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full border capitalize ${badge(inv.status)}`}>
+                    {inv.status}
+                  </span>
+                </td>
+                <td className="py-2 px-3 text-right">
+                  <button
+                    onClick={() => downloadInvoicePdf(inv, { vendorName, vendorEmail: email })}
+                    className="text-xs px-2.5 py-1 rounded-lg bg-white border border-gray-200 hover:bg-gray-50 font-semibold"
+                  >
+                    PDF
+                  </button>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b-2 border-gray-200 text-left">
-                  <th className="py-2 px-4 font-semibold">Month</th>
-                  <th className="py-2 px-3 font-semibold">Orders</th>
-                  <th className="py-2 px-3 font-semibold">Sales value</th>
-                  <th className="py-2 px-3 font-semibold">Commission</th>
-                </tr>
-              </thead>
-              <tbody>
-                {monthList.map(([key, m]) => (
-                  <tr key={key} className="border-b border-gray-100">
-                    <td className="py-2 px-4 font-semibold">{key}</td>
-                    <td className="py-2 px-3">{m.orders}</td>
-                    <td className="py-2 px-3">£{m.value.toFixed(2)}</td>
-                    <td className="py-2 px-3 text-emerald-700 font-semibold">£{m.commission.toFixed(2)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
-            <div className="px-4 py-2 border-b border-gray-200 font-semibold text-sm">Order detail</div>
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b border-gray-200 text-left text-xs text-gray-600">
-                  <th className="py-2 px-4 font-semibold">Order</th>
-                  <th className="py-2 px-3 font-semibold">Date</th>
-                  <th className="py-2 px-3 font-semibold">Value</th>
-                  <th className="py-2 px-3 font-semibold">Commission</th>
-                </tr>
-              </thead>
-              <tbody>
-                {[...billable]
-                  .sort((a, b) => (a.created_at < b.created_at ? 1 : -1))
-                  .map((s) => (
-                    <tr key={`${s.order_id}-${s.created_at}`} className="border-b border-gray-100">
-                      <td className="py-2 px-4 font-mono text-xs">{s.order_id}</td>
-                      <td className="py-2 px-3">{new Date(s.created_at).toLocaleDateString("en-GB")}</td>
-                      <td className="py-2 px-3">£{Number(s.order_value ?? 0).toFixed(2)}</td>
-                      <td className="py-2 px-3">£{Number(s.commission_amount ?? 0).toFixed(2)}</td>
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
-          </div>
-        </>
-      )}
+      <p className="text-xs text-gray-500">
+        Payment terms: Net {INVOICE_TERMS.netDays} days from the invoice date, by bank transfer.
+        Quote the invoice number as your payment reference.
+      </p>
     </div>
   );
 }
@@ -619,6 +576,8 @@ export default function SellerDashboard(props: {
   };
   clicks: ClickRow[];
   sales: SaleRow[];
+  /** Issued commission invoices (numbered, dated, status-tracked). */
+  invoices?: InvoiceRecord[];
   products: ProductRow[];
   productClicks: Record<string, number>;
   ranking: RankingRow[];
@@ -1640,7 +1599,22 @@ export default function SellerDashboard(props: {
           />
         )}
 
-        {tab === "invoices" && <InvoicesTab sales={props.sales ?? []} commissionRate={props.commissionRate} />}
+        {tab === "invoices" && (
+          <div className="space-y-4">
+            <div>
+              <h1 className="text-xl font-bold mb-1">Invoices</h1>
+              <p className="text-sm text-gray-700">
+                Commission invoices issued to you by ViralPeps. Your rate is{" "}
+                {props.commissionRate}% of the order value, VAT-inclusive.
+              </p>
+            </div>
+            <IssuedInvoices
+              invoices={props.invoices ?? []}
+              vendorName={props.name}
+              email={props.email}
+            />
+          </div>
+        )}
 
         {tab === "documents" && (
           <DocumentsTab slug={props.slug} />

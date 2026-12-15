@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import type { AffiliateRequest } from "@/lib/affiliate-requests";
 import AdminSidebar from "./AdminSidebar";
 import DateRangeFilter, { presetRange, type DateRange } from "../shared/DateRangeFilter";
+import InvoiceRegister from "./InvoiceRegister";
+import type { InvoiceRecord } from "@/lib/invoices";
 
 export interface VendorPerf {
   slug: string;
@@ -115,6 +117,8 @@ export default function AdminDashboard({
   claims,
   dataRange,
   ownerName,
+  invoices,
+  invoiceVendors,
 }: {
   vendors: VendorPerf[];
   sellers: SellerAccount[];
@@ -125,8 +129,10 @@ export default function AdminDashboard({
   claims: ClaimRequest[];
   dataRange?: string;
   ownerName?: string;
+  invoices?: InvoiceRecord[];
+  invoiceVendors?: Record<string, { name: string; email?: string }>;
 }) {
-  const [tab, setTab] = useState<"network" | "sellers" | "requests" | "reviews" | "claims">("network");
+  const [tab, setTab] = useState<"network" | "sellers" | "requests" | "reviews" | "claims" | "invoices">("network");
   const [range, setRange] = useState<DateRange>(presetRange("30"));
   const [q, setQ] = useState("");
   const [sortKey, setSortKey] = useState<"clicks" | "sales" | "commission" | "revenue">("clicks");
@@ -368,7 +374,7 @@ export default function AdminDashboard({
       {/* ── Sidebar (supplier theme) ── */}
       <AdminSidebar
         active={tab}
-        onSelect={(id: "network" | "sellers" | "requests" | "reviews" | "claims") => setTab(id)}
+        onSelect={(id: "network" | "sellers" | "requests" | "reviews" | "claims" | "invoices") => setTab(id)}
         ownerName={ownerName ?? "Owner"}
         badges={{
           requests: affiliateRequests.length,
@@ -703,6 +709,8 @@ export default function AdminDashboard({
               </table>
             </div>
           </>
+        ) : tab === "invoices" ? (
+          <InvoiceRegister initial={invoices ?? []} vendorNames={invoiceVendors ?? {}} />
         ) : (
           <>
             <h1 className="text-xl font-bold mb-1">Registered sellers</h1>
