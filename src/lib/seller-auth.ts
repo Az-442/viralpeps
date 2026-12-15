@@ -55,6 +55,7 @@ export interface SellerRow {
   api_key: string | null;
   badge_token: string | null;
   affiliate_joined_at: string | null;
+  affiliate_rejected_at: string | null;
   created_at: string;
   postback_token_hint?: string | null;
   postback_connected_at?: string | null;
@@ -69,7 +70,7 @@ export async function findSellerBySession(token: string | null): Promise<SellerR
     const sid = await resolveSession("seller", token);
     if (!sid) return null;
     const r = await sql`
-      SELECT id, slug, name, email, commission_rate, active, session_token, api_key, badge_token, affiliate_joined_at, created_at,
+      SELECT id, slug, name, email, commission_rate, active, session_token, api_key, badge_token, affiliate_joined_at, affiliate_rejected_at, created_at,
              postback_token_hint, postback_connected_at, postback_store_url
       FROM sellers WHERE id = ${sid} AND active = true
     `;
@@ -82,7 +83,7 @@ export async function findSellerBySession(token: string | null): Promise<SellerR
 export async function findSellerByEmail(email: string): Promise<SellerRow & { password_hash: string } | null> {
   try {
     const r = await sql`
-      SELECT id, slug, name, email, commission_rate, active, session_token, api_key, badge_token, affiliate_joined_at, created_at, password_hash
+      SELECT id, slug, name, email, commission_rate, active, session_token, api_key, badge_token, affiliate_joined_at, affiliate_rejected_at, created_at, password_hash
       FROM sellers WHERE lower(email) = lower(${email})
     `;
     return (r.rows[0] as (SellerRow & { password_hash: string })) ?? null;

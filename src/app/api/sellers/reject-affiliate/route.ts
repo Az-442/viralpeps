@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { sql } from "@vercel/postgres";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -15,6 +16,14 @@ export async function POST(request: NextRequest) {
     const slug = String(body?.slug ?? "").trim().toLowerCase();
     if (!slug) {
       return NextResponse.json({ ok: false, error: "slug required" }, { status: 400 });
+    }
+
+    // Stamp the rejection so the supplier's dashboard can show a Rejected state
+    // instead of silently falling back to "Join program".
+    try {
+      await sql`UPDATE sellers SET affiliate_rejected_at = now(), affiliate_joined_at = NULL WHERE slug = ${slug}`;
+    } catch (err) {
+      console.error("[sellers/reject-affiliate] stamp failed", err);
     }
 
     const ghToken = process.env.GITHUB_TOKEN;

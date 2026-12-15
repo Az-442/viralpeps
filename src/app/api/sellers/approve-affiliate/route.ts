@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
     if (!slug) {
       return NextResponse.json({ ok: false, error: "slug required" }, { status: 400 });
     }
-    await sql`UPDATE sellers SET affiliate_joined_at = now() WHERE slug = ${slug}`;
+    await sql`UPDATE sellers SET affiliate_joined_at = now(), affiliate_rejected_at = NULL WHERE slug = ${slug}`;
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("[sellers/approve-affiliate] error", err);

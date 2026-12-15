@@ -600,6 +600,7 @@ export default function SellerDashboard(props: {
   email: string;
   affiliateJoinedAt: string | null;
   affiliateRequestedAt?: string | null;
+  affiliateRejectedAt?: string | null;
   pluginRelease: PluginRelease | null;
   pluginReleases: PluginRelease[];
   affiliateConnection?: {
@@ -630,6 +631,14 @@ export default function SellerDashboard(props: {
   const [joinState, setJoinState] = useState<"idle" | "sending" | "sent" | "error">(
     props.affiliateRequestedAt ? "sent" : "idle"
   );
+  // Rejected is only true once the owner has rejected the most recent request:
+  // affiliate_rejected_at exists AND is newer than anything joined/requested.
+  const [rejectedLocal, setRejectedLocal] = useState(true);
+  const affiliateRejected =
+    !!props.affiliateRejectedAt &&
+    rejectedLocal &&
+    !props.affiliateJoinedAt &&
+    !props.affiliateRequestedAt;
   const [hoverBar, setHoverBar] = useState<{ x: number; y: number; label: string; n: number } | null>(null);
   const [hoverHeat, setHoverHeat] = useState<{ x: number; y: number; label: string; n: number } | null>(null);
   const [rankSearch, setRankSearch] = useState("");
@@ -869,11 +878,16 @@ export default function SellerDashboard(props: {
   }
 
   async function joinAffiliate() {
-    if (joinState === "sending" || joinState === "sent") return;
+    if (joinState === "sending") return;
     setJoinState("sending");
     try {
       const r = await fetch("/api/sellers/join-affiliate", { method: "POST" });
-      setJoinState(r.ok ? "sent" : "error");
+      if (r.ok) {
+        setJoinState("sent");
+        setRejectedLocal(false);
+      } else {
+        setJoinState("error");
+      }
     } catch {
       setJoinState("error");
     }
@@ -962,23 +976,27 @@ export default function SellerDashboard(props: {
                 <h2 className="font-semibold">Affiliate program</h2>
                 {props.affiliateJoinedAt ? (
                   <span className="text-xs font-medium px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
-                    Active ✓
+                    Approved ✓
+                  </span>
+                ) : joinState === "sent" ? (
+                  <span className="text-xs font-medium px-3 py-1.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">
+                    Request sent ✓
+                  </span>
+                ) : affiliateRejected ? (
+                  <span className="text-xs font-medium px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">
+                    Rejected
                   </span>
                 ) : (
                 <button
                   onClick={joinAffiliate}
-                  disabled={joinState === "sending" || joinState === "sent"}
+                  disabled={joinState === "sending"}
                   className={`text-xs font-medium px-3 py-1.5 rounded-lg ${
-                    joinState === "sent"
-                      ? "bg-emerald-50 text-emerald-700 border border-emerald-200 cursor-default"
-                      : joinState === "error"
+                    joinState === "error"
                       ? "bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
                       : "bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-60"
                   }`}
                 >
-                  {joinState === "sent"
-                    ? "Request sent ✓"
-                    : joinState === "sending"
+                  {joinState === "sending"
                     ? "Sending…"
                     : joinState === "error"
                     ? "Retry"
@@ -991,7 +1009,17 @@ export default function SellerDashboard(props: {
                   ? "You're on the affiliate programme. Your store is connected below."
                   : joinState === "sent"
                   ? "Request received — we'll review and approve your store shortly."
+                  : affiliateRejected
+                  ? "Your application was not approved. You can request to join again."
                   : "Pay only for the sales we actually send you. No monthly fees, no minimums."}
+                {affiliateRejected && joinState !== "sent" && (
+                  <button
+                    onClick={joinAffiliate}
+                    className="ml-2 text-xs font-medium text-blue-700 hover:underline"
+                  >
+                    Request again
+                  </button>
+                )}
               </p>
               <div className="grid grid-cols-3 gap-4 mt-4">
                 <div className="bg-gray-50 border border-gray-100 rounded-lg p-3">

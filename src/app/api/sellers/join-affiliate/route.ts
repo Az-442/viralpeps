@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { sql } from "@vercel/postgres";
 import { findSellerBySession } from "@/lib/seller-auth";
 
 export const runtime = "nodejs";
@@ -79,6 +80,13 @@ export async function POST(request: NextRequest) {
 
     if (!put.ok && put.status !== 409) {
       return NextResponse.json({ ok: false, error: "write failed " + put.status }, { status: 500 });
+    }
+
+    // A fresh request re-opens the application, so clear any prior rejection.
+    try {
+      await sql`UPDATE sellers SET affiliate_rejected_at = NULL WHERE slug = ${seller.slug}`;
+    } catch {
+      /* non-fatal */
     }
 
     return NextResponse.json({ ok: true });

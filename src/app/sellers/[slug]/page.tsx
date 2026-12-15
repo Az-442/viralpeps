@@ -255,6 +255,7 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
       email={seller.email}
       affiliateJoinedAt={seller.affiliate_joined_at ?? null}
       affiliateRequestedAt={pendingRequest}
+      affiliateRejectedAt={seller.affiliate_rejected_at ?? null}
       pluginRelease={plugin.latest}
       pluginReleases={plugin.all}
       affiliateConnection={{
