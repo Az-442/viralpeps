@@ -45,6 +45,7 @@ import { survodutideUserReportsContent } from "@/data/research-content-survoduti
 import { mazdutideUserReportsContent } from "@/data/research-content-mazdutide-user-reports";
 import { survodutideFatLossResultsContent } from "@/data/research-content-survodutide-fat-loss-results";
 import { ghkCuUserReportsContent } from "@/data/research-content-ghk-cu-user-reports";
+import { ghkCuSkinResultsContent } from "@/data/research-content-ghk-cu-skin-results";
 import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 import { selankUserReportsContent } from "@/data/research-content-selank-user-reports";
 import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
@@ -93,6 +94,7 @@ const EXTRA_CONTENT = {
   ...mazdutideFatLossResultsContent,
   ...mazdutideUserReportsContent,
   ...ghkCuUserReportsContent,
+  ...ghkCuSkinResultsContent,
   ...semaxUserReportsContent,
   ...selankUserReportsContent,
   ...oxytocinUserReportsContent,
@@ -112,6 +114,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "mazdutide-fat-loss-results": "What Mazdutide Trials Weighed, and What They Never Measured",
   "mazdutide-user-reports": "What Mazdutide Users Report, and Why Almost All of Them Stack It",
   "ghk-cu-user-reports": "Copper Peptide User Reports, Counted Two Ways and Checked Once",
+  "ghk-cu-skin-results": "What Thirteen Patients and One Skin Trial Showed for GHK-Cu",
   "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
   "selank-user-reports": "What Selank Users Report, and Why Nothing Is the Most Common Answer",
 };

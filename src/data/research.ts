@@ -2302,6 +2302,17 @@ export const guides: ResearchArticle[] = [
   },
 
   {
+    title: "GHK-Cu Skin Results: One Trial, 13 Patients, No Difference",
+    desc: "GHK-Cu skin results: one randomised human trial with 13 patients and null objective endpoints, rabbit wound data, and a gene screen mistaken for an outcome.",
+    category: "Guide",
+    section: "goals",
+    compound: "GHK-Cu",
+    slug: "ghk-cu-skin-results",
+    image: "ghk-cu-skin-results",
+    minutes: 12,
+    tags: ["ghk-cu", "copper-peptide", "skin", "collagen", "wound-healing", "gene-expression", "evidence", "laser-resurfacing", "pubchem"],
+  },
+  {
     title: "GHK-Cu vs Retinol: A Comparison the Evidence Cannot Settle",
     desc: "GHK-Cu vs retinol compared on verified molecular identity, receptor route and trial design, and why the single head-to-head study cannot be found on MEDLINE.",
     category: "Guide",
