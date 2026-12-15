@@ -235,6 +235,7 @@ export default async function AdminPage() {
       p.entity_type_verified,
       p.payment_method_verified,
       p.review_status,
+      p.review_reason,
       p.updated_at
     FROM seller_profiles p
     JOIN sellers s ON s.slug = p.seller_slug
@@ -251,12 +252,13 @@ export default async function AdminPage() {
     entityTypeVerified: (x.entity_type_verified as string) ?? null,
     paymentMethodVerified: (x.payment_method_verified as string) ?? null,
     status: (x.review_status as string) ?? null,
+    reason: (x.review_reason as string) ?? null,
     updatedAt: x.updated_at ? new Date(x.updated_at as any).toISOString() : null,
   }));
 
   // Listing claim requests (suppliers claiming ownership of an existing listing).
   const claimsResult = await sql`
-    SELECT id, slug, name, email, email_domain_match, status, created_at
+    SELECT id, slug, name, email, email_domain_match, status, review_reason, created_at
     FROM listing_claims
     ORDER BY
       CASE status WHEN 'pending' THEN 0 ELSE 1 END,
@@ -269,6 +271,7 @@ export default async function AdminPage() {
     email: String(x.email ?? ""),
     domainMatch: x.email_domain_match === true,
     status: String(x.status ?? "pending"),
+    reason: (x.review_reason as string) ?? null,
     createdAt: x.created_at ? new Date(x.created_at as any).toISOString() : null,
   }));
 

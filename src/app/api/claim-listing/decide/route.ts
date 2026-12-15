@@ -22,21 +22,33 @@ export async function POST(request: NextRequest) {
     const id = Number(body?.id);
     const action = String(body?.action ?? "").trim();
 
-    if (!Number.isInteger(id) || !["approve", "reject"].includes(action)) {
-      return NextResponse.json({ ok: false, error: "id + action (approve|reject) required" }, { status: 400 });
+    if (!Number.isInteger(id) || !["approve", "reject", "reopen"].includes(action)) {
+      return NextResponse.json({ ok: false, error: "id + action (approve|reject|reopen) required" }, { status: 400 });
     }
+
+    const reason = String(body?.reason ?? "").trim().slice(0, 300);
 
     const claim = await sql`SELECT id, slug, name, email, password_hash, status FROM listing_claims WHERE id = ${id}`;
     if (claim.rowCount === 0) {
       return NextResponse.json({ ok: false, error: "Claim not found" }, { status: 404 });
     }
     const c = claim.rows[0];
+    if (action === "reopen") {
+      // Only a rejected claim can be reopened; an approved claim already minted a seller.
+      if (c.status !== "rejected") {
+        return NextResponse.json({ ok: false, error: `Cannot reopen a ${c.status} claim` }, { status: 409 });
+      }
+      await sql`
+        UPDATE listing_claims SET status = 'pending', review_reason = NULL WHERE id = ${id}
+      `;
+      return NextResponse.json({ ok: true });
+    }
     if (c.status !== "pending") {
       return NextResponse.json({ ok: false, error: `Claim already ${c.status}` }, { status: 409 });
     }
 
     if (action === "reject") {
-      await sql`UPDATE listing_claims SET status = 'rejected' WHERE id = ${id}`;
+      await sql`UPDATE listing_claims SET status = 'rejected', review_reason = ${reason || null} WHERE id = ${id}`;
       return NextResponse.json({ ok: true });
     }
 

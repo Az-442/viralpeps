@@ -78,6 +78,7 @@ export interface ProfileReview {
   entityTypeVerified: string | null;
   paymentMethodVerified: string | null;
   status: string | null;
+  reason: string | null;
   updatedAt: string | null;
 }
 
@@ -88,6 +89,7 @@ export interface ClaimRequest {
   email: string;
   domainMatch: boolean;
   status: string;
+  reason: string | null;
   createdAt: string | null;
 }
 
@@ -210,14 +212,27 @@ export default function AdminDashboard({
     }
   }
 
-  async function reviewAction(slug: string, action: "approve" | "reject") {
+  async function reviewAction(slug: string, action: "approve" | "reject" | "reopen") {
+    let reason: string | undefined;
+    if (action === "reject") {
+      const entered = window.prompt(
+        "Reason for rejection (optional — the supplier sees this):",
+        ""
+      );
+      if (entered === null) return; // cancelled
+      reason = entered.trim();
+    }
     try {
       const r = await fetch("/api/sellers/profile-review", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug, action }),
+        body: JSON.stringify({ slug, action, reason }),
       });
-      if (r.ok) setReviewDecided((p) => ({ ...p, [slug]: action === "approve" ? "approved" : "rejected" }));
+      if (r.ok)
+        setReviewDecided((p) => ({
+          ...p,
+          [slug]: action === "approve" ? "approved" : action === "reopen" ? "pending" : "rejected",
+        }));
     } catch {
       /* no-op */
     }
@@ -227,14 +242,27 @@ export default function AdminDashboard({
   const [sellerOpen, setSellerOpen] = useState<string | null>(null);
   const router = useRouter();
 
-  async function claimAction(id: number, action: "approve" | "reject") {
+  async function claimAction(id: number, action: "approve" | "reject" | "reopen") {
+    let reason: string | undefined;
+    if (action === "reject") {
+      const entered = window.prompt(
+        "Reason for rejection (optional — the supplier sees this):",
+        ""
+      );
+      if (entered === null) return;
+      reason = entered.trim();
+    }
     try {
       const r = await fetch("/api/claim-listing/decide", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ id, action }),
+        body: JSON.stringify({ id, action, reason }),
       });
-      if (r.ok) setClaimDecided((p) => ({ ...p, [id]: action === "approve" ? "approved" : "rejected" }));
+      if (r.ok)
+        setClaimDecided((p) => ({
+          ...p,
+          [id]: action === "approve" ? "approved" : action === "reopen" ? "pending" : "rejected",
+        }));
     } catch {
       /* no-op */
     }
@@ -533,6 +561,9 @@ export default function AdminDashboard({
                           ) : (
                             <span className="text-xs px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold">Rejected</span>
                           )}
+                          {decided === "rejected" && r.reason ? (
+                            <div className="text-xs text-gray-600 mt-1 max-w-xs">{r.reason}</div>
+                          ) : null}
                         </td>
                         <td className="py-2 px-3">
                           {decided === "pending" ? (
@@ -551,6 +582,13 @@ export default function AdminDashboard({
                                 Reject
                               </button>
                             </div>
+                          ) : decided === "rejected" ? (
+                            <button
+                              onClick={() => reviewAction(r.slug, "reopen")}
+                              className="text-xs px-3 py-1 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
+                            >
+                              Reopen
+                            </button>
                           ) : (
                             <span className="text-gray-600 text-xs">—</span>
                           )}
@@ -620,7 +658,18 @@ export default function AdminDashboard({
                           ) : decided === "approved" ? (
                             <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">✓ Approved</span>
                           ) : (
-                            <span className="text-xs px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold">Rejected</span>
+                            <>
+                              <span className="text-xs px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold">Rejected</span>
+                              {c.reason ? (
+                                <div className="text-xs text-gray-600 mt-1 max-w-xs">{c.reason}</div>
+                              ) : null}
+                              <button
+                                onClick={() => claimAction(c.id, "reopen")}
+                                className="mt-1.5 text-xs px-3 py-1 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
+                              >
+                                Reopen
+                              </button>
+                            </>
                           )}
                         </td>
                       </tr>

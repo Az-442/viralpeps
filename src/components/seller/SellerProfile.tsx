@@ -20,6 +20,8 @@ export default function SellerProfile(props: {
   const [paymentMethod, setPaymentMethod] = useState("");
   const [status, setStatus] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+  const [reviewStatus, setReviewStatus] = useState<string | null>(null);
+  const [reviewReason, setReviewReason] = useState<string | null>(null);
 
   // Load the seller's saved profile so the fields show what is actually stored
   // (previously the form always opened blank — every visit looked unsaved).
@@ -38,6 +40,8 @@ export default function SellerProfile(props: {
         if (p.shipping_info) setShipping(p.shipping_info);
         if (p.entity_type) setEntityType(p.entity_type);
         if (p.payment_method) setPaymentMethod(p.payment_method);
+        if (p.review_status) setReviewStatus(p.review_status);
+        if (p.review_reason) setReviewReason(p.review_reason);
       })
       .catch(() => {});
     return () => {
@@ -99,6 +103,17 @@ export default function SellerProfile(props: {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
           <div>
+            {reviewStatus === "rejected" ? (
+              <div className="mb-3 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-800">
+                <b>Your entity / payment claim was rejected.</b>
+                {reviewReason ? <> Reason: {reviewReason}</> : <> No reason was given.</>}
+                {" "}Update the details below and save to re-submit for review.
+              </div>
+            ) : reviewStatus === "pending" ? (
+              <div className="mb-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800">
+                <b>Entity / payment claim pending review.</b> Points are added once approved.
+              </div>
+            ) : null}
             <label className="text-xs text-gray-700">Company name</label>
             <input className={input} value={companyName} onChange={(e) => setCompanyName(e.target.value)} placeholder={props.slug} />
           </div>

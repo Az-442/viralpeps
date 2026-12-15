@@ -298,14 +298,293 @@ function timeAgo(iso: string): string {
   return w < 5 ? `${w}w ago` : new Date(iso).toLocaleDateString("en-GB");
 }
 
-function Placeholder({ title, desc }: { title: string; desc: string }) {
+/* ── Invoices tab ────────────────────────────────────────────────────────
+ * A real monthly statement built from the seller's commissionable sales.
+ * "Billable" = completed sales; refunded/ignored rows are excluded from the
+ * payable total. There is no PDF issue pipeline yet, so the download is a
+ * CSV the supplier can keep for their own records.
+ */
+function InvoicesTab({ sales, commissionRate }: { sales: SaleRow[]; commissionRate: number }) {
+  const billable = sales.filter(
+    (s) => !s.ignored_reason && (s.status === "completed" || s.status == null)
+  );
+
+  // Group by calendar month (YYYY-MM).
+  const months = new Map<
+    string,
+    { orders: number; value: number; commission: number; rows: SaleRow[] }
+  >();
+  for (const s of billable) {
+    const d = new Date(s.created_at);
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+    const m = months.get(key) ?? { orders: 0, value: 0, commission: 0, rows: [] };
+    m.orders += 1;
+    m.value += Number(s.order_value ?? 0);
+    m.commission += Number(s.commission_amount ?? 0);
+    m.rows.push(s);
+    months.set(key, m);
+  }
+  const monthList = [...months.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1));
+
+  const totalValue = billable.reduce((a, s) => a + Number(s.order_value ?? 0), 0);
+  const totalCommission = billable.reduce((a, s) => a + Number(s.commission_amount ?? 0), 0);
+
+  function downloadCsv() {
+    const head = "Month,Order ID,Order value,Commission,Status\r\n";
+    const body = [...billable]
+      .sort((a, b) => (a.created_at < b.created_at ? 1 : -1))
+      .map((s) => {
+        const d = new Date(s.created_at);
+        const month = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+        return [
+          month,
+          s.order_id,
+          Number(s.order_value ?? 0).toFixed(2),
+          Number(s.commission_amount ?? 0).toFixed(2),
+          s.status ?? "completed",
+        ].join(",");
+      })
+      .join("\r\n");
+    const blob = new Blob([head + body], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "viralpeps-commission-statement.csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
   return (
-    <div className="bg-white border border-gray-200 rounded-xl p-12 text-center">
-      <div className="mx-auto w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-blue-500 mb-4">
-        <FileTextIcon />
+    <div className="space-y-4">
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h1 className="text-xl font-bold mb-1">Invoices &amp; statements</h1>
+          <p className="text-sm text-gray-700">
+            Commission earned from sales referred through ViralPeps, grouped by calendar month. Your
+            rate is {commissionRate}% of the order value, VAT-inclusive.
+          </p>
+        </div>
+        {billable.length > 0 && (
+          <button
+            onClick={downloadCsv}
+            className="shrink-0 text-xs px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
+          >
+            Download CSV
+          </button>
+        )}
       </div>
-      <h2 className="font-semibold text-gray-900">{title}</h2>
-      <p className="text-sm text-gray-600 mt-1 max-w-md mx-auto">{desc}</p>
+
+      {billable.length === 0 ? (
+        <div className="bg-white border border-gray-200 rounded-xl p-10 text-center">
+          <h2 className="font-semibold text-gray-900">No statements yet</h2>
+          <p className="text-sm text-gray-600 mt-1 max-w-md mx-auto">
+            Once a sale is attributed to your store, the commission record appears here and a
+            monthly statement is generated automatically.
+          </p>
+        </div>
+      ) : (
+        <>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            <div className="bg-white border border-gray-200 rounded-xl p-4">
+              <div className="text-xs text-gray-600">Billable orders</div>
+              <div className="text-2xl font-bold">{billable.length}</div>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-xl p-4">
+              <div className="text-xs text-gray-600">Referred sales value</div>
+              <div className="text-2xl font-bold">£{totalValue.toFixed(2)}</div>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-xl p-4">
+              <div className="text-xs text-gray-600">Commission owed to you</div>
+              <div className="text-2xl font-bold text-emerald-600">£{totalCommission.toFixed(2)}</div>
+            </div>
+          </div>
+
+          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b-2 border-gray-200 text-left">
+                  <th className="py-2 px-4 font-semibold">Month</th>
+                  <th className="py-2 px-3 font-semibold">Orders</th>
+                  <th className="py-2 px-3 font-semibold">Sales value</th>
+                  <th className="py-2 px-3 font-semibold">Commission</th>
+                </tr>
+              </thead>
+              <tbody>
+                {monthList.map(([key, m]) => (
+                  <tr key={key} className="border-b border-gray-100">
+                    <td className="py-2 px-4 font-semibold">{key}</td>
+                    <td className="py-2 px-3">{m.orders}</td>
+                    <td className="py-2 px-3">£{m.value.toFixed(2)}</td>
+                    <td className="py-2 px-3 text-emerald-700 font-semibold">£{m.commission.toFixed(2)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
+            <div className="px-4 py-2 border-b border-gray-200 font-semibold text-sm">Order detail</div>
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b border-gray-200 text-left text-xs text-gray-600">
+                  <th className="py-2 px-4 font-semibold">Order</th>
+                  <th className="py-2 px-3 font-semibold">Date</th>
+                  <th className="py-2 px-3 font-semibold">Value</th>
+                  <th className="py-2 px-3 font-semibold">Commission</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[...billable]
+                  .sort((a, b) => (a.created_at < b.created_at ? 1 : -1))
+                  .map((s) => (
+                    <tr key={`${s.order_id}-${s.created_at}`} className="border-b border-gray-100">
+                      <td className="py-2 px-4 font-mono text-xs">{s.order_id}</td>
+                      <td className="py-2 px-3">{new Date(s.created_at).toLocaleDateString("en-GB")}</td>
+                      <td className="py-2 px-3">£{Number(s.order_value ?? 0).toFixed(2)}</td>
+                      <td className="py-2 px-3">£{Number(s.commission_amount ?? 0).toFixed(2)}</td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+/* ── Documents tab ───────────────────────────────────────────────────────
+ * The documents that are actually live and signable. There is no per-seller
+ * e-signature store yet, so each row links to the public agreement / policy.
+ */
+function DocumentsTab({ slug }: { slug: string }) {
+  const docs = [
+    {
+      name: "Verified Package Agreement",
+      desc: "The entity and payment verification agreement, including the TrustScore terms. Read and sign online.",
+      href: "/verified-package/",
+      cta: "Open agreement",
+    },
+    {
+      name: "Privacy Policy",
+      desc: "How ViralPeps handles your account, evidence and personal data.",
+      href: "/privacy-policy/",
+      cta: "Read policy",
+    },
+    {
+      name: "Disclaimer",
+      desc: "Research-use-only and site disclaimer.",
+      href: "/disclaimer/",
+      cta: "Read disclaimer",
+    },
+  ];
+  return (
+    <div className="space-y-4">
+      <div>
+        <h1 className="text-xl font-bold mb-1">Documents</h1>
+        <p className="text-sm text-gray-700">
+          Agreements and policies that apply to your supplier account ({slug}).
+        </p>
+      </div>
+      <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
+        {docs.map((d) => (
+          <div key={d.name} className="flex items-start justify-between gap-3 px-4 py-3">
+            <div>
+              <div className="font-semibold text-sm">{d.name}</div>
+              <div className="text-xs text-gray-600 mt-0.5 max-w-lg">{d.desc}</div>
+            </div>
+            <a
+              href={d.href}
+              target="_blank"
+              rel="noreferrer"
+              className="shrink-0 text-xs px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-gray-900 hover:bg-gray-50 font-semibold"
+            >
+              {d.cta} ↗
+            </a>
+          </div>
+        ))}
+      </div>
+      <p className="text-xs text-gray-500">
+        Per-seller signed copies are not stored in the portal yet — contact us if you need a copy of
+        anything you have signed.
+      </p>
+    </div>
+  );
+}
+
+/* ── Terms tab ───────────────────────────────────────────────────────────
+ * The affiliate programme terms the seller is operating under, plus links to
+ * the full legal pages. Not a copy-paste of the legal text — a readable
+ * summary of the commercial terms with the rate shown from their record.
+ */
+function TermsTab({ commissionRate }: { commissionRate: number }) {
+  const clauses: [string, string][] = [
+    [
+      "Commission",
+      `You earn ${commissionRate}% of the order value (VAT-inclusive, excluding shipping) on every sale attributed to your store. Commission is payable only on completed, non-refunded orders.`,
+    ],
+    [
+      "Attribution",
+      "A click from viralpeps.co.uk to your store is tagged and sets a 30-day attribution window. Sales are recorded against the click that referred them.",
+    ],
+    [
+      "Payment",
+      "Commission is payable monthly in arrears against a statement generated from your referral records. We will agree the payment method with you directly.",
+    ],
+    [
+      "Refunds and cancellations",
+      "If an order is refunded or cancelled, the associated commission is reversed and does not become payable.",
+    ],
+    [
+      "Listing accuracy",
+      "Product listings, prices, stock status and COAs run by ViralPeps are maintained by us. You can correct product details and COAs from your Products tab.",
+    ],
+    [
+      "TrustScore",
+      "Your TrustScore is calculated from verified evidence (COA, domain, entity, reviews, RUO, shipping). Scores are never for sale. Verification points are awarded only after the underlying facts are verified.",
+    ],
+    [
+      "Termination",
+      "Either party may end the affiliate arrangement on 30 days' written notice. Commission earned before termination remains payable.",
+    ],
+  ];
+  return (
+    <div className="space-y-4">
+      <div>
+        <h1 className="text-xl font-bold mb-1">Terms &amp; Conditions</h1>
+        <p className="text-sm text-gray-700">
+          The commercial terms your supplier account operates under. The full legal agreements are
+          linked below.
+        </p>
+      </div>
+      <div className="bg-white border border-gray-200 rounded-xl p-5 space-y-4">
+        {clauses.map(([title, body]) => (
+          <div key={title}>
+            <div className="text-[13px] font-bold text-gray-900 mb-1">{title}</div>
+            <p className="text-sm text-gray-600 leading-relaxed">{body}</p>
+          </div>
+        ))}
+      </div>
+      <div className="bg-white border border-gray-200 rounded-xl p-4 text-sm">
+        <div className="font-semibold mb-2">Full legal documents</div>
+        <ul className="space-y-1">
+          <li>
+            <a href="/verified-package/" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">
+              Verified Package Agreement ↗
+            </a>
+          </li>
+          <li>
+            <a href="/privacy-policy/" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">
+              Privacy Policy ↗
+            </a>
+          </li>
+          <li>
+            <a href="/disclaimer/" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">
+              Disclaimer ↗
+            </a>
+          </li>
+        </ul>
+      </div>
     </div>
   );
 }
@@ -1319,30 +1598,14 @@ export default function SellerDashboard(props: {
           />
         )}
 
-        {tab === "invoices" && (
-          <Placeholder
-            title="Invoices"
-            desc="Your billing history and invoices will appear here."
-          />
-        )}
+        {tab === "invoices" && <InvoicesTab sales={props.sales ?? []} commissionRate={props.commissionRate} />}
 
         {tab === "documents" && (
-          <div className="bg-white border border-gray-200 rounded-xl p-12 text-center">
-            <div className="mx-auto w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-blue-500 mb-4">
-              <FileTextIcon />
-            </div>
-            <h2 className="font-semibold text-gray-900">Nothing to sign</h2>
-            <p className="text-sm text-gray-600 mt-1 max-w-sm mx-auto">
-              When we send you an order form or agreement it appears here, ready to read and sign.
-            </p>
-          </div>
+          <DocumentsTab slug={props.slug} />
         )}
 
         {tab === "terms" && (
-          <Placeholder
-            title="Terms & Conditions"
-            desc="Your supplier agreement and platform terms will be available here."
-          />
+          <TermsTab commissionRate={props.commissionRate} />
         )}
       </div>
     </div>
