@@ -132,6 +132,7 @@ export default function AdminDashboard({
   const [sortKey, setSortKey] = useState<"clicks" | "sales" | "commission" | "revenue">("clicks");
   const [asc, setAsc] = useState(false);
   const [approved, setApproved] = useState<Record<string, boolean>>({});
+  const [affiliateRejected, setAffiliateRejected] = useState<Record<string, boolean>>({});
   const [reviewDecided, setReviewDecided] = useState<Record<string, string>>({});
 
   // Registered sellers: free-text search, status filter and column sort. The
@@ -207,6 +208,19 @@ export default function AdminDashboard({
         body: JSON.stringify({ slug }),
       });
       if (r.ok) setApproved((p) => ({ ...p, [slug]: true }));
+    } catch {
+      /* no-op */
+    }
+  }
+
+  async function rejectAffiliate(slug: string) {
+    try {
+      const r = await fetch("/api/sellers/reject-affiliate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ slug }),
+      });
+      if (r.ok) setAffiliateRejected((p) => ({ ...p, [slug]: true }));
     } catch {
       /* no-op */
     }
@@ -508,13 +522,23 @@ export default function AdminDashboard({
                       <td className="py-2 px-3">
                         {approved[r.slug] || affiliateApproved[r.slug] ? (
                           <span className="text-xs px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">✓ Approved</span>
+                        ) : affiliateRejected[r.slug] ? (
+                          <span className="text-xs px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold">Rejected</span>
                         ) : (
-                          <button
-                            onClick={() => approveAffiliate(r.slug)}
-                            className="text-xs px-3 py-1 rounded-lg bg-blue-600 text-white hover:bg-blue-700 font-semibold"
-                          >
-                            Approve
-                          </button>
+                          <div className="flex items-center gap-2">
+                            <button
+                              onClick={() => approveAffiliate(r.slug)}
+                              className="text-xs px-3 py-1 rounded-lg bg-blue-600 text-white hover:bg-blue-700 font-semibold"
+                            >
+                              Approve
+                            </button>
+                            <button
+                              onClick={() => rejectAffiliate(r.slug)}
+                              className="text-xs px-3 py-1 rounded-lg bg-white border border-rose-300 text-rose-700 hover:bg-rose-50 font-semibold"
+                            >
+                              Reject
+                            </button>
+                          </div>
                         )}
                       </td>
                     </tr>

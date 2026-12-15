@@ -38,6 +38,8 @@ export default function AffiliateNetwork(props: {
   commissionRate: number;
   pluginRelease?: PluginRelease | null;
   pluginReleases?: PluginRelease[];
+  /** True once the owner has approved this supplier's affiliate join request. */
+  approved?: boolean;
 }) {
   const [claimCode, setClaimCode] = useState<string | null>(null);
   const [expiresAt, setExpiresAt] = useState<string | null>(null);
@@ -46,6 +48,10 @@ export default function AffiliateNetwork(props: {
   const [copied, setCopied] = useState(false);
 
   const connected = props.connection?.connected;
+  // Not yet approved → the tab stays visible so the supplier can see what they
+  // are joining, but the two action controls (plugin download + claim code) are
+  // greyed out and dead. Approval happens in the owner dashboard.
+  const approved = props.approved !== false;
   // The release comes from the plugin registry (src/lib/plugin-release.ts),
   // which discovers the newest viralpeps-affiliate-<version>.zip in
   // public/downloads and reads the version out of the plugin header itself.
@@ -153,14 +159,22 @@ export default function AffiliateNetwork(props: {
 
           <button
             onClick={generateCode}
-            disabled={busy}
-            className={`shrink-0 rounded-md px-4 py-2 text-sm font-medium text-white disabled:opacity-50 ${
+            disabled={busy || !approved}
+            title={approved ? undefined : "Available once your affiliate request is approved"}
+            className={`shrink-0 rounded-md px-4 py-2 text-sm font-medium text-white disabled:opacity-50 disabled:cursor-not-allowed ${
               connected ? "bg-gray-600 hover:bg-gray-700" : "bg-blue-700 hover:bg-blue-800"
             }`}
           >
             {busy ? "Generating…" : claimCode ? "New code" : connected ? "Reconnect store" : "Generate claim code"}
           </button>
         </div>
+
+        {!approved && (
+          <div className="mt-3 rounded border border-gray-200 bg-gray-50 px-3 py-2 text-sm text-gray-600">
+            Your affiliate request is pending review. The plugin download and claim
+            code unlock once it is approved.
+          </div>
+        )}
 
         {error && (
           <div className="mt-3 rounded border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-800">
@@ -224,13 +238,23 @@ export default function AffiliateNetwork(props: {
                 </div>
                 {pluginUrl && PLUGIN_FILE ? (
                   <>
-                    <a
-                      href={pluginUrl}
-                      className="mt-1 inline-block text-blue-700 hover:underline"
-                      download={PLUGIN_FILE ?? undefined}
-                    >
-                      {PLUGIN_FILE}
-                    </a>
+                    {approved ? (
+                      <a
+                        href={pluginUrl}
+                        className="mt-1 inline-block text-blue-700 hover:underline"
+                        download={PLUGIN_FILE ?? undefined}
+                      >
+                        {PLUGIN_FILE}
+                      </a>
+                    ) : (
+                      <span
+                        className="mt-1 inline-block cursor-not-allowed text-gray-400"
+                        title="Available once your affiliate request is approved"
+                        aria-disabled="true"
+                      >
+                        {PLUGIN_FILE}
+                      </span>
+                    )}
                     <p className="mt-1 text-xs text-gray-500">
                       Upload it as-is &mdash; no configuration or file editing needed.
                       {release?.sizeLabel ? ` ${release.sizeLabel}.` : ""}

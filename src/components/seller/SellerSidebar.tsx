@@ -225,21 +225,12 @@ export default function SellerSidebar({
 
       {/* Nav */}
       <nav className="flex-1 px-2 py-3 text-sm">
-        {NAV_SECTIONS.map((section) => {
-          // Hide the whole Growth / Affiliate Network group until the owner has
-          // approved the supplier's affiliate request. Showing the install
-          // block + plugin download beforehand invites stores to connect before
-          // they are actually on the programme.
-          const items = section.items.filter(
-            (it) => affiliateJoined || it.id !== "affiliate"
-          );
-          if (items.length === 0) return null;
-          return (
+        {NAV_SECTIONS.map((section) => (
           <div key={section.label} className="mt-2 first:mt-0">
             <div className="px-3 pb-1 text-[10px] font-semibold tracking-widest text-gray-600 uppercase">
               {section.label}
             </div>
-            {items.map(({ id, label, Icon }) =>
+            {section.items.map(({ id, label, Icon }) =>
               onSelect ? (
                 <button
                   key={id}
@@ -263,8 +254,7 @@ export default function SellerSidebar({
               )
             )}
           </div>
-          );
-        })}
+        ))}
       </nav>
 
       {/* Get Featured CTA */}

@@ -1573,7 +1573,7 @@ export default function SellerDashboard(props: {
           </div>
         )}
 
-        {tab === "affiliate" && props.affiliateJoinedAt && (
+        {tab === "affiliate" && (
           <AffiliateNetwork
             slug={props.slug}
             connection={
@@ -1597,6 +1597,7 @@ export default function SellerDashboard(props: {
             commissionRate={props.commissionRate}
             pluginRelease={props.pluginRelease}
             pluginReleases={props.pluginReleases}
+            approved={!!props.affiliateJoinedAt}
           />
         )}
 
