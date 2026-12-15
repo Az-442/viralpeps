@@ -241,9 +241,16 @@ export async function ensureInvoices(): Promise<void> {
 }
 
 function mapRow(r: Record<string, unknown>): InvoiceRecord {
-  const dueDate = r.due_date instanceof Date
-    ? r.due_date.toISOString().slice(0, 10)
-    : String(r.due_date ?? "").slice(0, 10);
+  // Postgres returns `date` columns as Date objects. `String(dateObj)` is
+  // "Mon Nov 01 2026 00:00:00 GMT+0000..." — slicing THAT to 10 chars gives
+  // "Mon Nov 01", which new Date() parses as year 2001. Always go through
+  // toISOString first, which yields "2026-11-01T00:00:00.000Z".
+  const isoDate = (v: unknown): string => {
+    if (v == null) return "";
+    if (v instanceof Date) return v.toISOString().slice(0, 10);
+    return String(v).slice(0, 10);
+  };
+  const dueDate = isoDate(r.due_date);
   const stored = String(r.status ?? "outstanding");
   const paid = stored === "paid";
   const overdue = !paid && dueDate !== "" && dueDate < new Date().toISOString().slice(0, 10);
@@ -251,8 +258,8 @@ function mapRow(r: Record<string, unknown>): InvoiceRecord {
     id: Number(r.id),
     invoice_number: String(r.invoice_number),
     vendor_slug: String(r.vendor_slug),
-    period_start: String(r.period_start).slice(0, 10),
-    period_end: String(r.period_end).slice(0, 10),
+    period_start: isoDate(r.period_start),
+    period_end: isoDate(r.period_end),
     order_count: Number(r.order_count ?? 0),
     sales_value: Number(r.sales_value ?? 0),
     commission_pct: Number(r.commission_pct ?? 0),

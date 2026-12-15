@@ -33,10 +33,9 @@ function monthLabel(start: string, end: string): string {
   const a = new Date(start);
   const b = new Date(end);
   if (Number.isNaN(a.getTime()) || Number.isNaN(b.getTime())) return `${start} – ${end}`;
-  const fmt = (d: Date) => d.toLocaleDateString("en-GB", { month: "long", year: "numeric" });
-  return a.getMonth() === b.getMonth() && a.getFullYear() === b.getFullYear()
-    ? fmt(a)
-    : `${fmt(a)} – ${fmt(b)}`;
+  const fmt = (d: Date) =>
+    d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  return `${fmt(a)} – ${fmt(b)}`;
 }
 
 export function buildInvoicePdf(inv: InvoiceRecord, meta: InvoicePdfMeta): Blob {
@@ -146,7 +145,7 @@ export function buildInvoicePdf(inv: InvoiceRecord, meta: InvoicePdfMeta): Blob 
   doc.setFontSize(9);
   doc.setTextColor(...ink);
   doc.text(
-    `Commission on referred sales — ${monthLabel(inv.period_start, inv.period_end)}`,
+    `Affiliate commission — referred sales, ${monthLabel(inv.period_start, inv.period_end)}`,
     M + 3,
     y
   );
@@ -186,7 +185,7 @@ export function buildInvoicePdf(inv: InvoiceRecord, meta: InvoicePdfMeta): Blob 
   // ── Payment terms ──────────────────────────────────────────────────────
   y += 22;
   doc.setFillColor(248, 250, 252);
-  doc.rect(M, y, W - M * 2, 34, "F");
+  doc.rect(M, y, W - M * 2, 50, "F");
   doc.setFont("helvetica", "bold");
   doc.setFontSize(8.5);
   doc.setTextColor(...navy);
@@ -205,10 +204,31 @@ export function buildInvoicePdf(inv: InvoiceRecord, meta: InvoicePdfMeta): Blob 
     M + 4,
     y + 20
   );
+
+  // ── Bank details (PLACEHOLDER — replace with the live account) ─────────
+  doc.setDrawColor(226, 232, 240);
+  doc.line(M + 4, y + 25, W - M - 4, y + 25);
+  doc.setFont("helvetica", "bold");
+  doc.setFontSize(8);
+  doc.setTextColor(...navy);
+  doc.text("Bank details", M + 4, y + 31);
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(8.5);
+  doc.setTextColor(...ink);
+  doc.text("Account name: [PLACEHOLDER]", M + 4, y + 37);
+  doc.text("Sort code: [PLACEHOLDER]", 105, y + 37);
+  doc.text("Account number: [PLACEHOLDER]", M + 4, y + 43);
+  doc.text("IBAN: [PLACEHOLDER]", 105, y + 43);
+
+  y += 56;
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(8);
+  doc.setTextColor(...grey);
   doc.text(
     "Where payment is not received by the due date the invoice becomes overdue and the supplier's TrustScore verification points may be suspended.",
     M + 4,
-    y + 26
+    y,
+    { maxWidth: W - M * 2 - 8 }
   );
 
   // ── Footer ─────────────────────────────────────────────────────────────
