@@ -2643,6 +2643,17 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "user-reports", "nootropic", "bdnf", "focus", "headache", "tolerance", "selank", "val66met", "pharmacovigilance"],
   },
   {
+    title: "Semax Cognitive Benefits: BDNF, Memory and Trial Data",
+    desc: "Semax cognitive benefits: the BDNF and trkB figures come from rats, the fMRI signal from two small imaging studies, and one negative trial most pages hide.",
+    category: "Guide",
+    section: "goals",
+    compound: "Semax",
+    slug: "semax-cognitive-benefits",
+    image: "semax-cognitive-benefits",
+    minutes: 12,
+    tags: ["semax", "cognitive", "bdnf", "trkb", "memory", "focus", "default-mode-network", "stroke", "pubchem"],
+  },
+  {
     title: "Selank User Reports: What Users Say About Calm and Tolerance",
     desc: "Selank user reports analysed: why a non-response is the most common result, what the second-week drop really shows, and the variants no human trial tested.",
     category: "Guide",
