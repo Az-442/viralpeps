@@ -78,7 +78,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     oxytocin: "Oxytocin UK: Compare Prices & Buy Oxytocin Peptide (Love & Social Bonding Hormone)",
     "aod-9604": "AOD-9604 UK: Compare Prices & Buy AOD-9604 Peptide (HGH Fragment Fat Loss)",
     kpv: "KPV UK: Compare Prices & Buy KPV Peptide (Anti-Inflammatory Tripeptide)",
-    dsip: "DSIP UK: Compare Prices & Buy DSIP Peptide (Delta Sleep-Inducing Peptide)",
     "fragment-176-191": "HGH Fragment 176-191 UK: Compare Prices & Buy Fragment 176-191 Peptide (Fat Loss)",
     "ghrp-6": "GHRP-6 UK: Compare Prices & Buy GHRP-6 Peptide (GH Secretagogue & Appetite)",
     hexarelin: "Hexarelin UK: Compare Prices & Buy Hexarelin Peptide (Potent GH Secretagogue)",
@@ -160,6 +159,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       "Compare Thymosin Alpha-1 prices per mg across every verified UK supplier. Immune-support peptide with live stock, purity levels and cost per mg checked daily.",
     "cjc-1295-ipamorelin":
       "Compare CJC-1295 + Ipamorelin prices per mg across every verified UK supplier. GH secretagogue stack with live stock, purity and cost per mg checked daily.",
+    "dsip":
+      "Compare DSIP (delta sleep-inducing peptide) prices from verified UK research suppliers — vial mass, price per mg, COA checks and TrustScore, all in one table for laboratory reference only.",
     "ghrp-6":
       "Compare GHRP-6 prices per mg across every verified UK supplier. GH secretagogue, live stock, purity and cost per mg checked daily. Cheapest UK source, ranked.",
     gonadorelin:
@@ -936,6 +937,16 @@ export default async function CompoundPage({ params }: { params: Promise<{ slug:
 
       {/* ===== HEXARELIN BUYING GUIDES — silo tiles (hub only) ===== */}
       {slug === "hexarelin" && activeSilo && (
+        <div className="bg-indigo-50 border-t border-gray-100 py-12">
+          <div className="max-w-[76rem] mx-auto px-4">
+            <SiloTiles silo={activeSilo} />
+          </div>
+        </div>
+      )}
+
+
+      {/* ===== DSIP BUYING GUIDES — silo tiles (hub only) ===== */}
+      {slug === "dsip" && activeSilo && (
         <div className="bg-indigo-50 border-t border-gray-100 py-12">
           <div className="max-w-[76rem] mx-auto px-4">
             <SiloTiles silo={activeSilo} />
