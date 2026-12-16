@@ -2111,3 +2111,11 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Data: src/data/hexarelin-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (examorelin) framing, 17 vendors / 37 source entries, per-mg comparable. Word counts 1244–1687.
 - Hub tiles wired in /compounds/[slug] (bg-indigo-50) + spoke manifest/stats/rows in /compound-guides/[slug]. CompoundKey union extended with "hexarelin".
 - **Next in queue: `dsip`** (Tier 2 — next unregistered after hexarelin).
+
+## ✅ DONE — DSIP silo (16 Dec 2026)
+- commit `7cabf23c` · deploy `dpl_DwMqw2Mwda2c8djgAW1Bm1qTB6uH`
+- 6 spokes, build passed, all 6 prerendered + hub tiles verified in static HTML (local next start, 200 on all 7 URLs)
+- where-to-buy-dsip-uk · cheapest-dsip-uk · dsip-price-comparison-uk · buy-dsip-online-uk · dsip-uk-supplier · best-dsip-peptide
+- Data: src/data/dsip-{silo,spokes,spokes-a/b,spokes-types}.ts. Single-peptide (delta sleep-inducing peptide, nonapeptide, CAS 69431-45-4) framing, vial + nasal-spray format split noted in every spoke. Word counts 1210–1286. All descriptions 155–160 chars, titles <70.
+- Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. No spokes substituted.
+- **Next in queue: `aicar`** (Tier 2 — next unregistered after dsip).
