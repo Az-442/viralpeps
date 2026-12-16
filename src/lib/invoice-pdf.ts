@@ -215,10 +215,9 @@ export function buildInvoicePdf(inv: InvoiceRecord, meta: InvoicePdfMeta): Blob 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8.5);
   doc.setTextColor(...ink);
-  doc.text("Account name: [PLACEHOLDER]", M + 4, y + 37);
-  doc.text("Sort code: [PLACEHOLDER]", 105, y + 37);
-  doc.text("Account number: [PLACEHOLDER]", M + 4, y + 43);
-  doc.text("IBAN: [PLACEHOLDER]", 105, y + 43);
+  doc.text("Account name: Viral Peps", M + 4, y + 37);
+  doc.text("Sort code: 04-00-05", 105, y + 37);
+  doc.text("Account number: 74471741", M + 4, y + 43);
 
   y += 56;
   doc.setFont("helvetica", "normal");
