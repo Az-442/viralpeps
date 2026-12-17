@@ -49,6 +49,7 @@ import { ghkCuSkinResultsContent } from "@/data/research-content-ghk-cu-skin-res
 import { semaxUserReportsContent } from "@/data/research-content-semax-user-reports";
 import { selankUserReportsContent } from "@/data/research-content-selank-user-reports";
 import { semaxCognitiveBenefitsContent } from "@/data/research-content-semax-cognitive-benefits";
+import { selankStressBenefitsContent } from "@/data/research-content-selank-stress-benefits";
 import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
 import { mazdutideFatLossResultsContent } from "@/data/research-content-mazdutide-fat-loss-results";
 
@@ -98,6 +99,7 @@ const EXTRA_CONTENT = {
   ...ghkCuSkinResultsContent,
   ...semaxUserReportsContent,
   ...semaxCognitiveBenefitsContent,
+  ...selankStressBenefitsContent,
   ...selankUserReportsContent,
   ...oxytocinUserReportsContent,
 };
@@ -120,6 +122,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
   "selank-user-reports": "What Selank Users Report, and Why Nothing Is the Most Common Answer",
   "semax-cognitive-benefits": "What the Semax Cognition Evidence Actually Shows",
+  "selank-stress-benefits": "What the Selank Stress Evidence Actually Measured",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */

@@ -2665,6 +2665,17 @@ export const guides: ResearchArticle[] = [
     tags: ["selank", "user-reports", "anxiolytic", "calm", "tolerance", "gaba", "tuftsin", "n-acetyl-selank", "pharmacovigilance"],
   },
   {
+    title: "Selank Stress Benefits: What the Comparator Trials Show",
+    desc: "Selank stress benefits: two Russian benzodiazepine-comparator studies, 45 of 84 genes changed at one hour, and a 2019 paper where BDNF normalised, not rose.",
+    category: "Guide",
+    section: "goals",
+    compound: "Selank",
+    slug: "selank-stress-benefits",
+    image: "selank-stress-benefits",
+    minutes: 12,
+    tags: ["selank", "stress", "anxiolytic", "gaba", "medazepam", "phenazepam", "bdnf", "tuftsin", "pubchem"],
+  },
+  {
     title: "Oxytocin User Reports: What Users Report vs Trials",
     desc: "Oxytocin user reports read against the evidence: the modal 'did nothing' spray response, a long account that ends badly, and two failed trust replications.",
     category: "Guide",
