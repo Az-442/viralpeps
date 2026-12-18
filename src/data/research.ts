@@ -2686,6 +2686,17 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
     tags: ["oxytocin", "user-reports", "nasal-spray", "trust", "replication", "erowid", "cognitive", "pharmacovigilance", "oxytocin-receptor"],
   },
+  {
+    title: "Oxytocin Skin and Hair: What the Dermal Papers Measured",
+    desc: "Oxytocin skin and hair claims checked against the records: follicloid sprouting at 10 µM, a cell finding that runs backwards, and a 160-person wound trial.",
+    category: "Guide",
+    section: "goals",
+    compound: "Oxytocin",
+    slug: "oxytocin-skin-and-hair-results",
+    image: "oxytocin",
+    minutes: 13,
+    tags: ["oxytocin", "skin", "hair", "dermal-papilla", "follicloid", "keratinocyte", "wound-healing", "senescence", "pubchem"],
+  },
 ];
 
 export const compoundList: string[] = [

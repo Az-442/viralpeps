@@ -51,6 +51,7 @@ import { selankUserReportsContent } from "@/data/research-content-selank-user-re
 import { semaxCognitiveBenefitsContent } from "@/data/research-content-semax-cognitive-benefits";
 import { selankStressBenefitsContent } from "@/data/research-content-selank-stress-benefits";
 import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
+import { oxytocinSkinAndHairResultsContent } from "@/data/research-content-oxytocin-skin-and-hair-results";
 import { mazdutideFatLossResultsContent } from "@/data/research-content-mazdutide-fat-loss-results";
 
 const EXTRA_CONTENT = {
@@ -102,6 +103,7 @@ const EXTRA_CONTENT = {
   ...selankStressBenefitsContent,
   ...selankUserReportsContent,
   ...oxytocinUserReportsContent,
+  ...oxytocinSkinAndHairResultsContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -123,6 +125,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "selank-user-reports": "What Selank Users Report, and Why Nothing Is the Most Common Answer",
   "semax-cognitive-benefits": "What the Semax Cognition Evidence Actually Shows",
   "selank-stress-benefits": "What the Selank Stress Evidence Actually Measured",
+  "oxytocin-skin-and-hair-results": "Oxytocin for Skin and Hair: What the Dermal Papers Recorded",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */
