@@ -49,12 +49,13 @@ export default async function SellerPage({ params }: { params: Promise<{ slug: s
   const displayName =
     (typeof prof?.company_name === "string" && prof.company_name.trim()) || vendor.name;
 
-  // No LIMIT: the seller needs their full click history. The stats block below
-  // still uses SQL aggregates, so this only affects the raw event list.
+  // Seller click history. CAPPED: unbounded pulls of the full clicks table fed
+  // the Neon data-transfer blow-out. Stats below still use SQL aggregates.
   const clicks = await sql`
     SELECT click_type, compound_slug, ref_page, visitor_id, created_at
     FROM clicks WHERE vendor_slug = ${slug} AND traffic_class = 'human'
     ORDER BY created_at DESC
+    LIMIT 500
   `;
   const clickRows = (clicks.rows as Array<{
     click_type: string;

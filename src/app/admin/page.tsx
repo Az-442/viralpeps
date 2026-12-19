@@ -64,9 +64,13 @@ export default async function AdminPage() {
 
   // Raw per-event timestamps so the owner dashboard can compute an arbitrary
   // custom date window client-side (presets keep using the aggregates above).
+  // CAPPED to 90 days — an unbounded pull of the whole clicks table on every
+  // render is what burned the Neon free-tier data-transfer quota (Dec 2026).
   const rawClicks = await sql`
     SELECT vendor_slug, extract(epoch from created_at) * 1000 AS t
-    FROM clicks WHERE traffic_class = 'human'
+    FROM clicks
+    WHERE traffic_class = 'human' AND created_at > now() - interval '90 days'
+    ORDER BY created_at DESC
   `;
   const clickSeries: Record<string, number[]> = {};
   for (const r of rawClicks.rows) {
