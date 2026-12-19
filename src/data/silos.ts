@@ -57,6 +57,7 @@ import { GLOW_SPOKES, getGlowStats, type GlowStats } from "@/data/glow-silo";
 import { GHRP2_SPOKES, getGhrp2Stats, type Ghrp2Stats } from "@/data/ghrp-2-silo";
 import { DSIP_SPOKES, getDsipStats } from "@/data/dsip-silo";
 import { HEX_SPOKES, getHexStats, type HexStats } from "@/data/hexarelin-silo";
+import { AICAR_SPOKES, getAicarStats } from "@/data/aicar-silo";
 import {
   FRAG_SPOKES,
   getFragStats,
@@ -359,6 +360,14 @@ export const SILOS: Silo[] = [
       "Hexarelin (examorelin) buying guides — verified UK suppliers of the synthetic hexapeptide GHS-R1a growth hormone secretagogue, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
     spokes: HEX_SPOKES as unknown as SiloSpoke[],
     getStats: () => getHexStats() as unknown as SiloStats,
+  },
+  {
+    compoundSlug: "aicar",
+    name: "AICAR",
+    blurb:
+      "AICAR (acadesine) buying guides — verified UK suppliers of the AMPK-activator research compound, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
+    spokes: AICAR_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getAicarStats() as unknown as SiloStats,
   },
 ];
 

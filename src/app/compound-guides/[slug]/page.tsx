@@ -291,12 +291,21 @@ import {
   sortByTrust as dsipSortByTrust,
 } from "@/data/dsip-silo";
 import { spokes as dsipSpokes, getSpoke as getDsipSpoke } from "@/data/dsip-spokes";
+import {
+  getAicarRows,
+  getAicarStats,
+  AICAR_SPOKES,
+  sortByPrice as aicarSortByPrice,
+  sortByPricePerMg as aicarSortByPricePerMg,
+  sortByTrust as aicarSortByTrust,
+} from "@/data/aicar-silo";
+import { spokes as aicarSpokes, getSpoke as getAicarSpoke } from "@/data/aicar-spokes";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
 export const revalidate = 86400;
 
-type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "hexarelin" | "dsip";
+type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "hexarelin" | "dsip" | "aicar";
 
 const COMPOUND_NAMES: Record<CompoundKey, string> = {
   retatrutide: "Retatrutide",
@@ -328,6 +337,7 @@ const COMPOUND_NAMES: Record<CompoundKey, string> = {
   "ghrp-2": "GHRP-2",
   hexarelin: "Hexarelin",
   dsip: "DSIP",
+  aicar: "AICAR",
   glow: "GLOW",
   "fragment-176-191": "Fragment 176-191",
   "thymosin-alpha-1": "Thymosin Alpha-1",
@@ -399,6 +409,8 @@ function resolveSpoke(slug: string) {
   if (hex) return { spoke: hex, compound: "hexarelin" as const };
   const dsip = getDsipSpoke(slug);
   if (dsip) return { spoke: dsip, compound: "dsip" as const };
+  const aicar = getAicarSpoke(slug);
+  if (aicar) return { spoke: aicar, compound: "aicar" as const };
   return null;
 }
 
@@ -436,6 +448,7 @@ export async function generateStaticParams() {
     ...ghrp2Spokes.map((s) => ({ slug: s.slug })),
     ...hexSpokes.map((s) => ({ slug: s.slug })),
     ...dsipSpokes.map((s) => ({ slug: s.slug })),
+    ...aicarSpokes.map((s) => ({ slug: s.slug })),
   ];
 }
 
@@ -919,6 +932,20 @@ function tableData(compound: CompoundKey, spoke: Spoke) {
     const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
     return { rows, bestKey };
   }
+  if (compound === "aicar") {
+    const all = getAicarRows();
+    let sorted = aicarSortByPrice(all);
+    let bestKey: string | null = sorted[0]?.key ?? null;
+    if (spoke.tableMode === "perMg" || spoke.tableMode === "full") {
+      sorted = aicarSortByPricePerMg(all);
+      bestKey = sorted[0]?.key ?? null;
+    } else if (spoke.tableMode === "trust") {
+      sorted = aicarSortByTrust(all);
+      bestKey = null;
+    }
+    const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
+    return { rows, bestKey };
+  }
   if (compound === "hexarelin") {
     const all = getHexRows();
     let sorted = hexSortByPrice(all);
@@ -1017,6 +1044,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? getHexStats()
                                     : compound === "dsip"
                                       ? getDsipStats()
+                                    : compound === "aicar"
+                                      ? getAicarStats()
                                     : getTrizStats();
   const { rows, bestKey } = tableData(compound, spoke);
 
@@ -1060,6 +1089,7 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
         case "ghrp-2": return getGhrp2Rows();
         case "hexarelin": return getHexRows();
         case "dsip": return getDsipRows();
+        case "aicar": return getAicarRows();
         default: return rows;
       }
     })();
@@ -1158,6 +1188,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? HEX_SPOKES
                                     : compound === "dsip"
                                       ? DSIP_SPOKES
+                                    : compound === "aicar"
+                                      ? AICAR_SPOKES
                                     : TIRZ_SPOKES;
   const siblings: SiloSpoke[] = spokeManifest.filter((s) => s.slug !== slug) as unknown as SiloSpoke[];
 
