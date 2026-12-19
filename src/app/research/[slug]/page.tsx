@@ -52,6 +52,7 @@ import { semaxCognitiveBenefitsContent } from "@/data/research-content-semax-cog
 import { selankStressBenefitsContent } from "@/data/research-content-selank-stress-benefits";
 import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-user-reports";
 import { oxytocinSkinAndHairResultsContent } from "@/data/research-content-oxytocin-skin-and-hair-results";
+import { retatrutideVsMazdutideContent } from "@/data/research-content-retatrutide-vs-mazdutide";
 import { mazdutideFatLossResultsContent } from "@/data/research-content-mazdutide-fat-loss-results";
 
 const EXTRA_CONTENT = {
@@ -104,6 +105,7 @@ const EXTRA_CONTENT = {
   ...selankUserReportsContent,
   ...oxytocinUserReportsContent,
   ...oxytocinSkinAndHairResultsContent,
+  ...retatrutideVsMazdutideContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -126,6 +128,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "semax-cognitive-benefits": "What the Semax Cognition Evidence Actually Shows",
   "selank-stress-benefits": "What the Selank Stress Evidence Actually Measured",
   "oxytocin-skin-and-hair-results": "Oxytocin for Skin and Hair: What the Dermal Papers Recorded",
+  "retatrutide-vs-mazdutide": "Retatrutide and Mazdutide: Two Phase 3 Programmes, No Head-to-Head",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */

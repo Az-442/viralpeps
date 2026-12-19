@@ -2697,6 +2697,17 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["oxytocin", "skin", "hair", "dermal-papilla", "follicloid", "keratinocyte", "wound-healing", "senescence", "pubchem"],
   },
+  {
+    title: "Retatrutide vs Mazdutide: Triple Agonist Against Dual Agonist",
+    desc: "Retatrutide vs mazdutide compared without a head-to-head trial: TRIUMPH-1 against GLORY-2, estimands, populations and duration.",
+    category: "Guide",
+    section: "comparisons",
+    compound: "Retatrutide",
+    slug: "retatrutide-vs-mazdutide",
+    image: "retatrutide",
+    minutes: 13,
+    tags: ["retatrutide", "mazdutide", "comparison", "triumph-1", "glory-2", "glucagon", "gip", "estimand", "pubmed", "ruo"],
+  },
 ];
 
 export const compoundList: string[] = [
