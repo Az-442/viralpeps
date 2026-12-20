@@ -1,0 +1,14 @@
+import { readFileSync } from "fs";
+import { createClient } from "@vercel/postgres";
+const env = readFileSync("/Users/time4you/.hermes/viralpeps/neon.env","utf8");
+const m = env.match(/POSTGRES_URL_NON_POOLING=(.+)/);
+const c = createClient({ connectionString: m[1].trim() });
+await c.connect();
+await c.query(`ALTER TABLE seller_profiles ADD COLUMN IF NOT EXISTS review_reason text`);
+await c.query(`ALTER TABLE listing_claims ADD COLUMN IF NOT EXISTS review_reason text`);
+console.log("added review_reason to seller_profiles + listing_claims");
+const a = await c.query(`SELECT column_name, data_type FROM information_schema.columns WHERE table_name='seller_profiles' ORDER BY ordinal_position`);
+console.log("seller_profiles cols:", a.rows.map(r=>r.column_name).join(", "));
+const b = await c.query(`SELECT column_name, data_type FROM information_schema.columns WHERE table_name='listing_claims' ORDER BY ordinal_position`);
+console.log("listing_claims cols:", b.rows.map(r=>r.column_name).join(", "));
+await c.end();

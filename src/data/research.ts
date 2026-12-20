@@ -2708,6 +2708,17 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["retatrutide", "mazdutide", "comparison", "triumph-1", "glory-2", "glucagon", "gip", "estimand", "pubmed", "ruo"],
   },
+  {
+    title: "Semax vs Modafinil: Two Routes to the Same Complaint",
+    desc: "Semax vs modafinil compared without a head-to-head trial: rat BDNF mechanism against a licensed wakefulness drug, and what the meta-analysed data shows.",
+    category: "Guide",
+    section: "comparisons",
+    compound: "Semax",
+    slug: "semax-vs-modafinil",
+    image: "semax-vs-modafinil",
+    minutes: 13,
+    tags: ["semax", "modafinil", "comparison", "bdnf", "nootropic", "evidence", "meta-analysis", "pubchem", "ruo"],
+  },
 ];
 
 export const compoundList: string[] = [

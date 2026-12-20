@@ -2119,3 +2119,11 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Data: src/data/dsip-{silo,spokes,spokes-a/b,spokes-types}.ts. Single-peptide (delta sleep-inducing peptide, nonapeptide, CAS 69431-45-4) framing, vial + nasal-spray format split noted in every spoke. Word counts 1210–1286. All descriptions 155–160 chars, titles <70.
 - Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. No spokes substituted.
 - **Next in queue: `aicar`** (Tier 2 — next unregistered after dsip).
+
+## ✅ DONE — AICAR silo (19 Dec 2026)
+- commit `a2a75dfb` · deploy `dpl_EEk8h1UCBjBGRzTVATE6SDX4yqFE` (READY)
+- 6 spokes, build passed, all 6 prerendered + hub tiles verified in static HTML and live (200 on all 7 URLs)
+- where-to-buy-aicar-uk · cheapest-aicar-uk · aicar-price-comparison-uk · buy-aicar-online-uk · aicar-uk-supplier · best-aicar-peptide
+- Data: src/data/aicar-{silo,spokes,spokes-a/b,spokes-types}.ts. Single-compound (acadesine, CAS 2627-69-2, nucleoside analogue — NOT a peptide chain) framing, 11 source entries from 10 vendors, per-mg comparable. Word counts 1261–1547. All descriptions 156–157 chars, titles <70.
+- Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. No spokes substituted.
+- **Next in queue: `follistatin-344`** (Tier 2 — next unregistered after aicar).
