@@ -2734,7 +2734,7 @@
       "glow"
     ],
     "embedEnabled": true,
-    "domainVerified": true,
+    "domainVerified": false,
     "_autoChecks": {
       "live": true,
       "coa": true,
