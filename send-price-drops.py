@@ -60,7 +60,11 @@ def scrape_deals():
             strength = None
             if lines[j] != "at":
                 strength = lines[j]
-            supplier = lines[j + 1]
+                j += 1
+            # after optional strength, lines[j] == "at"; supplier is the next line
+            if lines[j] == "at":
+                j += 1
+            supplier = lines[j]
             k = lines.index("SAVE £")
             saving = lines[k + 1]
             pounds = [n for n, l in enumerate(lines[:k]) if l == "£"]

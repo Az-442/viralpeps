@@ -1,0 +1,972 @@
+[
+ {
+  "ci": 25,
+  "si": 3,
+  "compound": "Ipamorelin",
+  "compound_slug": "ipamorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ipamorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 119
+ },
+ {
+  "ci": 35,
+  "si": 4,
+  "compound": "Oxytocin",
+  "compound_slug": "oxytocin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/oxytocin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 25
+ },
+ {
+  "ci": 34,
+  "si": 1,
+  "compound": "DSIP (Delta Sleep-Inducing Peptide)",
+  "compound_slug": "dsip",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/dsip-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 73
+ },
+ {
+  "ci": 4,
+  "si": 4,
+  "compound": "Melanotan II",
+  "compound_slug": "melanotan-ii",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/melanotan-ii",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 41,
+  "si": 8,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-plus",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 40,
+  "si": 12,
+  "compound": "Bacteriostatic Water",
+  "compound_slug": "bacteriostatic-water",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/bacteriostatic-water/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 83
+ },
+ {
+  "ci": 16,
+  "si": 19,
+  "compound": "KPV",
+  "compound_slug": "kpv",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/kpv-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 83
+ },
+ {
+  "ci": 3,
+  "si": 27,
+  "compound": "TB-500",
+  "compound_slug": "tb-500",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tb500-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 129
+ },
+ {
+  "ci": 32,
+  "si": 13,
+  "compound": "BPC-157 / TB-500 Mix",
+  "compound_slug": "bpc-157-tb-500-mix",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/wolverine-stack-pen-bpc-157-10mg-tb-500-10mg-20mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 51
+ },
+ {
+  "ci": 35,
+  "si": 0,
+  "compound": "Oxytocin",
+  "compound_slug": "oxytocin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/oxytocin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 25
+ },
+ {
+  "ci": 47,
+  "si": 0,
+  "compound": "BPC-157 + TB-500 Nasal Spray",
+  "compound_slug": "bpc-157-tb-500-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157-tb-500-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 3
+ },
+ {
+  "ci": 28,
+  "si": 1,
+  "compound": "Kisspeptin-10",
+  "compound_slug": "kisspeptin-10",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/kisspeptin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 45
+ },
+ {
+  "ci": 25,
+  "si": 21,
+  "compound": "Ipamorelin",
+  "compound_slug": "ipamorelin",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ipamorelin-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 119
+ },
+ {
+  "ci": 32,
+  "si": 1,
+  "compound": "BPC-157 / TB-500 Mix",
+  "compound_slug": "bpc-157-tb-500-mix",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157-tb-500-blend",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 51
+ },
+ {
+  "ci": 3,
+  "si": 26,
+  "compound": "TB-500",
+  "compound_slug": "tb-500",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tb-500/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 129
+ },
+ {
+  "ci": 7,
+  "si": 8,
+  "compound": "Retatrutide",
+  "compound_slug": "retatrutide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/retatrutide/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 133
+ },
+ {
+  "ci": 11,
+  "si": 25,
+  "compound": "Tesamorelin",
+  "compound_slug": "tesamorelin",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tesamorelin/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 121
+ },
+ {
+  "ci": 40,
+  "si": 2,
+  "compound": "Bacteriostatic Water",
+  "compound_slug": "bacteriostatic-water",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bacteriostatic-water",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 83
+ },
+ {
+  "ci": 34,
+  "si": 10,
+  "compound": "DSIP (Delta Sleep-Inducing Peptide)",
+  "compound_slug": "dsip",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/dsip-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 73
+ },
+ {
+  "ci": 7,
+  "si": 0,
+  "compound": "Retatrutide",
+  "compound_slug": "retatrutide",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/retatrutide",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 133
+ },
+ {
+  "ci": 41,
+  "si": 19,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/nad-500mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 13,
+  "si": 27,
+  "compound": "MOTS-c",
+  "compound_slug": "mots-c",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/mots-c-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 145
+ },
+ {
+  "ci": 2,
+  "si": 17,
+  "compound": "BPC-157",
+  "compound_slug": "bpc-157",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 150
+ },
+ {
+  "ci": 15,
+  "si": 2,
+  "compound": "GHK-Cu",
+  "compound_slug": "ghk-cu",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ghk-cu",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 160
+ },
+ {
+  "ci": 2,
+  "si": 3,
+  "compound": "BPC-157",
+  "compound_slug": "bpc-157",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 150
+ },
+ {
+  "ci": 0,
+  "si": 7,
+  "compound": "Tirzepatide",
+  "compound_slug": "tirzepatide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tirzepatide/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 92
+ },
+ {
+  "ci": 15,
+  "si": 28,
+  "compound": "GHK-Cu",
+  "compound_slug": "ghk-cu",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ghk-cu/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 160
+ },
+ {
+  "ci": 0,
+  "si": 6,
+  "compound": "Tirzepatide",
+  "compound_slug": "tirzepatide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tirzepatide/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 92
+ },
+ {
+  "ci": 20,
+  "si": 11,
+  "compound": "Selank",
+  "compound_slug": "selank",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/selank-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 98
+ },
+ {
+  "ci": 6,
+  "si": 14,
+  "compound": "AOD-9604",
+  "compound_slug": "aod-9604",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/aod-9604-5mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 59
+ },
+ {
+  "ci": 22,
+  "si": 0,
+  "compound": "BPC-157 (Oral)",
+  "compound_slug": "bpc-157-oral",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 3
+ },
+ {
+  "ci": 20,
+  "si": 20,
+  "compound": "Selank",
+  "compound_slug": "selank",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/selank/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 98
+ },
+ {
+  "ci": 37,
+  "si": 0,
+  "compound": "KLOW",
+  "compound_slug": "klow",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/kglow25",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 25,
+  "si": 12,
+  "compound": "Ipamorelin",
+  "compound_slug": "ipamorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ipamorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 119
+ },
+ {
+  "ci": 19,
+  "si": 18,
+  "compound": "Semax",
+  "compound_slug": "semax",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/semax/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 100
+ },
+ {
+  "ci": 2,
+  "si": 16,
+  "compound": "BPC-157",
+  "compound_slug": "bpc-157",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/bpc-157",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 150
+ },
+ {
+  "ci": 7,
+  "si": 9,
+  "compound": "Retatrutide",
+  "compound_slug": "retatrutide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/retatrutide-20mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 133
+ },
+ {
+  "ci": 19,
+  "si": 1,
+  "compound": "Semax",
+  "compound_slug": "semax",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/semax-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 100
+ },
+ {
+  "ci": 32,
+  "si": 15,
+  "compound": "BPC-157 / TB-500 Mix",
+  "compound_slug": "bpc-157-tb-500-mix",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/wolverine-stack-bpc-157-10mg-tb-500-10mg-free-bac-water/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 51
+ },
+ {
+  "ci": 15,
+  "si": 14,
+  "compound": "GHK-Cu",
+  "compound_slug": "ghk-cu",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ghk-cu",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 160
+ },
+ {
+  "ci": 4,
+  "si": 3,
+  "compound": "Melanotan II",
+  "compound_slug": "melanotan-ii",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/melanotan-ii",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 27,
+  "si": 15,
+  "compound": "PT-141 (Bremelanotide)",
+  "compound_slug": "pt-141-bremelanotide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/pt-141-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 36,
+  "si": 10,
+  "compound": "Glow",
+  "compound_slug": "glow",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/glow-stack-disposable-pen-ghk-cu-tb-500-bpc-157-blend/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 82
+ },
+ {
+  "ci": 35,
+  "si": 5,
+  "compound": "Oxytocin",
+  "compound_slug": "oxytocin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/oxytocin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 25
+ },
+ {
+  "ci": 27,
+  "si": 14,
+  "compound": "PT-141 (Bremelanotide)",
+  "compound_slug": "pt-141-bremelanotide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/pt-141/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 39,
+  "si": 0,
+  "compound": "SNAP-8",
+  "compound_slug": "snap-8",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/snap-8",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 26
+ },
+ {
+  "ci": 15,
+  "si": 29,
+  "compound": "GHK-Cu",
+  "compound_slug": "ghk-cu",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ghk-cu-100mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 160
+ },
+ {
+  "ci": 8,
+  "si": 9,
+  "compound": "CJC-1295",
+  "compound_slug": "cjc-1295",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/cjc-1295-without-dac/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 57
+ },
+ {
+  "ci": 25,
+  "si": 20,
+  "compound": "Ipamorelin",
+  "compound_slug": "ipamorelin",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ipamorelin-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 119
+ },
+ {
+  "ci": 43,
+  "si": 0,
+  "compound": "HGH-97",
+  "compound_slug": "hgh-97",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/hgh-97",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 6
+ },
+ {
+  "ci": 26,
+  "si": 0,
+  "compound": "GHRP-6",
+  "compound_slug": "ghrp-6",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ghrp-6",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 40
+ },
+ {
+  "ci": 41,
+  "si": 10,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-1000-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 11,
+  "si": 26,
+  "compound": "Tesamorelin",
+  "compound_slug": "tesamorelin",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tesamorelin-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 121
+ },
+ {
+  "ci": 2,
+  "si": 24,
+  "compound": "BPC-157",
+  "compound_slug": "bpc-157",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/bpc-157/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 150
+ },
+ {
+  "ci": 45,
+  "si": 0,
+  "compound": "CJC-1295 + Ipamorelin Blend",
+  "compound_slug": "cjc-1295-ipamorelin-blend",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/cjc-1295-ipamorelin-blend",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 39
+ },
+ {
+  "ci": 19,
+  "si": 10,
+  "compound": "Semax",
+  "compound_slug": "semax",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/semax-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 100
+ },
+ {
+  "ci": 40,
+  "si": 7,
+  "compound": "Bacteriostatic Water",
+  "compound_slug": "bacteriostatic-water",
+  "vendor": "Tide Labs",
+  "url": "https://tidelabs.co.uk/products/bacteriostatic-water-10ml",
+  "err": "HTTPError: HTTP Error 410: Gone",
+  "source_count": 83
+ },
+ {
+  "ci": 49,
+  "si": 0,
+  "compound": "NAD+ 1000 mg Nasal Spray",
+  "compound_slug": "nad-1000-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-1000-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 2
+ },
+ {
+  "ci": 0,
+  "si": 8,
+  "compound": "Tirzepatide",
+  "compound_slug": "tirzepatide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/tirzepatide-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 92
+ },
+ {
+  "ci": 41,
+  "si": 1,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-plus",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 283,
+  "si": 3,
+  "compound": "KissPeptin",
+  "compound_slug": "kisspeptin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/kisspeptin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 16
+ },
+ {
+  "ci": 1,
+  "si": 2,
+  "compound": "Semaglutide",
+  "compound_slug": "semaglutide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/semaglutide-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 23
+ },
+ {
+  "ci": 50,
+  "si": 0,
+  "compound": "Oxytocin Nasal Spray",
+  "compound_slug": "oxytocin-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/oxytocin-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 2
+ },
+ {
+  "ci": 49,
+  "si": 1,
+  "compound": "NAD+ 1000 mg Nasal Spray",
+  "compound_slug": "nad-1000-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-500-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 2
+ },
+ {
+  "ci": 44,
+  "si": 0,
+  "compound": "Pal-GHK",
+  "compound_slug": "pal-ghk",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/pal-ghk",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 4
+ },
+ {
+  "ci": 38,
+  "si": 0,
+  "compound": "Mazdutide",
+  "compound_slug": "mazdutide",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/mazdutide",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 8
+ },
+ {
+  "ci": 20,
+  "si": 21,
+  "compound": "Selank",
+  "compound_slug": "selank",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/selank-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 98
+ },
+ {
+  "ci": 14,
+  "si": 19,
+  "compound": "SS-31",
+  "compound_slug": "ss-31",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ss-31/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 84
+ },
+ {
+  "ci": 11,
+  "si": 4,
+  "compound": "Tesamorelin",
+  "compound_slug": "tesamorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/tesamorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 121
+ },
+ {
+  "ci": 41,
+  "si": 20,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/nad-500mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 6,
+  "si": 0,
+  "compound": "AOD-9604",
+  "compound_slug": "aod-9604",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/aod-9604",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 59
+ },
+ {
+  "ci": 32,
+  "si": 14,
+  "compound": "BPC-157 / TB-500 Mix",
+  "compound_slug": "bpc-157-tb-500-mix",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/wolverine-stack-pen-bpc-157-5mg-tb-500-5mg-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 51
+ },
+ {
+  "ci": 13,
+  "si": 26,
+  "compound": "MOTS-c",
+  "compound_slug": "mots-c",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/mots-c-10mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 145
+ },
+ {
+  "ci": 36,
+  "si": 2,
+  "compound": "Glow",
+  "compound_slug": "glow",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/glow",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 82
+ },
+ {
+  "ci": 5,
+  "si": 2,
+  "compound": "GHRP-2",
+  "compound_slug": "ghrp-2",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ghrp-2",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 32
+ },
+ {
+  "ci": 16,
+  "si": 20,
+  "compound": "KPV",
+  "compound_slug": "kpv",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/kpv-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 83
+ },
+ {
+  "ci": 46,
+  "si": 0,
+  "compound": "Glow Nasal Spray",
+  "compound_slug": "glow-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/glow-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 3
+ },
+ {
+  "ci": 11,
+  "si": 13,
+  "compound": "Tesamorelin",
+  "compound_slug": "tesamorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/tesamorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 121
+ },
+ {
+  "ci": 8,
+  "si": 1,
+  "compound": "CJC-1295",
+  "compound_slug": "cjc-1295",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/cjc-1295",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 57
+ },
+ {
+  "ci": 15,
+  "si": 13,
+  "compound": "GHK-Cu",
+  "compound_slug": "ghk-cu",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/ghk-cu",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 160
+ },
+ {
+  "ci": 20,
+  "si": 1,
+  "compound": "Selank",
+  "compound_slug": "selank",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/selank-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 98
+ },
+ {
+  "ci": 42,
+  "si": 0,
+  "compound": "HCG",
+  "compound_slug": "hcg",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/hcg",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 11
+ },
+ {
+  "ci": 45,
+  "si": 8,
+  "compound": "CJC-1295 + Ipamorelin Blend",
+  "compound_slug": "cjc-1295-ipamorelin-blend",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/ipamorelin-10mg-cjc-1295-without-dac-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 39
+ },
+ {
+  "ci": 3,
+  "si": 14,
+  "compound": "TB-500",
+  "compound_slug": "tb-500",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/tb500-theymalin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 129
+ },
+ {
+  "ci": 3,
+  "si": 2,
+  "compound": "TB-500",
+  "compound_slug": "tb-500",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/tb500-theymalin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 129
+ },
+ {
+  "ci": 41,
+  "si": 9,
+  "compound": "NAD+",
+  "compound_slug": "nad-plus",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/nad-500-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 111
+ },
+ {
+  "ci": 51,
+  "si": 0,
+  "compound": "PT-141 Nasal Spray",
+  "compound_slug": "pt-141-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/pt-141-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 2
+ },
+ {
+  "ci": 2,
+  "si": 25,
+  "compound": "BPC-157",
+  "compound_slug": "bpc-157",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/bpc-157-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 150
+ },
+ {
+  "ci": 9,
+  "si": 3,
+  "compound": "IGF-1 LR3",
+  "compound_slug": "igf-1-lr3",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/igf-1-lr3",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 62
+ },
+ {
+  "ci": 6,
+  "si": 13,
+  "compound": "AOD-9604",
+  "compound_slug": "aod-9604",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/aod-9604-5mg/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 59
+ },
+ {
+  "ci": 8,
+  "si": 10,
+  "compound": "CJC-1295",
+  "compound_slug": "cjc-1295",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/cjc-1295-with-dac/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 57
+ },
+ {
+  "ci": 11,
+  "si": 14,
+  "compound": "Tesamorelin",
+  "compound_slug": "tesamorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/tesamorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 121
+ },
+ {
+  "ci": 16,
+  "si": 1,
+  "compound": "KPV",
+  "compound_slug": "kpv",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/kpv",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 83
+ },
+ {
+  "ci": 4,
+  "si": 0,
+  "compound": "Melanotan II",
+  "compound_slug": "melanotan-ii",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/melanotan-ii",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 69
+ },
+ {
+  "ci": 7,
+  "si": 10,
+  "compound": "Retatrutide",
+  "compound_slug": "retatrutide",
+  "vendor": "Brit Peptides",
+  "url": "https://britpeptides.co.uk/product/retatrutide-10mg-disposable-pen/",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 133
+ },
+ {
+  "ci": 48,
+  "si": 0,
+  "compound": "Kisspeptin Nasal Spray",
+  "compound_slug": "kisspeptin-nasal-spray",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/kisspeptin-nasal-spray",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 2
+ },
+ {
+  "ci": 12,
+  "si": 1,
+  "compound": "Sermorelin",
+  "compound_slug": "sermorelin",
+  "vendor": "UK Peptides",
+  "url": "https://ukpeptides.com/catalog/sermorelin",
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "source_count": 42
+ }
+]
