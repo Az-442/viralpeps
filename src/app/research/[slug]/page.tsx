@@ -54,6 +54,7 @@ import { oxytocinUserReportsContent } from "@/data/research-content-oxytocin-use
 import { oxytocinSkinAndHairResultsContent } from "@/data/research-content-oxytocin-skin-and-hair-results";
 import { retatrutideVsMazdutideContent } from "@/data/research-content-retatrutide-vs-mazdutide";
 import { semaxVsModafinilContent } from "@/data/research-content-semax-vs-modafinil";
+import { selankVsBenzodiazepinesContent } from "@/data/research-content-selank-vs-benzodiazepines";
 import { mazdutideFatLossResultsContent } from "@/data/research-content-mazdutide-fat-loss-results";
 
 const EXTRA_CONTENT = {
@@ -108,6 +109,7 @@ const EXTRA_CONTENT = {
   ...oxytocinSkinAndHairResultsContent,
   ...retatrutideVsMazdutideContent,
   ...semaxVsModafinilContent,
+  ...selankVsBenzodiazepinesContent,
 };
 import compounds from "@/data/compounds.json";
 
@@ -132,6 +134,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "oxytocin-skin-and-hair-results": "Oxytocin for Skin and Hair: What the Dermal Papers Recorded",
   "retatrutide-vs-mazdutide": "Retatrutide and Mazdutide: Two Phase 3 Programmes, No Head-to-Head",
   "semax-vs-modafinil": "Semax and Modafinil: Two Routes to the Same Complaint, Never Tested Together",
+  "selank-vs-benzodiazepines": "Selank and Benzodiazepines: Three Trials, Two Comparator Drugs, No Placebo Arm",
 };
 
 /** Set of compound page slugs that actually exist (avoids internal 404s). */

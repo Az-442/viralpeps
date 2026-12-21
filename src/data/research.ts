@@ -2719,6 +2719,17 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["semax", "modafinil", "comparison", "bdnf", "nootropic", "evidence", "meta-analysis", "pubchem", "ruo"],
   },
+  {
+    title: "Selank vs Benzodiazepines: Three Trials, No Placebo Arm",
+    desc: "Selank vs benzodiazepines: 62 patients against medazepam, 60 against phenazepam, an add-on study and no placebo arm in any of them.",
+    category: "Guide",
+    section: "comparisons",
+    compound: "Selank",
+    slug: "selank-vs-benzodiazepines",
+    image: "selank-vs-benzodiazepines",
+    minutes: 13,
+    tags: ["selank", "benzodiazepines", "medazepam", "phenazepam", "comparison", "gaba", "gaba-a", "anxiolytic", "pubchem", "ruo"],
+  },
 ];
 
 export const compoundList: string[] = [
