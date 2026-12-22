@@ -2730,6 +2730,17 @@ export const guides: ResearchArticle[] = [
     minutes: 13,
     tags: ["selank", "benzodiazepines", "medazepam", "phenazepam", "comparison", "gaba", "gaba-a", "anxiolytic", "pubchem", "ruo"],
   },
+  {
+    title: "Oxytocin vs Melanotan II: One Drug, One Never Licensed",
+    desc: "Oxytocin vs Melanotan II with no head-to-head trial: 23 men in the Melanotan record, a licensed obstetric drug, and one rat study that links the two compounds.",
+    category: "Guide",
+    section: "comparisons",
+    compound: "Oxytocin",
+    slug: "oxytocin-vs-melanotan-ii",
+    image: "oxytocin-vs-melanotan-ii",
+    minutes: 13,
+    tags: ["oxytocin", "melanotan-ii", "comparison", "melanocortin", "oxytocin-receptor", "rigiscan", "pubchem", "ruo"],
+  },
 ];
 
 export const compoundList: string[] = [
