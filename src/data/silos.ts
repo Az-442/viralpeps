@@ -58,6 +58,7 @@ import { GHRP2_SPOKES, getGhrp2Stats, type Ghrp2Stats } from "@/data/ghrp-2-silo
 import { DSIP_SPOKES, getDsipStats } from "@/data/dsip-silo";
 import { HEX_SPOKES, getHexStats, type HexStats } from "@/data/hexarelin-silo";
 import { AICAR_SPOKES, getAicarStats } from "@/data/aicar-silo";
+import { FOLLI_SPOKES, getFolliStats } from "@/data/follistatin-344-silo";
 import {
   FRAG_SPOKES,
   getFragStats,
@@ -368,6 +369,14 @@ export const SILOS: Silo[] = [
       "AICAR (acadesine) buying guides — verified UK suppliers of the AMPK-activator research compound, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
     spokes: AICAR_SPOKES as unknown as SiloSpoke[],
     getStats: () => getAicarStats() as unknown as SiloStats,
+  },
+  {
+    compoundSlug: "follistatin-344",
+    name: "Follistatin-344",
+    blurb:
+      "Follistatin-344 (FS-344) buying guides — verified UK suppliers of the myostatin-antagonist research protein, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
+    spokes: FOLLI_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getFolliStats() as unknown as SiloStats,
   },
 ];
 

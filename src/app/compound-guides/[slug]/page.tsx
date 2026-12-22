@@ -300,12 +300,20 @@ import {
   sortByTrust as aicarSortByTrust,
 } from "@/data/aicar-silo";
 import { spokes as aicarSpokes, getSpoke as getAicarSpoke } from "@/data/aicar-spokes";
+import {
+  getFolliRows,
+  FOLLI_SPOKES,
+  sortByPrice as folliSortByPrice,
+  sortByPricePerMg as folliSortByPricePerMg,
+  sortByTrust as folliSortByTrust,
+} from "@/data/follistatin-344-silo";
+import { spokes as folliSpokes, getSpoke as getFolliSpoke } from "@/data/follistatin-344-spokes";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
 export const revalidate = 86400;
 
-type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "hexarelin" | "dsip" | "aicar";
+type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "hexarelin" | "dsip" | "aicar" | "follistatin-344";
 
 const COMPOUND_NAMES: Record<CompoundKey, string> = {
   retatrutide: "Retatrutide",
@@ -338,6 +346,7 @@ const COMPOUND_NAMES: Record<CompoundKey, string> = {
   hexarelin: "Hexarelin",
   dsip: "DSIP",
   aicar: "AICAR",
+  "follistatin-344": "Follistatin-344",
   glow: "GLOW",
   "fragment-176-191": "Fragment 176-191",
   "thymosin-alpha-1": "Thymosin Alpha-1",
@@ -411,6 +420,8 @@ function resolveSpoke(slug: string) {
   if (dsip) return { spoke: dsip, compound: "dsip" as const };
   const aicar = getAicarSpoke(slug);
   if (aicar) return { spoke: aicar, compound: "aicar" as const };
+  const folli = getFolliSpoke(slug);
+  if (folli) return { spoke: folli, compound: "follistatin-344" as const };
   return null;
 }
 
@@ -449,6 +460,7 @@ export async function generateStaticParams() {
     ...hexSpokes.map((s) => ({ slug: s.slug })),
     ...dsipSpokes.map((s) => ({ slug: s.slug })),
     ...aicarSpokes.map((s) => ({ slug: s.slug })),
+    ...folliSpokes.map((s) => ({ slug: s.slug })),
   ];
 }
 
@@ -946,6 +958,20 @@ function tableData(compound: CompoundKey, spoke: Spoke) {
     const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
     return { rows, bestKey };
   }
+  if (compound === "follistatin-344") {
+    const all = getFolliRows();
+    let sorted = folliSortByPrice(all);
+    let bestKey: string | null = sorted[0]?.key ?? null;
+    if (spoke.tableMode === "perMg" || spoke.tableMode === "full") {
+      sorted = folliSortByPricePerMg(all);
+      bestKey = sorted[0]?.key ?? null;
+    } else if (spoke.tableMode === "trust") {
+      sorted = folliSortByTrust(all);
+      bestKey = null;
+    }
+    const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
+    return { rows, bestKey };
+  }
   if (compound === "hexarelin") {
     const all = getHexRows();
     let sorted = hexSortByPrice(all);
@@ -1190,6 +1216,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? DSIP_SPOKES
                                     : compound === "aicar"
                                       ? AICAR_SPOKES
+                                    : compound === "follistatin-344"
+                                      ? FOLLI_SPOKES
                                     : TIRZ_SPOKES;
   const siblings: SiloSpoke[] = spokeManifest.filter((s) => s.slug !== slug) as unknown as SiloSpoke[];
 
