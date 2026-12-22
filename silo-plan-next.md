@@ -2127,3 +2127,12 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Data: src/data/aicar-{silo,spokes,spokes-a/b,spokes-types}.ts. Single-compound (acadesine, CAS 2627-69-2, nucleoside analogue — NOT a peptide chain) framing, 11 source entries from 10 vendors, per-mg comparable. Word counts 1261–1547. All descriptions 156–157 chars, titles <70.
 - Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. No spokes substituted.
 - **Next in queue: `follistatin-344`** (Tier 2 — next unregistered after aicar).
+
+## ✅ DONE — Follistatin-344 silo (22 Dec 2026)
+- commit `7ac80172` · deploy `dpl_2sKD7Tn49cJVWQQdTxYELKToCbWN` (READY)
+- 6 spokes, build passed, all 6 prerendered + hub tiles verified in static HTML and live (200 on all 7 URLs)
+- where-to-buy-follistatin-344-uk · cheapest-follistatin-344-uk · follistatin-344-price-comparison-uk · buy-follistatin-344-online-uk · follistatin-344-uk-supplier · best-follistatin-344-peptide
+- Data: src/data/follistatin-344-{silo,spokes,spokes-a/b,spokes-types}.ts. Single-protein (recombinant 344-aa follistatin glycoprotein, myostatin/GDF-8 antagonist) framing, 14 source entries from 14 vendors, 1mg/3mg vial split, per-mg comparable. Word counts 1203–1378. Descriptions 156–159, titles <70.
+- Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. CompoundKey union + COMPOUND_NAMES extended with "follistatin-344".
+- Demand note: `cheapest/price-comparison/supplier` modifiers returned 0 UK autocomplete for the long compounds wording; substituted the `follistatin 344` short form (matches the existing silo slug pattern used by AOD-9604). All 6 spokes carry ≥1 UK autocomplete hit.
+- **Next in queue: `thymosin-alpha-1`** (Tier 2 — next unregistered after follistatin-344).
