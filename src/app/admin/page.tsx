@@ -62,20 +62,23 @@ export default async function AdminPage() {
   const clickMap: Record<string, any> = {};
   for (const r of clicks.rows) clickMap[r.vendor_slug] = r;
 
-  // Raw per-event timestamps so the owner dashboard can compute an arbitrary
-  // custom date window client-side (presets keep using the aggregates above).
-  // CAPPED to 90 days — an unbounded pull of the whole clicks table on every
-  // render is what burned the Neon free-tier data-transfer quota (Dec 2026).
-  const rawClicks = await sql`
-    SELECT vendor_slug, extract(epoch from created_at) * 1000 AS t
+  // Per-day click buckets for the custom date window. Returning one row per
+  // vendor per DAY (not one per click) keeps the transfer near-zero while
+  // staying exact for whole-day ranges: ~136 vendors × ≤90 days max, and only
+  // days that actually had a click. An unbounded per-click pull is what burned
+  // the Neon free-tier data-transfer quota (Dec 2026).
+  const dailyClicks = await sql`
+    SELECT vendor_slug,
+           to_char(date_trunc('day', created_at), 'YYYY-MM-DD') AS day,
+           count(*)::int AS clicks
     FROM clicks
     WHERE traffic_class = 'human' AND created_at > now() - interval '90 days'
-    ORDER BY created_at DESC
-    LIMIT 5000
+    GROUP BY 1, 2
+    ORDER BY 2 DESC
   `;
-  const clickSeries: Record<string, number[]> = {};
-  for (const r of rawClicks.rows) {
-    (clickSeries[r.vendor_slug] ||= []).push(Math.round(Number(r.t)));
+  const clickDays: Record<string, { d: string; n: number }[]> = {};
+  for (const r of dailyClicks.rows) {
+    (clickDays[r.vendor_slug] ||= []).push({ d: String(r.day), n: Number(r.clicks) });
   }
 
   // Per-vendor sales / commission / revenue across four date windows.
@@ -159,7 +162,7 @@ export default async function AdminPage() {
       reversed90: s.reversed_90 ?? 0,
       reversed30: s.reversed_30 ?? 0,
       reversed7: s.reversed_7 ?? 0,
-      clickTs: clickSeries[v.slug] ?? [],
+      clickDays: clickDays[v.slug] ?? [],
       saleEvents: saleSeries[v.slug] ?? [],
     };
   });

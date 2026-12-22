@@ -38,8 +38,8 @@ export interface VendorPerf {
   reversed90?: number;
   reversed30?: number;
   reversed7?: number;
-  /** Raw per-event series so the client can compute ANY custom date window. */
-  clickTs?: number[];
+  /** Per-day click counts so the client can compute ANY whole-day custom window. */
+  clickDays?: { d: string; n: number }[];
   saleEvents?: { t: number; commission: number; value: number; status?: string }[];
 }
 
@@ -299,8 +299,20 @@ export default function AdminDashboard({
       let reversedCount: number;
       let reversedValue: number;
       if (range.key === "custom") {
+        // Clicks arrive as per-day buckets ("YYYY-MM-DD"), so map each day to
+        // the epoch range [local midnight, next local midnight) and keep any
+        // day whose span overlaps the selected window. Whole-day exact.
+        const dayStart = (d: string) => {
+          const [y, m, dd] = d.split("-").map(Number);
+          return new Date(y, m - 1, dd).getTime();
+        };
+        clicks = (v.clickDays ?? []).reduce((sum, b) => {
+          const s = dayStart(b.d);
+          const e = s + 24 * 3600 * 1000;
+          // day overlaps window [range.from, range.to]
+          return e > range.from && s <= range.to ? sum + b.n : sum;
+        }, 0);
         const inWin = (t: number) => t >= range.from && t <= range.to;
-        clicks = (v.clickTs ?? []).filter(inWin).length;
         const ev = (v.saleEvents ?? []).filter((e) => inWin(e.t));
         // Order count is GROSS — every referred order counts, whatever its status.
         sales = ev.length;
