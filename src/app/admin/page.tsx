@@ -71,6 +71,7 @@ export default async function AdminPage() {
     FROM clicks
     WHERE traffic_class = 'human' AND created_at > now() - interval '90 days'
     ORDER BY created_at DESC
+    LIMIT 5000
   `;
   const clickSeries: Record<string, number[]> = {};
   for (const r of rawClicks.rows) {
