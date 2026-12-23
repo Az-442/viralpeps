@@ -3655,29 +3655,30 @@
   },
   {
     "id": "pioneer-peptides",
-    "name": "Pioneer Peptides",
+    "name": "Pioneer Research Peptides (Pioneer Peptides Ltd)",
     "slug": "pioneer-peptides",
     "website": "https://pioneerpeptides.co.uk",
     "rating": 4.6,
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK research peptide supplier with a catalogue of 40+ HPLC-tested compounds. Every batch is independently tested with certificates published in a public COA library carrying the issuing laboratory's verification key. Same-day UK dispatch on orders before 2pm.",
+    "description": "UK supplier of research peptides for laboratory use. UK stock, same-day tracked dispatch before 2pm, and a batch number on every vial. Pioneer Peptides Ltd, company no. 17392936. For laboratory research use only, 18+.",
     "highlights": [
-      "Independent batch testing with public COA library",
       "Same-day UK dispatch before 2pm",
-      "Free UK delivery over £70",
-      "COA on request with verification keys",
-      "3% crypto discount"
+      "Free UK delivery over £100",
+      "Batch number on every vial",
+      "3% crypto discount",
+      "UK stock"
     ],
     "shipping": [
-      "UK (free over £70, tracked & discreet)",
-      "Same-day dispatch before 2pm"
+      "UK Royal Mail Tracked 24, free over £100",
+      "Same-day dispatch on orders paid before 2pm",
+      "EU (excluding Ireland) and rest of world available"
     ],
     "payment": [
-      "Cards",
       "Bank transfer",
-      "Cryptocurrency (3% discount)"
+      "Pay by bank",
+      "Cryptocurrency (3% off)"
     ],
     "lastTested": "2026-09-14",
     "labTested": true,
