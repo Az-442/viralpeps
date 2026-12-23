@@ -100,6 +100,27 @@ export const spokes: Spoke[] = [
         title: "What Affects the Price You Pay in the UK",
         body: "Semaglutide pricing in the UK varies by a factor of several between the cheapest and most expensive listings, and the spread is not random. Pack size is the biggest driver — larger vials almost always carry a lower cost per milligram, which is why a per-mg comparison is more informative than a headline price. Vendor overhead is the second factor: a supplier running verified warehousing, printed COAs and responsive support charges for that service, while a bare-bones reseller drop-shipping from overseas does not.\n\nStock status matters too. A listing can show a competitive price and be permanently out of stock, which is why we record availability alongside price. When material is genuinely held in the UK, delivery is typically a matter of days. When it is drop-shipped from abroad, quoted delivery often slips and import handling becomes the buyer's problem.\n\nThe practical takeaway is to compare on a per-mg basis at the pack size you actually need, and to treat an unusually low price as a question rather than a bargain. In an unregulated market, the cheapest listing is frequently a smaller quantity than advertised, or material with no testing behind it.",
       },
+      {
+        title: "UK Stock vs Overseas Shipping",
+        body: "One difference that rarely shows up in search results is where the parcel actually ships from. A UK-based supplier typically dispatches the next working day and delivers within one to three working days domestically, which matters if a research schedule has a fixed start date. Overseas listings can look cheaper on the headline price but add customs handling, longer transit and — for cold-chain items — a real risk of temperature exposure in transit.\n\nWhen comparing the rows below, read the pack size as carefully as the price. A low-cost listing for a small vial and a mid-range listing for a large one are not competing offers; the per-mg column normalises them so you are comparing like with like. This is the single most common mistake we see researchers make when they first use a comparison site.",
+      },
+      {
+        title: "What to Check Before You Order",
+        body: "Three checks take under five minutes and eliminate most of the risk attached to buying research peptides online.",
+        list: [
+          "Match the COA batch number to the batch printed on the vial you receive. A generic COA with no batch reference proves nothing about the material in your vial.",
+          "Confirm the pack size in milligrams, not just the price. Semaglutide is commonly sold in 2mg, 5mg, 10mg and 15mg presentations, and some suppliers list pen formats separately.",
+          "Check the supplier's current listing page rather than a cached search result — research peptide pricing and stock move quickly, which is exactly why we re-scrape weekly rather than publishing a static table.",
+        ],
+      },
+      {
+        title: "What Semaglutide Is and Why UK Research Interest Is High",
+        body: "Semaglutide is a long-acting GLP-1 receptor agonist developed for metabolic research and studied across an unusually broad clinical programme — the SUSTAIN and PIONEER trial families in type 2 diabetes, the STEP programme in obesity, SELECT for cardiovascular outcomes, FLOW for kidney outcomes and ESSENCE in metabolic liver disease.\n\nThat breadth of published evidence is exactly what makes mislabelled and counterfeit material profitable to sell: demand is high, buyers recognise the name, and few have the means to test what arrives. The practical consequence is that supply is broad and quality is uneven, so comparing across many suppliers, as the table above does, is a better strategy than committing to the first result a search engine returns.",
+      },
+      {
+        title: "Where to Look Next",
+        body: "If price is your primary concern, the [**cheapest semaglutide UK guide →**](/compound-guides/cheapest-semaglutide-uk) ranks every listing by verified cost per milligram rather than headline price — a different ordering entirely. If you want the complete picture without a shortlist, the [**semaglutide price comparison UK →**](/compound-guides/semaglutide-price-comparison-uk) page shows every tracked supplier side by side.\n\nFor the ordering mechanics — payment methods, dispatch times and what a supplier's checkout tells you about how established they are — see the [**buy semaglutide online UK guide →**](/compound-guides/buy-semaglutide-online-uk). And if verifiability matters more to you than price, the [**best semaglutide peptide ranking →**](/compound-guides/best-semaglutide-peptide) orders suppliers by TrustScore instead.",
+      },
     ],
     faq: [
       {

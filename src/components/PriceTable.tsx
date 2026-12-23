@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { priceDataLabel } from "@/data/price-freshness";
 
 /**
  * SHARED price table for the compound-guides silos (Retatrutide, Tirzepatide, ...).
@@ -59,7 +60,7 @@ export default function PriceTable({
   rows,
   heading,
   compoundSlug,
-  liveLabel = "Live prices · refreshed weekly",
+  liveLabel = `Live prices · ${priceDataLabel()}`,
   bestKey = null,
   supplierCount,
   showTrust = false,
@@ -153,7 +154,7 @@ export default function PriceTable({
       )}
 
       <div className="text-[11.5px] text-slate-400 px-[20px] py-[14px] border-t border-slate-100 bg-[#fcfdfe]">
-        Prices pulled from {supplierCount} verified UK suppliers · refreshed weekly · ✓ = independently
+        Prices pulled from {supplierCount} verified UK suppliers · {priceDataLabel()} · ✓ = independently
         verified vendor. Not for human consumption.
       </div>
     </div>
