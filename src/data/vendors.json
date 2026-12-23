@@ -6549,5 +6549,63 @@
       "checkedAt": "2026-12-23T15:37:17.266Z"
     },
     "logo": "/images/vendors/peptidefitpro.png"
+  },
+  {
+    "id": "auravia-research",
+    "name": "AuraVia Research",
+    "slug": "auravia-research",
+    "website": "https://www.auraviaresearch.com",
+    "rating": null,
+    "verified": false,
+    "founded": null,
+    "country": "DE",
+    "description": "AuraVia Research Ltd is a Berlin-based supplier of pre-filled, dose-locked research peptide pens, alongside lyophilised vials and nasal sprays. Every batch is tested by Janoshik with lab reports that can be verified online against a verification key, and batches carry their own reference number. Orders placed before 14:00 CET are dispatched the same working day from Berlin, with tracked delivery across Europe including the UK in 3-5 working days (import VAT paid by the seller). Payments are taken by card (Visa, Mastercard, Amex, Apple Pay) and SEPA. All material is supplied strictly for in vitro laboratory research use only.",
+    "highlights": [
+      "Pre-filled, dose-locked research pens plus lyophilised vials and nasal sprays",
+      "Every batch tested by Janoshik with online-verifiable lab reports",
+      "Each batch carries its own reference number for traceability",
+      "Dispatched same day from Berlin on orders before 14:00 CET",
+      "Tracked delivery to 30 European countries, UK included",
+      "UK delivery 3-5 working days, import VAT paid by the seller",
+      "Card (Visa, Mastercard, Amex, Apple Pay) and SEPA payment",
+      "Research-use-only — in vitro laboratory research only"
+    ],
+    "shipping": [
+      "Dispatched from Berlin, Germany",
+      "Orders before 14:00 CET on a working day leave the same day",
+      "Orders after 14:00 CET or at weekends leave the next working day",
+      "Tracked delivery 2-4 working days across the EU",
+      "United Kingdom — 3-5 working days, import VAT paid by the seller",
+      "Standard tracked €9 equivalent, free over €150",
+      "DHL Express 1-2 working days at €89, same 14:00 CET cut-off",
+      "Neutral outer packaging with no product name on the box",
+      "Tracking emailed when the parcel is posted, with a photo of the parcel"
+    ],
+    "payment": [
+      "Card — Visa, Mastercard, Amex",
+      "Apple Pay",
+      "SEPA"
+    ],
+    "labTested": true,
+    "email": "info@auraviaresearch.com",
+    "delivery": "Dispatched from Berlin — same-day on orders before 14:00 CET — tracked delivery 2-4 working days across the EU, UK 3-5 working days (import VAT paid by seller) — free over €150 — DHL Express 1-2 days €89",
+    "logo": "/images/vendors/auravia-research.png",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "coa",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-23T18:03:57.109Z"
+    }
   }
 ]

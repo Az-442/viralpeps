@@ -1,30 +1,30 @@
 {
-  "peptidefitpro": {
-    "slug": "peptidefitpro",
-    "website": "https://peptidefitpro.com",
-    "checkedAt": "2026-12-23T15:37:17.266Z",
+  "auravia-research": {
+    "slug": "auravia-research",
+    "website": "https://www.auraviaresearch.com",
+    "checkedAt": "2026-12-23T18:03:57.109Z",
     "live": true,
     "home": {
       "status": 200,
       "coa": "coa",
       "ruo": "research use only",
       "review": null,
-      "shipping": "tracking",
+      "shipping": "tracked",
       "contact": "contact",
-      "title": "peptides uk | lab-tested research peptides | peptidefitpro"
+      "title": "auravia research — research peptides &amp; pens, made in berlin"
     },
     "product": {
       "fetched": true,
-      "coa": "coa",
+      "coa": "hplc",
       "ruo": "research use only",
       "status": 200
     },
     "secondary": {
-      "probed": 5,
+      "probed": 6,
       "contact": "contact",
       "ruo": "research use only",
-      "shipping": "tracking",
-      "coa": "coa",
+      "shipping": "tracked",
+      "coa": "certificate of analys",
       "review": null
     }
   }
