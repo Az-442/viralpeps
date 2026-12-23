@@ -38,21 +38,21 @@ export default function VendorRegisterPage() {
     setError("");
     setLoading(true);
     try {
-      const formData = new FormData();
-      formData.append("Business name", businessName);
-      formData.append("Website", website);
-      formData.append("Contact email", email);
-      formData.append("Country", country);
-      formData.append("Categories", selectedCategories.join(", "));
-      formData.append("Description", description);
-      const res = await fetch("https://formsubmit.co/ajax/info@viralpeps.co.uk", {
+      const res = await fetch("/api/vendors/register", {
         method: "POST",
-        headers: { "Accept": "application/json" },
-        body: formData,
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          businessName,
+          website,
+          email,
+          country,
+          categories: selectedCategories,
+          description,
+        }),
       });
       const data = await res.json();
-      if (!res.ok || data.success === "false") {
-        throw new Error(data.message || "Submission failed");
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Submission failed");
       }
       setLoading(false);
       setSubmitted(true);
