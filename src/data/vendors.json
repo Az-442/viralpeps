@@ -6424,7 +6424,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-23T15:37:12.214Z"
-    }
+    },
+    "logo": "/images/vendors/cobalt-peptides.png"
   },
   {
     "id": "viper-peptides",
@@ -6464,7 +6465,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-23T15:37:14.672Z"
-    }
+    },
+    "logo": "/images/vendors/viper-peptides.png"
   },
   {
     "id": "raven-peptides",
@@ -6503,7 +6505,8 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-23T15:37:15.824Z"
-    }
+    },
+    "logo": "/images/vendors/raven-peptides.png"
   },
   {
     "id": "peptidefitpro",
@@ -6543,6 +6546,7 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-23T15:37:17.266Z"
-    }
+    },
+    "logo": "/images/vendors/peptidefitpro.png"
   }
 ]
