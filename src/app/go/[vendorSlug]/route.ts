@@ -83,15 +83,19 @@ export async function GET(
 
   // Carry the click id through as ?vp_tid so the supplier's store can bind
   // this exact click to the order. Without it a sale can never be attributed.
+  // Also append the supplier's own referral code (vendors.json referralParam /
+  // referralCode) so their affiliate cookie is set on arrival and they can
+  // credit the visit. Only applied when the vendor record carries both fields.
   let dest = vendor.website;
-  if (clickId != null) {
-    try {
-      const u = new URL(vendor.website);
-      u.searchParams.set("vp_tid", String(clickId));
-      dest = u.toString();
-    } catch {
-      /* malformed vendor URL — redirect as-is */
+  try {
+    const u = new URL(vendor.website);
+    if (clickId != null) u.searchParams.set("vp_tid", String(clickId));
+    if (vendor.referralParam && vendor.referralCode) {
+      u.searchParams.set(vendor.referralParam, vendor.referralCode);
     }
+    dest = u.toString();
+  } catch {
+    /* malformed vendor URL — redirect as-is */
   }
 
   const res = NextResponse.redirect(dest, 302);

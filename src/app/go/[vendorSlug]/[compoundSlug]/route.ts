@@ -116,15 +116,19 @@ export async function GET(
 
   // 6. 302 redirect to the supplier's product page, carrying the click id so
   //    the store can bind this exact click to the resulting order.
+  //    Also append the supplier's own referral code (vendors.json
+  //    referralParam / referralCode) so their affiliate cookie is set on
+  //    arrival and they can credit the visit.
   let dest = match.url;
-  if (clickId != null) {
-    try {
-      const u = new URL(match.url);
-      u.searchParams.set("vp_tid", String(clickId));
-      dest = u.toString();
-    } catch {
-      /* malformed URL — redirect as-is */
+  try {
+    const u = new URL(match.url);
+    if (clickId != null) u.searchParams.set("vp_tid", String(clickId));
+    if (vendor.referralParam && vendor.referralCode) {
+      u.searchParams.set(vendor.referralParam, vendor.referralCode);
     }
+    dest = u.toString();
+  } catch {
+    /* malformed URL — redirect as-is */
   }
   const res = NextResponse.redirect(dest, 302);
   // Keep these redirect URLs out of the search index and stop passing link
