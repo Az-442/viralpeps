@@ -42955,5 +42955,135 @@
       }
     ],
     "faq": []
+  },
+  {
+    "id": "auravia-glow-up-ritual",
+    "name": "GLOW-UP Ritual (AuraVia)",
+    "slug": "auravia-glow-up-ritual",
+    "aliases": [],
+    "category": "peptide-blends",
+    "description": "Three pre-filled research pens boxed together: Glow Pen (Radiance), NAD+ Pen 1000 mg and GHK-Cu Pen 50 mg.",
+    "mechanism": "Under research. See product page for details.",
+    "cas": "N/A",
+    "molarMass": "N/A",
+    "sequence": "N/A",
+    "purity": "≥99%",
+    "form": "Pre-filled research pens",
+    "halfLife": "N/A",
+    "researchAreas": [
+      "Skin and extracellular-matrix research",
+      "Metabolic-pathway studies",
+      "Recovery research"
+    ],
+    "commonDosages": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/bundles/radiance-set",
+        "price": "£399.00",
+        "inStock": true,
+        "image": "/images/products/auravia-research/radiance-set.webp",
+        "dosage": "bundle"
+      }
+    ],
+    "faq": [],
+    "longDescription": ""
+  },
+  {
+    "id": "auravia-klow-duo",
+    "name": "KLOW DUO (AuraVia)",
+    "slug": "auravia-klow-duo",
+    "aliases": [],
+    "category": "peptide-blends",
+    "description": "The four peptides of the KLOW blend in two pre-filled pens: Glow Pen (GHK-Cu, BPC-157, TB-500) and KPV Pen, boxed together for skin and recovery research.",
+    "mechanism": "Under research. See product page for details.",
+    "cas": "N/A",
+    "molarMass": "N/A",
+    "sequence": "N/A",
+    "purity": "≥99%",
+    "form": "Pre-filled research pens",
+    "halfLife": "N/A",
+    "researchAreas": [
+      "Skin and extracellular-matrix research",
+      "Recovery research"
+    ],
+    "commonDosages": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/bundles/klow-duo",
+        "price": "£229.00",
+        "inStock": true,
+        "image": "/images/products/auravia-research/klow-duo.webp",
+        "dosage": "bundle"
+      }
+    ],
+    "faq": [],
+    "longDescription": ""
+  },
+  {
+    "id": "auravia-recovery-duo",
+    "name": "Recovery DUO (AuraVia)",
+    "slug": "auravia-recovery-duo",
+    "aliases": [],
+    "category": "peptide-blends",
+    "description": "BPC-157 Pen 10 mg + TB-500 Pen 10 mg boxed together for tissue repair and recovery research.",
+    "mechanism": "Under research. See product page for details.",
+    "cas": "N/A",
+    "molarMass": "N/A",
+    "sequence": "N/A",
+    "purity": "≥99%",
+    "form": "Pre-filled research pens",
+    "halfLife": "N/A",
+    "researchAreas": [
+      "Recovery research",
+      "Tissue-repair research"
+    ],
+    "commonDosages": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/bundles/recovery-stack-women",
+        "price": "£139.00",
+        "inStock": true,
+        "image": "/images/products/auravia-research/recovery-stack-women.webp",
+        "dosage": "bundle"
+      }
+    ],
+    "faq": [],
+    "longDescription": ""
+  },
+  {
+    "id": "auravia-transform-duo",
+    "name": "Transform DUO (AuraVia)",
+    "slug": "auravia-transform-duo",
+    "aliases": [],
+    "category": "peptide-blends",
+    "description": "Retatrutide Pen 40 mg + Glow Pen (Radiance) boxed together for metabolic and skin research.",
+    "mechanism": "Under research. See product page for details.",
+    "cas": "N/A",
+    "molarMass": "N/A",
+    "sequence": "N/A",
+    "purity": "≥99%",
+    "form": "Pre-filled research pens",
+    "halfLife": "N/A",
+    "researchAreas": [
+      "Body-composition research",
+      "Metabolic-pathway studies",
+      "Skin and extracellular-matrix research"
+    ],
+    "commonDosages": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/bundles/sculpt-glow-duo",
+        "price": "£419.00",
+        "inStock": true,
+        "image": "/images/products/auravia-research/sculpt-glow-duo.webp",
+        "dosage": "bundle"
+      }
+    ],
+    "faq": [],
+    "longDescription": ""
   }
 ]
