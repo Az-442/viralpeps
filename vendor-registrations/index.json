@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "submittedAt": "2026-12-23T15:32:47.617Z",
+    "businessName": "TELEGRAM TEST — delete me",
+    "website": "https://example.com",
+    "email": "test@example.com",
+    "country": "UK",
+    "categories": "GLP-1 Agonists",
+    "moq": "",
+    "coas": "",
+    "description": "Telegram delivery test for vendor registration alerts. Safe to delete.",
+    "ip": "80.7.38.220"
+  }
+]
