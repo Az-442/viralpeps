@@ -1,8 +1,8 @@
 {
-  "synthetix-research": {
-    "slug": "synthetix-research",
-    "website": "https://synthetixresearch.co.uk",
-    "checkedAt": "2026-12-01T17:28:35.490Z",
+  "peptidefitpro": {
+    "slug": "peptidefitpro",
+    "website": "https://peptidefitpro.com",
+    "checkedAt": "2026-12-23T15:37:17.266Z",
     "live": true,
     "home": {
       "status": 200,
@@ -11,7 +11,7 @@
       "review": null,
       "shipping": "tracking",
       "contact": "contact",
-      "title": "synthetix research"
+      "title": "peptides uk | lab-tested research peptides | peptidefitpro"
     },
     "product": {
       "fetched": true,
@@ -20,7 +20,7 @@
       "status": 200
     },
     "secondary": {
-      "probed": 4,
+      "probed": 5,
       "contact": "contact",
       "ruo": "research use only",
       "shipping": "tracking",
