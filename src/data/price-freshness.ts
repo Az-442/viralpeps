@@ -6,7 +6,7 @@
  * "prices checked on <date>" line instead of indefinite "refreshed weekly"
  * wording. Update this whenever compounds.json is re-scraped.
  */
-export const PRICE_DATA_DATE = "2026-12-21";
+export const PRICE_DATA_DATE = "2026-12-23";
 
 /** Human-readable label, e.g. "Prices checked 21 Dec 2026". */
 export function priceDataLabel(): string {
