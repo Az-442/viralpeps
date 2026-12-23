@@ -117,23 +117,13 @@ export default async function VendorPage({ params }: { params: Promise<{ slug: s
   // TrustScore breakdown for this supplier
   const trust = getTrustScore(vendor.name);
 
-  // Compounds this vendor sells
-  // If vendor has individual catalog entries (identified by having compareSlug),
-  // only show those entries OR single-vendor compounds unique to this vendor.
-  // Otherwise show all compounds where this vendor is a source.
-  const vendorSourceCompounds = compounds.filter((c) =>
+  // Compounds this vendor sells — every compound where this vendor is a source.
+  // Per-size/per-variant records (compareSlug) and this vendor's own exclusives
+  // each render as their own card so the card count matches what the supplier
+  // actually lists.
+  const vendorCompounds = compounds.filter((c) =>
     c.sources.some((s) => s.vendor === vendor.name)
   );
-  const hasCatalogEntries = vendorSourceCompounds.some((c) =>
-    (c as any)?.compareSlug &&
-    c.sources.every((s) => s.vendor === vendor.name)
-  );
-  const vendorCompounds = hasCatalogEntries
-    ? vendorSourceCompounds.filter((c) =>
-        (c as any)?.compareSlug ||
-        c.sources.every((s) => s.vendor === vendor.name)
-      )
-    : vendorSourceCompounds;
 
   const minPrice = Math.min(
     ...vendorCompounds.flatMap((c) =>

@@ -2453,14 +2453,6 @@
       },
       {
         "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/bpc-157-pen",
-        "price": "£69.99",
-        "inStock": true,
-        "image": "/images/products/auravia-research/bpc-157-pen.webp",
-        "dosage": "10mg"
-      },
-      {
-        "vendor": "AuraVia Research",
         "url": "https://www.auraviaresearch.com/shop/bpc-157",
         "price": "£39.99",
         "inStock": true,
@@ -3573,14 +3565,6 @@
         "price": "€46.95",
         "inStock": true,
         "image": "/images/products/peptidefitpro/tb-500-10mg.webp",
-        "dosage": "10mg"
-      },
-      {
-        "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/tb-500-pen",
-        "price": "£99.99",
-        "inStock": true,
-        "image": "/images/products/auravia-research/tb-500-pen.webp",
         "dosage": "10mg"
       },
       {
@@ -6373,23 +6357,6 @@
         "inStock": true,
         "image": "/images/products/peptidefitpro/retatrutide-30mg.webp",
         "dosage": "30mg"
-      },
-      {
-        "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/retatrutide-pen",
-        "price": "£199.99",
-        "inStock": true,
-        "options": [
-          {
-            "size": "15mg",
-            "price": "£199.99"
-          },
-          {
-            "size": "40mg",
-            "price": "£349.99"
-          }
-        ],
-        "image": "/images/products/auravia-research/retatrutide-pen.webp"
       },
       {
         "vendor": "AuraVia Research",
@@ -10351,14 +10318,6 @@
       },
       {
         "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/mots-c-pen",
-        "price": "£169",
-        "inStock": true,
-        "image": "/images/products/auravia-research/mots-c-pen.webp",
-        "dosage": "40mg"
-      },
-      {
-        "vendor": "AuraVia Research",
         "url": "https://www.auraviaresearch.com/shop/mots-c",
         "price": "£44.99",
         "inStock": true,
@@ -12495,14 +12454,6 @@
         "inStock": true,
         "image": "/images/products/peptidefitpro/ghk-c-100mg.webp",
         "dosage": "100mg"
-      },
-      {
-        "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/ghk-cu-pen",
-        "price": "£99",
-        "inStock": true,
-        "image": "/images/products/auravia-research/ghk-cu-pen.webp",
-        "dosage": "50mg"
       },
       {
         "vendor": "AuraVia Research",
@@ -21821,14 +21772,6 @@
       },
       {
         "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/glow-pen",
-        "price": "£169.99",
-        "inStock": true,
-        "image": "/images/products/auravia-research/glow-pen.webp",
-        "dosage": "70mg"
-      },
-      {
-        "vendor": "AuraVia Research",
         "url": "https://www.auraviaresearch.com/shop/glow",
         "price": "£99.99",
         "inStock": true,
@@ -23572,14 +23515,6 @@
         "inStock": true,
         "image": "/images/products/auravia-research/bacteriostatic-water.webp",
         "dosage": "3 ml"
-      },
-      {
-        "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/bacteriostatic-water-kit",
-        "price": "£39.99",
-        "inStock": true,
-        "image": "/images/products/auravia-research/bacteriostatic-water-kit.webp",
-        "dosage": "10 x 3 ml"
       }
     ],
     "longDescription": ""
@@ -31503,23 +31438,6 @@
         "price": "£36.89",
         "inStock": true,
         "image": "/images/products/fat-pig-peptides/nad-500mg.webp"
-      },
-      {
-        "vendor": "AuraVia Research",
-        "url": "https://www.auraviaresearch.com/shop/nad-pen",
-        "price": "£199",
-        "inStock": true,
-        "options": [
-          {
-            "size": "1000mg",
-            "price": "£199"
-          },
-          {
-            "size": "500mg",
-            "price": "£149.99"
-          }
-        ],
-        "image": "/images/products/auravia-research/nad-pen.webp"
       },
       {
         "vendor": "AuraVia Research",
@@ -43085,5 +43003,263 @@
     ],
     "faq": [],
     "longDescription": ""
+  },
+  {
+    "id": "auravia-bpc-157-pen",
+    "name": "BPC-157 — bpc 157 pen",
+    "slug": "auravia-bpc-157-pen",
+    "compareSlug": "bpc-157",
+    "category": "thymosin-bpc",
+    "description": "BPC-157 supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/bpc-157-pen",
+        "price": "£69.99",
+        "inStock": true,
+        "image": "/images/products/auravia-research/bpc-157-pen.webp",
+        "dosage": "10mg"
+      }
+    ]
+  },
+  {
+    "id": "auravia-tb-500-pen",
+    "name": "TB-500 — tb 500 pen",
+    "slug": "auravia-tb-500-pen",
+    "compareSlug": "tb-500",
+    "category": "tb-500",
+    "description": "TB-500 supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/tb-500-pen",
+        "price": "£99.99",
+        "inStock": true,
+        "image": "/images/products/auravia-research/tb-500-pen.webp",
+        "dosage": "10mg"
+      }
+    ]
+  },
+  {
+    "id": "auravia-retatrutide-pen",
+    "name": "Retatrutide — retatrutide pen",
+    "slug": "auravia-retatrutide-pen",
+    "compareSlug": "retatrutide",
+    "category": "glp-1-agonists",
+    "description": "Retatrutide supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/retatrutide-pen",
+        "price": "£199.99",
+        "inStock": true,
+        "options": [
+          {
+            "size": "15mg",
+            "price": "£199.99"
+          },
+          {
+            "size": "40mg",
+            "price": "£349.99"
+          }
+        ],
+        "image": "/images/products/auravia-research/retatrutide-pen.webp"
+      }
+    ]
+  },
+  {
+    "id": "auravia-mots-c-pen",
+    "name": "MOTS-c — mots c pen",
+    "slug": "auravia-mots-c-pen",
+    "compareSlug": "mots-c",
+    "category": "peptide-fragments",
+    "description": "MOTS-c supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/mots-c-pen",
+        "price": "£169",
+        "inStock": true,
+        "image": "/images/products/auravia-research/mots-c-pen.webp",
+        "dosage": "40mg"
+      }
+    ]
+  },
+  {
+    "id": "auravia-ghk-cu-pen",
+    "name": "GHK-Cu — ghk cu pen",
+    "slug": "auravia-ghk-cu-pen",
+    "compareSlug": "ghk-cu",
+    "category": "anti-aging",
+    "description": "GHK-Cu supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/ghk-cu-pen",
+        "price": "£99",
+        "inStock": true,
+        "image": "/images/products/auravia-research/ghk-cu-pen.webp",
+        "dosage": "50mg"
+      }
+    ]
+  },
+  {
+    "id": "auravia-glow-pen",
+    "name": "Glow — glow pen",
+    "slug": "auravia-glow-pen",
+    "compareSlug": "glow",
+    "category": "anti-aging",
+    "description": "Glow supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/glow-pen",
+        "price": "£169.99",
+        "inStock": true,
+        "image": "/images/products/auravia-research/glow-pen.webp",
+        "dosage": "70mg"
+      }
+    ]
+  },
+  {
+    "id": "auravia-bacteriostatic-water-kit",
+    "name": "Bacteriostatic Water — bacteriostatic water kit",
+    "slug": "auravia-bacteriostatic-water-kit",
+    "compareSlug": "bacteriostatic-water",
+    "category": "peptide-blends",
+    "description": "Bacteriostatic Water supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/bacteriostatic-water-kit",
+        "price": "£39.99",
+        "inStock": true,
+        "image": "/images/products/auravia-research/bacteriostatic-water-kit.webp",
+        "dosage": "10 x 3 ml"
+      }
+    ]
+  },
+  {
+    "id": "auravia-nad-pen",
+    "name": "NAD+ — nad pen",
+    "slug": "auravia-nad-pen",
+    "compareSlug": "nad-500mg",
+    "category": "anti-aging",
+    "description": "NAD+ supplied by AuraVia Research.",
+    "aliases": [],
+    "cas": "",
+    "molarMass": "",
+    "sequence": "",
+    "purity": "",
+    "form": "",
+    "halfLife": "",
+    "researchAreas": [],
+    "commonDosages": [],
+    "longDescription": "",
+    "mechanism": "",
+    "faq": [],
+    "sources": [
+      {
+        "vendor": "AuraVia Research",
+        "url": "https://www.auraviaresearch.com/shop/nad-pen",
+        "price": "£199",
+        "inStock": true,
+        "options": [
+          {
+            "size": "1000mg",
+            "price": "£199"
+          },
+          {
+            "size": "500mg",
+            "price": "£149.99"
+          }
+        ],
+        "image": "/images/products/auravia-research/nad-pen.webp"
+      }
+    ]
   }
 ]
