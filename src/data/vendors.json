@@ -6403,5 +6403,23 @@
     "labTested": null,
     "founded": null,
     "email": "test@example.com"
+  },
+  {
+    "id": "telegram-test-delete-me-2",
+    "name": "TELEGRAM TEST — delete me",
+    "slug": "telegram-test-delete-me-2",
+    "website": "https://example.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Telegram delivery test for vendor registration alerts. Safe to delete.",
+    "highlights": [
+      "GLP-1 Agonists"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "test@example.com"
   }
 ]
