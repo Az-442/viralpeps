@@ -166,9 +166,9 @@ export default function VendorsPage() {
               </svg>
               UK PEPTIDE SUPPLIERS
             </div>
-            <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
               Compare UK Peptide Suppliers: Verified, Lab-Tested &amp; Live-Priced
-            </h1>
+            </h2>
             <p className="text-base text-gray-700 leading-relaxed mb-4">
               Research peptides across <strong className="text-gray-900">{vendors.length} UK suppliers</strong>{" "}
               in one independent directory. We track every vendor live, comparing{" "}
