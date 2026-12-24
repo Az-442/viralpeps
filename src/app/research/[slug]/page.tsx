@@ -119,7 +119,7 @@ import compounds from "@/data/compounds.json";
 const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "adamax-research-guide": "Adamax: What Can Actually Be Verified",
   "adamax-uk-price-guide": "What Adamax Costs Per Milligram in the UK",
-  "vip-research-guide": "Vasoactive Intestinal Peptide: What Is Documented and What Is Not",
+  "vip-research-guide": "VIP (Vasoactive Intestinal Peptide): What Is Documented and What Is Not",
   "vip-uk-price-guide": "What VIP Actually Costs Per Milligram in the UK",
   "tirzepatide-user-reports": "What Users Say About Tirzepatide, Checked Against the Trials",
   "retatrutide-user-reports": "What Retatrutide Users Report, and Why the Numbers Do Not Add Up",
@@ -127,7 +127,7 @@ const RESEARCH_H1_OVERRIDES: Record<string, string> = {
   "survodutide-fat-loss-results": "What Survodutide Trials Measured, and What They Left Out",
   "mazdutide-fat-loss-results": "What Mazdutide Trials Weighed, and What They Never Measured",
   "mazdutide-user-reports": "What Mazdutide Users Report, and Why Almost All of Them Stack It",
-  "ghk-cu-user-reports": "Copper Peptide User Reports, Counted Two Ways and Checked Once",
+  "ghk-cu-user-reports": "GHK-Cu (Copper Peptide) User Reports, Counted Two Ways and Checked Once",
   "ghk-cu-skin-results": "What Thirteen Patients and One Skin Trial Showed for GHK-Cu",
   "semax-user-reports": "What Semax Users Report, and the Pattern Nobody Explains",
   "selank-user-reports": "What Selank Users Report, and Why Nothing Is the Most Common Answer",

@@ -13,7 +13,7 @@ export interface ResearchArticle {
 
 export const guides: ResearchArticle[] = [
   {
-    title: "BPC-157 Research Summary",
+    title: "BPC-157 Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of BPC-157, its research applications, dosing protocols, and current literature.",
     category: "Compound Profiles",
     section: "peptides",
@@ -23,7 +23,7 @@ export const guides: ResearchArticle[] = [
     tags: ["healing", "tissue-repair", "recovery"],
   },
   {
-    title: "Tirzepatide Research Summary",
+    title: "Tirzepatide Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Tirzepatide as a dual GIP/GLP-1 receptor agonist, covering research into type 2 diabetes, obesity, MASH/NASH, and cardiovascular outcomes.",
     category: "Compound Profiles",
     section: "peptides",
@@ -33,7 +33,7 @@ export const guides: ResearchArticle[] = [
     tags: ["glp-1", "metabolic", "weight-loss"],
   },
   {
-    title: "GHK-Cu Research Summary",
+    title: "GHK-Cu Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of GHK-Cu, a naturally occurring copper peptide complex that modulates gene expression, promotes tissue repair, and supports skin health research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -43,7 +43,7 @@ export const guides: ResearchArticle[] = [
     tags: ["copper", "skin", "collagen", "wound-healing"],
   },
   {
-    title: "Retatrutide Research Summary",
+    title: "Retatrutide Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Retatrutide (LY3437943), a first-in-class triple GLP-1/GIP/glucagon receptor agonist for metabolic and obesity research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -53,7 +53,7 @@ export const guides: ResearchArticle[] = [
     tags: ["glp-1", "metabolic", "obesity", "triple-agonist"],
   },
   {
-    title: "Semax Research Summary",
+    title: "Semax Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of Semax, a synthetic ACTH(4-10) analog that upregulates BDNF and NGF for neuroprotection, cognitive enhancement, and stroke recovery research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -63,7 +63,7 @@ export const guides: ResearchArticle[] = [
     tags: ["nootropic", "neuroprotection", "bdnf", "cognitive"],
   },
   {
-    title: "Selank Research Summary",
+    title: "Selank Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of Selank (TP-7), a synthetic heptapeptide tuftsin analog with anxiolytic and nootropic properties for neuropeptide research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -73,7 +73,7 @@ export const guides: ResearchArticle[] = [
     tags: ["anxiolytic", "nootropic", "gaba", "neuropeptide"],
   },
   {
-    title: "Tesamorelin Research Summary",
+    title: "Tesamorelin Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Tesamorelin, a synthetic GHRH analog that targets the pituitary growth-hormone axis for visceral adiposity, lipodystrophy, and GH-pathway physiology research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -83,7 +83,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghrh", "growth-hormone", "visceral-fat", "lipodystrophy"],
   },
   {
-    title: "Melanotan II Research Summary",
+    title: "Melanotan II Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Melanotan II, a non-selective melanocortin receptor agonist derived from alpha-MSH, studied for melanogenesis, sexual-function, and appetite-regulatory pathways.",
     category: "Compound Profiles",
     section: "peptides",
@@ -93,7 +93,7 @@ export const guides: ResearchArticle[] = [
     tags: ["melanocortin", "tanning", "mc1r", "mc4r", "pt-141"],
   },
   {
-    title: "Sermorelin Research Summary",
+    title: "Sermorelin Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Sermorelin, a 29-amino-acid GHRH analog that drives physiologic, pulsatile growth-hormone release for GH-axis and anti-aging research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -103,7 +103,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghrh", "growth-hormone", "gh-secretagogue", "anti-aging"],
   },
   {
-    title: "CJC-1295 + Ipamorelin Blend Research Summary",
+    title: "CJC-1295 + Ipamorelin Blend Research Summary — A UK Research Overview",
     desc: "Overview of the CJC-1295 + Ipamorelin blend, a dual-mechanism growth-hormone stack pairing a long-acting GHRH analog with a selective ghrelin-receptor secretagogue.",
     category: "Compound Profiles",
     section: "peptides",
@@ -113,7 +113,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghrh", "ghrp", "growth-hormone", "stack", "cjc-1295", "ipamorelin"],
   },
   {
-    title: "GHK-Cu vs BPC-157: Which Peptide for Tissue Repair?",
+    title: "GHK-Cu vs BPC-157: Which Peptide for Tissue Repair? — UK Guide",
     desc: "A detailed comparison of GHK-Cu and BPC-157 — two of the most studied peptides in regenerative research. Explore their mechanisms, strengths, and ideal research applications side by side.",
     category: "Articles",
     section: "comparisons",
@@ -123,7 +123,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "bpc-157", "comparison", "tissue-repair"]
   },
   {
-    title: "Retatrutide vs Tirzepatide: Triple vs Dual Agonist Showdown",
+    title: "Retatrutide vs Tirzepatide: Triple vs Dual Agonist Showdown — UK Guide",
     desc: "A detailed comparison of retatrutide (triple GLP-1/GIP/glucagon agonist) and tirzepatide (dual GIP/GLP-1 agonist) — mechanism of action, clinical weight loss data, liver fat reduction, regulatory status, and where each stands in metabolic research.",
     category: "Articles",
     section: "comparisons",
@@ -133,7 +133,7 @@ export const guides: ResearchArticle[] = [
     tags: ["retatrutide", "tirzepatide", "comparison", "glp-1", "metabolic"],
   },
   {
-    title: "Semax vs Selank: Nootropic & Anxiolytic Comparison",
+    title: "Semax vs Selank: Nootropic & Anxiolytic Comparison — Research Overview",
     desc: "A side-by-side comparison of Semax and Selank — two Russian-developed regulatory heptapeptides with distinct primary mechanisms. Semax excels at cognitive enhancement and neuroprotection via BDNF/TrkB upregulation, while Selank provides anxiety reduction without sedation through GABAergic allosteric modulation and immunomodulation.",
     category: "Articles",
     section: "comparisons",
@@ -143,7 +143,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "selank", "comparison", "nootropic", "anxiolytic"],
   },
   {
-    title: "Peptide Reconstitution Guide",
+    title: "Peptide Reconstitution Guide — Evidence, Dosage and UK Suppliers",
     desc: "A complete step-by-step guide to reconstituting lyophilised peptides with bacteriostatic water, including supplies, dosing math, storage, and common mistakes to avoid.",
     category: "Guide",
     section: "research-hub",
@@ -154,7 +154,7 @@ export const guides: ResearchArticle[] = [
     minutes: 12,
   },
   {
-    title: "TB-500 Research Summary",
+    title: "TB-500 Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of TB-500 (Thymosin Beta-4), its actin-regulating mechanisms, wound healing, and tissue repair research across cardiac, musculoskeletal, and neuroprotection models.",
     category: "Compound Profiles",
     section: "peptides",
@@ -165,7 +165,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tb-500", "thymosin-beta-4", "tissue-repair", "healing"],
   },
   {
-    title: "AOD 9604 Research Summary",
+    title: "AOD 9604 Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of AOD-9604, the modified hGH fragment for lipolysis, fat metabolism, and cartilage protection research with completed Phase 2b obesity trials.",
     category: "Compound Profiles",
     section: "peptides",
@@ -176,7 +176,7 @@ export const guides: ResearchArticle[] = [
     tags: ["aod-9604", "metabolic", "lipolysis", "fat-loss"],
   },
   {
-    title: "CJC-1295 Research Summary",
+    title: "CJC-1295 Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of CJC-1295, the long-acting GHRH analog for pulsatile GH and IGF-1 research, covering the landmark Teichman et al. (2006) human study.",
     category: "Compound Profiles",
     section: "peptides",
@@ -187,7 +187,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cjc-1295", "ghrh", "gh", "igf-1", "mod-grf"],
   },
   {
-    title: "Ipamorelin Research Summary",
+    title: "Ipamorelin Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Ipamorelin, the first selective GH secretagogue (GHS-R1a agonist) for GH pulse research without collateral cortisol or prolactin elevation.",
     category: "Compound Profiles",
     section: "peptides",
@@ -198,7 +198,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ipamorelin", "ghs", "gh", "ghrelin", "selective"],
   },
   {
-    title: "PT-141 Research Summary",
+    title: "PT-141 Profile: Mechanism, RECONNECT Trial Evidence and Pricing",
     desc: "Overview of PT-141 (Bremelanotide), an FDA-approved melanocortin receptor agonist for HSDD. Mechanism, clinical evidence from the RECONNECT trials, dosing protocols, and safety profile.",
     category: "Compound Profiles",
     section: "peptides",
@@ -209,7 +209,7 @@ export const guides: ResearchArticle[] = [
     tags: ["pt-141", "bremelanotide", "melanocortin", "hsdd", "sexual-health"],
   },
   {
-    title: "GHK-Cu Deep Dive — The 4,000-Gene Copper Peptide",
+    title: "GHK-Cu Deep Dive — The 4,000-Gene Copper Peptide — Evidence and Dosage",
     desc: "Comprehensive deep dive into GHK-Cu, the copper-binding tripeptide that modulates over 4,000 genes. Wound healing, skin rejuvenation, hair growth, anti-cancer potential, and neuroprotection research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -220,7 +220,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "copper", "gene-expression", "wound-healing", "skin"],
   },
   {
-    title: "Retatrutide Deep Dive — Triple Agonist Breakthrough",
+    title: "Retatrutide Deep Dive — Triple Agonist Breakthrough — UK Guide",
     desc: "Deep dive into retatrutide (LY3437943), Eli Lilly's first-in-class GIP/GLP-1/glucagon triple agonist. Phase 2 trial data showing 24.2% weight loss, 80-90% liver fat reduction, and MASLD outcomes.",
     category: "Compound Profiles",
     section: "peptides",
@@ -253,7 +253,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tesamorelin", "ghrh", "visceral-fat", "metabolic", "fda-approved"],
   },
   {
-    title: "Melanotan II Deep Dive | Mechanism & Research",
+    title: "Melanotan II Deep Dive | Mechanism & Research — A UK Research Overview",
     desc: "A deep dive into Melanotan II: how the α-MSH analogue works, pigmentation effects, research evidence and safety considerations.",
     category: "Compound Profiles",
     section: "peptides",
@@ -297,7 +297,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tb-500", "bpc-157", "comparison", "tissue-repair", "angiogenesis"],
   },
   {
-    title: "CJC-1295 vs Ipamorelin: GHRH Analogue vs GH Secretagogue",
+    title: "CJC-1295 vs Ipamorelin: GHRH Analogue vs GH Secretagogue — UK Guide",
     desc: "A detailed comparison of CJC-1295 (GHRH analogue) and Ipamorelin (selective GHS agonist) — GH pulse patterns, half-life differences, with/without DAC, recovery vs trend-based signalling, and why they are frequently stacked together.",
     category: "Articles",
     section: "comparisons",
@@ -308,7 +308,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cjc-1295", "ipamorelin", "comparison", "gh", "secretagogue"],
   },
   {
-    title: "Tesamorelin vs Sermorelin: GHRH Analogue Showdown — FDA Gold Standard vs Accessible Alternative",
+    title: "Tesamorelin vs Sermorelin: GHRH Analogue Showdown — FDA Gold Standard",
     desc: "A detailed comparison of Tesamorelin and Sermorelin — two GHRH pathway compounds with very different clinical standing. FDA-approved evidence vs decades of off-label use. Visceral fat data, GH pulse profiles, and research depth.",
     category: "Articles",
     section: "comparisons",
@@ -319,7 +319,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tesamorelin", "sermorelin", "comparison", "ghrh", "gh"],
   },
   {
-    title: "How to Read a Peptide Certificate of Analysis (COA)",
+    title: "How to Read a Peptide Certificate of Analysis (COA) — UK Guide",
     desc: "A practical guide to reading peptide Certificates of Analysis — HPLC purity, mass spectrometry, batch verification, and red flags to spot fake COAs. Learn what every UK supplier COA should include before you buy.",
     category: "Guide",
     section: "research-hub",
@@ -330,7 +330,7 @@ export const guides: ResearchArticle[] = [
     tags: ["coa", "certificate-of-analysis", "purity", "hplc", "guide", "quality"],
   },
   {
-    title: "Semaglutide Research Summary",
+    title: "Semaglutide Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Semaglutide, a GLP-1 receptor agonist widely studied for metabolic health, appetite regulation, and glucose homeostasis.",
     category: "Compound Profiles",
     section: "peptides",
@@ -341,7 +341,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semaglutide", "glp-1", "metabolic", "obesity", "t2d"],
   },
   {
-    title: "NAD+ Research Summary",
+    title: "NAD+ Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of NAD+, the essential coenzyme for cellular energy, sirtuin activation, DNA repair, and longevity research.",
     category: "Compound Profiles",
     section: "peptides",
@@ -352,7 +352,7 @@ export const guides: ResearchArticle[] = [
     tags: ["nad+", "longevity", "mitochondria", "sirtuins", "energy"],
   },
   {
-    title: "MOTS-c Research Summary",
+    title: "MOTS-c Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of MOTS-c, a mitochondrial-derived peptide that regulates metabolic homeostasis, AMPK activation, and exercise-mimetic effects.",
     category: "Compound Profiles",
     section: "peptides",
@@ -363,7 +363,7 @@ export const guides: ResearchArticle[] = [
     tags: ["mots-c", "mitochondrial", "ampk", "metabolic", "exercise-mimetic"],
   },
   {
-    title: "SS-31 Research Summary",
+    title: "SS-31 Research Summary: Evidence, Dosage and UK Supplier Pricing",
     desc: "Overview of SS-31 (Elamipretide), a mitochondria-targeted peptide that stabilises cardiolipin and supports ATP production.",
     category: "Compound Profiles",
     section: "peptides",
@@ -374,7 +374,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ss-31", "elamipretide", "mitochondrial", "cardiolipin", "atp"],
   },
   {
-    title: "Epitalon Research Summary",
+    title: "Epitalon Research Summary — Evidence, Dosage and UK Suppliers",
     desc: "Overview of Epitalon, a pineal-derived tetrapeptide researched for telomerase activation, circadian rhythm regulation, melatonin support and longevity-focused anti-aging effects.",
     category: "Compound Profiles",
     section: "peptides",
@@ -385,7 +385,7 @@ export const guides: ResearchArticle[] = [
     tags: ["epitalon", "telomerase", "circadian", "melatonin", "anti-aging", "longevity"],
   },
   {
-    title: "PT-141 vs Melanotan 2: Melanocortin Receptor Comparison",
+    title: "PT-141 vs Melanotan 2: Melanocortin Receptor Comparison — UK Guide",
     desc: "A detailed comparison of PT-141 (Bremelanotide) and Melanotan II (MT-II) — two melanocortin receptor agonists with shared origins but divergent pharmacology, evidence bases, and clinical trajectories.",
     category: "Articles",
     section: "comparisons",
@@ -396,7 +396,7 @@ export const guides: ResearchArticle[] = [
     tags: ["pt-141", "melanotan-ii", "comparison", "melanocortin", "sexual-health"],
   },
   {
-    title: "AOD 9604 vs Tesamorelin: Metabolic Peptide Comparison",
+    title: "AOD 9604 vs Tesamorelin: Metabolic Peptide Comparison — UK Guide",
     desc: "A detailed comparison of AOD-9604 (modified hGH fragment) and Tesamorelin (synthetic GHRH analogue) — peripheral vs central mechanisms, subcutaneous vs visceral fat targeting, safety profiles, and clinical evidence.",
     category: "Articles",
     section: "comparisons",
@@ -407,7 +407,7 @@ export const guides: ResearchArticle[] = [
     tags: ["aod-9604", "tesamorelin", "comparison", "metabolic", "fat-loss"],
   },
   {
-    title: "Peptide Storage Guide — Best Practices for Stability",
+    title: "Peptide Storage Guide — Best Practices for Stability — UK Guide",
     desc: "A comprehensive guide to storing lyophilised and reconstituted peptides. Temperature, light, moisture, freeze-thaw cycles, and common mistakes that compromise research peptide stability.",
     category: "Guide",
     section: "research-hub",
@@ -418,7 +418,7 @@ export const guides: ResearchArticle[] = [
     tags: ["storage", "stability", "lyophilised", "reconstitution", "guide"],
   },
   {
-    title: "Choosing a UK Peptide Supplier",
+    title: "Choosing a UK Peptide Supplier — Evidence, Dosage and UK Suppliers",
     desc: "A practical guide to evaluating UK peptide suppliers — COAs, business registration, pricing, payment methods, shipping, and red flags to watch for in an unregulated market.",
     category: "Guide",
     section: "research-hub",
@@ -429,7 +429,7 @@ export const guides: ResearchArticle[] = [
     tags: ["suppliers", "uk", "buying-guide", "coa", "quality"],
   },
   {
-    title: "Semaglutide vs Tirzepatide: GLP-1 vs Dual Agonist Showdown",
+    title: "Semaglutide vs Tirzepatide: GLP-1 vs Dual Agonist Showdown — UK Guide",
     desc: "A detailed comparison of semaglutide (Ozempic/Wegovy) and tirzepatide (Mounjaro/Zepbound) — selective GLP-1 agonism vs dual GIP/GLP-1 activation, weight loss efficacy, cardiovascular outcomes, and clinical evidence.",
     category: "Articles",
     section: "comparisons",
@@ -451,7 +451,7 @@ export const guides: ResearchArticle[] = [
     tags: ["retatrutide", "semaglutide", "comparison", "glp-1", "metabolic", "triple-agonist"],
   },
   {
-    title: "Oxytocin vs PT-141: Neuropeptide vs Melanocortin Comparison",
+    title: "Oxytocin vs PT-141: Neuropeptide vs Melanocortin Comparison — UK Guide",
     desc: "A detailed comparison of oxytocin (the social bonding neuropeptide) and PT-141/bremelanotide (FDA-approved melanocortin agonist for HSDD) — mechanism, evidence strength, clinical status, and research applications.",
     category: "Articles",
     section: "comparisons",
@@ -462,7 +462,7 @@ export const guides: ResearchArticle[] = [
     tags: ["oxytocin", "pt-141", "bremelanotide", "comparison", "neuropeptide", "melanocortin"],
   },
   {
-    title: "Peptide Injection Guide — SubQ & IM Protocols",
+    title: "Peptide Injection Guide — SubQ & IM Protocols — A UK Research Overview",
     desc: "A complete practical guide to injecting peptides — subcutaneous and intramuscular techniques, site selection and rotation, needle gauges, step-by-step protocols, pain reduction tips, and UK-specific sharps disposal.",
     category: "Guide",
     section: "research-hub",
@@ -484,7 +484,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "retinol", "comparison", "skin", "collagen", "anti-aging"],
   },
   {
-    title: "CJC-1295 vs Tesamorelin: GHRH Analogue Comparison",
+    title: "CJC-1295 vs Tesamorelin: GHRH Analogue Comparison — Research Overview",
     desc: "A detailed comparison of CJC-1295 (with and without DAC) and Tesamorelin — two GHRH pathway analogues with radically different design philosophies. Half-life, clinical evidence, dosing, and practical guidance for UK researchers.",
     category: "Articles",
     section: "comparisons",
@@ -495,7 +495,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cjc-1295", "tesamorelin", "comparison", "ghrh", "gh", "dac"],
   },
   {
-    title: "Selank vs Semax for ADHD: Nootropic Peptide Comparison",
+    title: "Selank vs Semax for ADHD: Nootropic Peptide Comparison — UK Guide",
     desc: "A detailed comparison of Selank (GABAergic anxiolytic) and Semax (BDNF/dopaminergic nootropic) for ADHD research. Mechanisms, clinical evidence, dosing protocols, stacking strategies, and practical guidance.",
     category: "Articles",
     section: "comparisons",
@@ -517,7 +517,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cycling", "protocols", "guide", "desensitisation", "gh-secretagogues", "bpc-157"],
   },
   {
-    title: "Peptide Reconstitution Calculations Guide",
+    title: "Peptide Reconstitution Calculations Guide — Evidence, Dosage and Data",
     desc: "A complete guide to peptide reconstitution calculations — vial strength, water volume, concentration, and syringe unit maths. Includes worked examples and common mistakes to avoid.",
     category: "Guide",
     section: "research-hub",
@@ -528,7 +528,7 @@ export const guides: ResearchArticle[] = [
     tags: ["reconstitution", "calculations", "dosing", "syringe-math", "guide"],
   },
   {
-    title: "Peptide Dosing Guide — mg, mcg, IU & Syringe Units",
+    title: "Peptide Dosing Guide — mg, mcg, IU & Syringe Units — Research Overview",
     desc: "A comprehensive guide to peptide dosing — understanding mg vs mcg vs IU, reading vial labels, calculating syringe units, dosing frequency, and dose adjustment in research.",
     category: "Guide",
     section: "research-hub",
@@ -550,7 +550,7 @@ export const guides: ResearchArticle[] = [
     tags: ["syringe", "needle", "injection", "sharps", "guide", "subcutaneous"],
   },
   {
-    title: "BPC-157 Deep Dive — Molecular Mechanisms, Oral Bioavailability & Stacking Strategies",
+    title: "BPC-157 Deep Dive — Molecular Mechanisms, Oral Bioavailability",
     desc: "Advanced deep dive into BPC-157 — VEGF/NO signalling, 2025 systematic review evidence, oral bioavailability, tissue-specific applications, and stacking strategies.",
     category: "Compound Profiles",
     section: "peptides",
@@ -561,7 +561,7 @@ export const guides: ResearchArticle[] = [
     tags: ["bpc-157", "deep-dive", "angiogenesis", "oral-bioavailability", "stacking", "tissue-repair"],
   },
   {
-    title: "Tirzepatide Deep Dive — Biased GIP Agonism, Clinical Frontiers & Next-Generation Incretins",
+    title: "Tirzepatide Deep Dive — Biased GIP Agonism, Clinical Frontiers",
     desc: "Advanced deep dive into Tirzepatide beyond dual incretin agonism — GIPR biased signalling, SURMOUNT-1–5 clinical data, MASH/NASH outcomes, cardiovascular and renal effects, and oral tirzepatide developments.",
     category: "Compound Profiles",
     section: "peptides",
@@ -572,7 +572,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tirzepatide", "deep-dive", "gip", "glp-1", "metabolic", "clinical-trials", "surmount"],
   },
   {
-    title: "Semaglutide Deep Dive — Molecular Design, Clinical Evidence & Therapeutic Frontiers",
+    title: "Semaglutide Deep Dive: Molecular Design, Evidence and Clinical Use",
     desc: "Advanced deep dive into Semaglutide — C18 acylation and albumin binding, GLP-1R binding kinetics, STEP/SUSTAIN/SELECT programme outcomes, FLOW renal trial, muscle mass debate, and oral formulation technology.",
     category: "Compound Profiles",
     section: "peptides",
@@ -583,7 +583,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semaglutide", "deep-dive", "glp-1", "select", "step", "clinical-trials", "obesity"],
   },
   {
-    title: "How Peptides Work: A Research Primer",
+    title: "How Peptides Work: A Research Primer — Evidence, Dosage and UK Pricing",
     desc: "A foundational primer on peptide signalling — receptor binding, GPCR cascades, second messenger amplification, route of administration, and the mechanistic diversity of research peptides.",
     category: "Guide",
     section: "research-hub",
@@ -594,7 +594,7 @@ export const guides: ResearchArticle[] = [
     tags: ["peptides-101", "primer", "mechanism", "receptors", "gpcrs", "signalling"],
   },
   {
-    title: "Best Peptides for Muscle Growth — Ranked & Reviewed",
+    title: "Best Peptides for Muscle Growth — Ranked & Reviewed — UK Guide",
     desc: "A comprehensive goal article ranking the best research peptides for muscle growth — GH secretagogues, direct growth factors, and repair peptides compared by mechanism, evidence, and research applicability.",
     category: "Articles",
     section: "goals",
@@ -605,7 +605,7 @@ export const guides: ResearchArticle[] = [
     tags: ["muscle-growth", "gh-secretagogue", "igf-1", "cjc-1295", "ipamorelin", "myostatin", "goals"],
   },
 {
-  title: 'Best Peptides for Weight Loss — Ranked & Reviewed',
+  title: 'Best Peptides for Weight Loss — Ranked & Reviewed — Research Overview',
   desc: 'A comprehensive goal article ranking the best research peptides for weight loss and metabolic health — GLP-1/GIP agonists, lipolytic peptides, and appetite regulators compared by mechanism, evidence strength, and research applicability.',
   category: 'Articles',
   section: 'goals',
@@ -615,7 +615,7 @@ export const guides: ResearchArticle[] = [
   tags: ['weight-loss', 'metabolic', 'glp-1', 'lipolysis', 'obesity', 'goals']
 },
 {
-  title: 'Best Peptides for Skin — Ranked & Reviewed',
+  title: 'Best Peptides for Skin — Ranked & Reviewed — Evidence, Dosage and Data',
   desc: 'A comprehensive goal article ranking the best research peptides for skin health, rejuvenation, and cosmetic research — copper peptides, GHK-Cu, and related compounds compared by mechanism, evidence, and research applicability.',
   category: 'Articles',
   section: 'goals',
@@ -625,7 +625,7 @@ export const guides: ResearchArticle[] = [
   tags: ['skin', 'collagen', 'copper-peptides', 'ghk-cu', 'rejuvenation', 'cosmetic', 'goals']
 },
 {
-  title: 'Best Peptides for Recovery — Ranked & Reviewed',
+  title: 'Best Peptides for Recovery — Ranked & Reviewed — Evidence and Dosage',
   desc: 'A comprehensive goal article ranking the best research peptides for injury recovery, tissue repair, and regeneration — BPC-157, TB-500, GHK-Cu, MOTS-c, and SS-31 compared by mechanism, evidence strength, and research applicability.',
   category: 'Articles',
   section: 'goals',
@@ -645,7 +645,7 @@ export const guides: ResearchArticle[] = [
   tags: ['ghk-cu', 'skin', 'hair', 'copper-peptide', 'collagen', 'rejuvenation', 'goals']
 },
 {
-  title: 'LL-37 Research Summary',
+  title: 'LL-37 Research Summary: Evidence, Dosage and UK Supplier Pricing',
   desc: 'Overview of LL-37, the only human cathelicidin antimicrobial peptide — a multifunctional host-defence molecule with broad-spectrum antimicrobial, immunomodulatory, angiogenic, and wound-healing properties.',
   category: 'Compound Profiles',
   section: 'peptides',
@@ -656,7 +656,7 @@ export const guides: ResearchArticle[] = [
   tags: ['ll-37', 'cathelicidin', 'antimicrobial', 'immunomodulation', 'wound-healing', 'innate-immunity'],
 },
 {
-  title: 'KPV Research Summary',
+  title: 'KPV Research Summary: Evidence, Dosage and UK Supplier Pricing',
   desc: 'Overview of KPV (Lys-Pro-Val), a tripeptide fragment of α-MSH that inhibits NF-κB via PepT1-mediated cellular uptake for anti-inflammatory research in colitis, wound healing, and epithelial models.',
   category: 'Compound Profiles',
   section: 'peptides',
@@ -667,7 +667,7 @@ export const guides: ResearchArticle[] = [
   tags: ['kpv', 'alpha-msh', 'anti-inflammatory', 'nf-kb', 'pept1', 'colitis', 'gut'],
 },
 {
-  title: 'GHRP-6 Research Summary',
+  title: 'GHRP-6 Research Summary: Evidence, Dosage and UK Supplier Pricing',
   desc: 'Overview of GHRP-6, a synthetic hexapeptide growth hormone secretagogue that acts as a potent ghrelin receptor (GHS-R1a) agonist, studied for GH-releasing activity, appetite stimulation, and emerging cardioprotective preclinical research.',
   category: 'Compound Profiles',
   section: 'peptides',
@@ -678,7 +678,7 @@ export const guides: ResearchArticle[] = [
   tags: ['ghrp-6', 'ghs', 'ghrelin', 'gh', 'secretagogue', 'appetite', 'cardioprotection'],
 },
 {
-  title: 'GHRP-2 Research Summary',
+  title: 'GHRP-2 Research Summary: Evidence, Dosage and UK Supplier Pricing',
   desc: 'Overview of GHRP-2 (Pralmorelin), a synthetic hexapeptide growth hormone secretagogue with intermediate GHS-R1a selectivity, studied for its GH-releasing potency, improved D-amino acid stability, and distinct hormonal profile compared to GHRP-6 and ipamorelin.',
   category: 'Compound Profiles',
   section: 'peptides',
@@ -689,18 +689,7 @@ export const guides: ResearchArticle[] = [
   tags: ['ghrp-2', 'pralmorelin', 'ghs', 'ghrelin', 'gh', 'secretagogue', 'body-composition'],
 },
 {
-    title: 'Epitalon Research Summary',
-    desc: 'Overview of Epitalon (AEDG), a synthetic tetrapeptide derived from pineal bioregulator research studied for telomerase activation, pineal function regulation, and geroprotective mechanisms in preclinical ageing models.',
-    category: 'Compound Profiles',
-    section: 'peptides',
-    compound: 'Epitalon',
-    slug: 'epitalon-research-summary',
-    image: 'epitalon-research-summary',
-    minutes: 10,
-    tags: ['epitalon', 'aedg', 'telomerase', 'pineal', 'anti-aging', 'longevity', 'khavinson'],
-},
-{
-    title: 'PT-141 Research Summary',
+    title: 'PT-141 Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of PT-141 (Bremelanotide), a synthetic cyclic heptapeptide melanocortin receptor agonist that activates central MC3R and MC4R pathways, studied for its distinct CNS-mediated mechanism in sexual behaviour and arousal research.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -711,7 +700,7 @@ export const guides: ResearchArticle[] = [
     tags: ['pt-141', 'bremelanotide', 'melanocortin', 'mc3r', 'mc4r', 'cns', 'arousal'],
 },
 {
-    title: 'Glutathione Research Summary',
+    title: 'Glutathione Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Glutathione (GSH), the body\'s principal endogenous tripeptide antioxidant, covering research into redox homeostasis, detoxification pathways, immune modulation, and cellular defence against oxidative stress.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -722,7 +711,7 @@ export const guides: ResearchArticle[] = [
     tags: ['glutathione', 'gsh', 'antioxidant', 'detoxification', 'redox', 'oxidative-stress'],
 },
 {
-    title: 'Kisspeptin-10 Research Summary',
+    title: 'Kisspeptin-10 Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Kisspeptin-10, the shortest biologically active fragment of the KISS1 gene product and a potent endogenous agonist of the GPR54 receptor, studied for its critical role in GnRH release, puberty onset, and reproductive neuroendocrine function.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -733,7 +722,7 @@ export const guides: ResearchArticle[] = [
     tags: ['kisspeptin', 'kp-10', 'gpr54', 'gnrh', 'reproduction', 'neuroendocrinology'],
 },
 {
-    title: 'VIP Research Summary',
+    title: 'VIP Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of Vasoactive Intestinal Peptide (VIP), a 28-amino-acid neuropeptide of the secretin/glucagon family, studied as a vasodilator, neuromodulator, and regulator of smooth muscle, exocrine secretion, immune function, and circadian rhythms.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -744,7 +733,7 @@ export const guides: ResearchArticle[] = [
     tags: ['vip', 'vasoactive-intestinal-peptide', 'vpac1', 'vpac2', 'neuropeptide', 'circadian'],
 },
 {
-    title: 'GLOW Research Summary',
+    title: 'GLOW Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of GLOW, a multi-peptide skin research blend combining GHK-Cu, BPC-157 and TB-500 to target collagen production, tissue regeneration and anti-ageing research across 26 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -755,7 +744,7 @@ export const guides: ResearchArticle[] = [
     tags: ['glow', 'ghk-cu', 'bpc-157', 'tb-500', 'skin', 'collagen', 'anti-aging'],
 },
 {
-    title: 'KLOW Research Summary',
+    title: 'KLOW Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of KLOW, a precision multi-peptide complex of BPC-157, GHK-Cu, TB-500 and KPV studied for multi-pathway tissue regeneration, inflammation control and cellular signalling across 21 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -766,7 +755,7 @@ export const guides: ResearchArticle[] = [
     tags: ['klow', 'bpc-157', 'ghk-cu', 'tb-500', 'kpv', 'regeneration', 'inflammation'],
 },
 {
-    title: '5-Amino-1MQ Research Summary',
+    title: '5-Amino-1MQ Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of 5-Amino-1MQ, an NNMT-inhibitor research compound that conserves nicotinamide for efficient NAD+ salvage and spares SAM for methylation, studied for metabolic and energy regulation across 21 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -777,7 +766,7 @@ export const guides: ResearchArticle[] = [
     tags: ['5-amino-1mq', 'nnmt', 'nad+', 'metabolism', 'sam', 'methylation'],
 },
 {
-    title: 'Wolverine Stack Research Summary',
+    title: 'Wolverine Stack Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of the Wolverine Stack (BPC-157 + TB-500 1:1 blend), a dual-peptide combination of localised and systemic regenerative coverage studied for tendon, ligament and soft-tissue repair across 22 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -788,7 +777,7 @@ export const guides: ResearchArticle[] = [
     tags: ['wolverine-stack', 'bpc-157', 'tb-500', 'regeneration', 'tendon', 'repair'],
 },
 {
-    title: 'ARA-290 Research Summary',
+    title: 'ARA-290 Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of ARA-290 (Cibinetide), an 11-amino-acid peptide derived from the tissue-protective region of erythropoietin. It selectively targets the EPOR-\u03b2cR innate repair receptor without triggering erythropoiesis, studied for neuropathic pain, inflammation and tissue protection across 12 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -799,7 +788,7 @@ export const guides: ResearchArticle[] = [
     tags: ['ara-290', 'cibinetide', 'erythropoietin', 'nerve-repair', 'inflammation', 'neuropathic-pain'],
 },
 {
-    title: 'SNAP-8 Research Summary',
+    title: 'SNAP-8 Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of SNAP-8 (Acetyl octapeptide-3), a synthetic acetylated octapeptide that mimics the N-terminal of the SNARE protein SNAP-25. Researched as a neuromodulatory \u2018neurocosmetic\u2019 peptide for topical skin and expression-line research across 14 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -810,7 +799,7 @@ export const guides: ResearchArticle[] = [
     tags: ['snap-8', 'acetyl-octapeptide', 'snare', 'cosmetic', 'skin', 'anti-ageing'],
 },
 {
-    title: 'SLU-PP-332 Research Summary',
+    title: 'SLU-PP-332 Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of SLU-PP-332, a synthetic small-molecule agonist of the oestrogen-related receptors (ERRs) developed at Saint Louis University. Studied as an exercise mimetic for mitochondrial biogenesis, fat oxidation, muscle endurance and metabolic research across 10 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -821,7 +810,7 @@ export const guides: ResearchArticle[] = [
     tags: ['slu-pp-332', 'err', 'exercise-mimetic', 'mitochondria', 'endurance', 'metabolic'],
 },
 {
-    title: 'Thymalin Research Summary',
+    title: 'Thymalin Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Thymalin, a thymus-derived immunomodulatory peptide complex developed by Khavinson. Researched for T-cell maturation, immune resilience and age-related immune senescence (immunosenescence) across 9 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -832,7 +821,7 @@ export const guides: ResearchArticle[] = [
     tags: ['thymalin', 'thymus', 'immunomodulation', 't-cell', 'immunosenescence', 'longevity'],
 },
 {
-    title: 'Hexarelin Research Summary',
+    title: 'Hexarelin Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Hexarelin, a potent synthetic hexapeptide growth hormone secretagogue developed as an analogue of GHRP-6. Studied for robust GH-releasing activity, stability and cardioprotective properties across 11 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -843,7 +832,7 @@ export const guides: ResearchArticle[] = [
     tags: ['hexarelin', 'ghrp', 'growth-hormone', 'secretagogue', 'gh-stimulation', 'cardioprotection'],
 },
 {
-    title: 'Follistatin 344 Research Summary',
+    title: 'Follistatin 344 Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Follistatin 344 (FS-344), a recombinant 344-amino-acid glycoprotein and potent myostatin (GDF-8) antagonist. Studied for skeletal muscle hypertrophy, sarcopenia, cachexia and tissue regeneration across 10 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -854,7 +843,7 @@ export const guides: ResearchArticle[] = [
     tags: ['follistatin-344', 'fs-344', 'myostatin', 'gdf-8', 'muscle-growth', 'activin'],
 },
 {
-    title: 'MGF Research Summary',
+    title: 'MGF Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of MGF (Mechano Growth Factor / IGF-1Ec), the muscle-specific splice variant of insulin-like growth factor-1 studied for satellite cell activation, mechano-transduction, muscle repair and tissue regeneration across 10 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -865,7 +854,7 @@ export const guides: ResearchArticle[] = [
     tags: ['mgf', 'mechano-growth-factor', 'igf-1ec', 'satellite-cells', 'muscle-repair', 'regeneration', 'recovery'],
 },
 {
-    title: 'HCG Research Summary',
+    title: 'HCG Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of HCG (Human Chorionic Gonadotropin), a glycoprotein hormone with LH-like activity at the LH/CG receptor, researched for reproductive endocrinology and hormonal signalling across 11 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -876,7 +865,7 @@ export const guides: ResearchArticle[] = [
     tags: ['hcg', 'human-chorionic-gonadotropin', 'lh', 'gonadotropin', 'reproductive-endocrinology', 'hormonal-research'],
 },
 {
-    title: 'AHK-Cu Research Summary',
+    title: 'AHK-Cu Research Summary: Evidence, Dosage and UK Supplier Pricing',
     desc: 'Overview of AHK-Cu, a copper tripeptide closely related to GHK-Cu and sold alongside it, researched for collagen support, extracellular matrix remodelling, wound healing and tissue regeneration across 7 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -887,7 +876,7 @@ export const guides: ResearchArticle[] = [
     tags: ['ahk-cu', 'copper-peptide', 'ghk-cu', 'collagen', 'wound-healing', 'ecm', 'skin-regeneration', 'anti-aging'],
 },
 {
-    title: 'CJC-1295 (With DAC) Research Summary',
+    title: 'CJC-1295 (With DAC) Research Summary — Evidence, Dosage and UK Pricing',
     desc: 'Overview of CJC-1295 with DAC, the long-acting GHRH analog whose drug-affinity complex covalently binds albumin to extend half-life to roughly 6-8 days, researched for sustained GH/IGF-1 axis stimulation across 14 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -898,7 +887,7 @@ export const guides: ResearchArticle[] = [
     tags: ['cjc-1295', 'dac', 'ghrh', 'growth-hormone', 'mod-grf', 'gh', 'igf-1'],
 },
 {
-    title: 'Oxytocin Research Summary',
+    title: 'Oxytocin Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Oxytocin, the nine-amino-acid cyclic neuropeptide of the hypothalamus and posterior pituitary, studied for social bonding, pair bonding, trust modulation, anxiety and stress regulation, and wound healing across 16 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -909,7 +898,7 @@ export const guides: ResearchArticle[] = [
     tags: ['oxytocin', 'neuropeptide', 'social-bonding', 'oxytocin-receptor', 'cns', 'stress', 'anxiety'],
 },
 {
-    title: 'Mazdutide Research Summary',
+    title: 'Mazdutide Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Mazdutide (LY3305677 / IBI362), a synthetic dual GLP-1 and glucagon receptor agonist derived from oxyntomodulin. Researched for weight management, glucose regulation, energy expenditure and metabolic research across 3 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -920,7 +909,7 @@ export const guides: ResearchArticle[] = [
     tags: ['mazdutide', 'ly3305677', 'ibi362', 'glp-1', 'glucagon', 'dual-agonist', 'oxyntomodulin', 'weight-loss', 'metabolic'],
 },
 {
-    title: 'Cagrilintide Research Summary',
+    title: 'Cagrilintide Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Cagrilintide (NNCO174), a novel long-acting amylin analogue developed by Novo Nordisk. Researched for weight management, satiety, food intake and metabolic health, and studied in combination with GLP-1 agonists such as semaglutide. Compared across 6 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -931,7 +920,7 @@ export const guides: ResearchArticle[] = [
     tags: ['cagrilintide', 'nnco174', 'amylin', 'amylin-analogue', 'satiety', 'weight-loss', 'glp-1', 'metabolic'],
 },
 {
-    title: 'Survodutide Research Summary',
+    title: 'Survodutide Research Summary — Evidence, Dosage and UK Suppliers',
     desc: 'Overview of Survodutide (BI 456906), a dual glucagon/GLP-1 receptor agonist developed by Boehringer Ingelheim and Zealand Pharma. Researched for obesity with up to ~19% weight loss in Phase 2, and for MASH/NASH with significant histological resolution. Compared across 3 UK suppliers.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -964,7 +953,7 @@ export const guides: ResearchArticle[] = [
   tags: ['aod-9604', 'hgh-fragment', 'lipolysis', 'fat-loss', 'metabolic', 'adrb3', 'goals'],
 },
 {
-  title: 'Retatrutide for Weight Loss: The Triple-Agonist Leader',
+  title: 'Retatrutide for Weight Loss: The Triple-Agonist Leader — UK Guide',
   desc: 'A dedicated goal article on retatrutide (LY3437943) for weight-loss research — how its triple GIP/GLP-1/glucagon mechanism drives appetite suppression, fat oxidation, and thermogenesis to deliver the strongest phase 2 weight loss of any incretin agent. Dosing, evidence, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -975,7 +964,7 @@ export const guides: ResearchArticle[] = [
   tags: ['retatrutide', 'triple-agonist', 'glp-1', 'gip', 'glucagon', 'weight-loss', 'goals'],
 },
 {
-  title: 'Oxytocin for Bonding: Trust, Pair Bonding and the Social-Salience Amplifier',
+  title: 'Oxytocin for Bonding: Trust, Pair Bonding and the Social-Salience',
   desc: 'A dedicated goal article on oxytocin (OT) for bonding research — how OXTR signalling damps amygdala threat, gates mesolimbic reward, and sharpens social-cue decoding to drive trust, pair bonding, and parental attachment. Dosing, evidence, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -986,7 +975,7 @@ export const guides: ResearchArticle[] = [
   tags: ['oxytocin', 'bonding', 'pair-bonding', 'trust', 'neuropeptide', 'oxytocin-receptor', 'goals'],
 },
 {
-  title: 'Semax for Focus: BDNF-Driven Attention, Task Switching and Clean Alertness',
+  title: 'Semax for Focus: BDNF-Driven Attention, Task Switching and Clean',
   desc: 'A dedicated goal article on Semax (ACTH(4-10) analog) for focus and attention research — how intranasal administration upregulates BDNF and TrkB within minutes, lifts cortical readiness in the EEG, and reorganises default-mode/attention networks for faster task switching. The honest ADHD picture, dosing, evidence, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -998,7 +987,7 @@ export const guides: ResearchArticle[] = [
 },
 
 {
-  title: 'Selank for Anxiety: Allosteric GABA-A Calm, Without Benzodiazepine Dependence',
+  title: 'Selank for Anxiety: Allosteric GABA-A Calm, Without Benzodiazepine',
   desc: 'A dedicated goal article on Selank (TP-7, a tuftsin analog) for anxiety and anxiolytic research - how allosteric (non-benzodiazepine-site) GABA-A modulation, serotonin/dopamine tone tuning, BDNF upregulation and IL-6 downregulation combine to reduce anxiety without sedation, cognitive blunting or dependence. Clinical GAD evidence, dosing, safety and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1022,7 +1011,7 @@ export const guides: ResearchArticle[] = [
 },
 
 {
-  title: 'Melanotan 2 for Tanning: The MC1R Tanning Guide',
+  title: 'Melanotan 2 for Tanning: The MC1R Tanning Guide — Evidence and Dosage',
   desc: 'A dedicated goal article on Melanotan II (MT-II) for skin tanning — how MC1R agonism drives eumelanin production without UV exposure, the 1996 Phase I evidence, dosing and loading protocols, comparison to UV tanning and PT-141, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1033,7 +1022,7 @@ export const guides: ResearchArticle[] = [
   tags: ['melanotan-2', 'melanotan-ii', 'mt2', 'tanning', 'melanogenesis', 'mc1r', 'skin', 'goals'],
 },
 {
-  title: 'Sermorelin for Muscle Growth: The GHRH Analog That Amplifies Your Own Anabolic Axis',
+  title: 'Sermorelin for Muscle Growth: The GHRH Analog That Amplifies Your Own',
   desc: 'A dedicated goal article on sermorelin (GRF 1-29) for lean-mass research — how GHRH-receptor agonism raises your own pulsatile GH and downstream IGF-1 within a preserved feedback loop, the Corpas 1992 and Rudman 1990 GH-axis evidence, dosing and protocol, comparison to exogenous GH and higher-output secretagogues, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1044,7 +1033,7 @@ export const guides: ResearchArticle[] = [
   tags: ['sermorelin', 'grf-1-29', 'ghrh', 'muscle-growth', 'lean-mass', 'gh', 'igf-1', 'goals'],
 },
 {
-  title: 'Ipamorelin for Muscle Growth: The Selective GH Secretagogue',
+  title: 'Ipamorelin for Muscle Growth: The Selective GH Secretagogue — UK Guide',
   desc: 'A dedicated goal article on ipamorelin for lean-mass research - how GHS-R1a (ghrelin-receptor) agonism drives clean, pulsatile GH and downstream IGF-1 to support muscle growth without the cortisol or prolactin noise of the older GHRPs. Dosing, evidence, comparison to CJC-1295 and sermorelin, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1068,7 +1057,7 @@ export const guides: ResearchArticle[] = [
 },
 
 {
-  title: 'PT-141 for Men: A Central Melanocortin Approach to Male Sexual-Function Research',
+  title: 'PT-141 for Men: Central Melanocortin Research and Study Evidence',
   desc: 'A dedicated goal article on PT-141 (bremelanotide) for male sexual-function research \u2014 how MC3R/MC4R activation drives arousal and erectile response from the brain rather than the peripheral nitric-oxide pathway. Dosing, evidence, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1079,7 +1068,7 @@ export const guides: ResearchArticle[] = [
   tags: ['pt-141', 'bremelanotide', 'melanocortin', 'mc3r', 'mc4r', 'sexual-function', 'goals'],
 },
 {
-  title: 'CJC-1295 for Muscle Growth: The Long-Acting GHRH Analog for Your Own Anabolic Axis',
+  title: 'CJC-1295 for Muscle Growth: The Long-Acting GHRH Analog for Your Own',
   desc: 'A dedicated goal article on CJC-1295 for lean-mass research — how its modified GHRH(1-29) backbone plus Drug Affinity Complex (DAC) albumin anchor sustains your own pulsatile GH and downstream IGF-1 for days from a single dose, without injecting exogenous growth hormone. Dosing, evidence, comparison to sermorelin and ipamorelin, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1090,7 +1079,7 @@ export const guides: ResearchArticle[] = [
   tags: ['cjc-1295', 'ghrh', 'dac', 'muscle-growth', 'lean-mass', 'gh', 'igf-1', 'goals'],
 },
 {
-  title: 'BPC-157 for Recovery: The Tissue-Repair Peptide at the Heart of Faster Healing',
+  title: 'BPC-157 for Recovery: The Tissue-Repair Peptide at the Heart of Faster',
   desc: 'A dedicated goal article on BPC-157 for recovery — how this gastric pentadecapeptide drives angiogenesis, organised collagen remodelling, and nitric-oxide-mediated blood flow to move injured tissue from breakdown into repair. Mechanism, evidence from the preclinical literature, dosing protocol, comparison to TB-500 and alternatives, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1101,7 +1090,7 @@ export const guides: ResearchArticle[] = [
   tags: ['bpc-157', 'recovery', 'tissue-repair', 'angiogenesis', 'tendon', 'collagen', 'wellbeing', 'goals'],
 },
 {
-  title: 'Semaglutide for Weight Loss: The GLP-1 Benchmark That Changed Obesity Research',
+  title: 'Semaglutide for Weight Loss: The GLP-1 Benchmark That Changed Obesity',
   desc: 'A dedicated goal article on semaglutide (Ozempic / Wegovy) for weight-loss research — how selective GLP-1 receptor agonism, delivered via an albumin-bound ~7-day half-life, drove 14.9% mean weight loss in STEP-1 and a 20% reduction in cardiovascular events in SELECT. Mechanism, STEP programme evidence, dosing, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1112,7 +1101,7 @@ export const guides: ResearchArticle[] = [
   tags: ['semaglutide', 'glp-1', 'weight-loss', 'obesity', 'step-trial', 'select-trial', 'goals'],
 },
 {
-  title: 'Tirzepatide for Weight Loss: The Dual Agonist That Rewrote the Incretin Ceiling',
+  title: 'Tirzepatide for Weight Loss: The Dual Agonist That Rewrote the',
   desc: 'A dedicated goal article on tirzepatide (Mounjaro / Zepbound) for weight-loss research — how dual GIP/GLP-1 receptor agonism drives appetite suppression, insulin sensitivity, and fat loss to deliver up to 20.9% mean weight loss in SURMOUNT-1, the strongest incretin result in a phase 3 obesity trial. Mechanism, SURMOUNT evidence, dosing, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1123,7 +1112,7 @@ export const guides: ResearchArticle[] = [
   tags: ['tirzepatide', 'glp-1', 'gip', 'dual-agonist', 'weight-loss', 'surmount', 'goals'],
 },
 {
-  title: 'Best Peptide Stack for Fat Loss: Tesamorelin + Ipamorelin',
+  title: 'Best Peptide Stack for Fat Loss: Tesamorelin + Ipamorelin — UK Guide',
   desc: 'A goal-stack article on the Tesamorelin + Ipamorelin pairing for visceral/abdominal fat-loss research - how the one FDA-approved GHRH analog proven in Phase 3 to reduce belly fat (tesamorelin) combines with a clean selective ghrelin-receptor secretagogue (ipamorelin) reinforcing the same GH/IGF-1 lipolytic axis through non-competing receptors. Why the stack, visceral fat physiology, synergy, dosing, evidence, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1134,7 +1123,7 @@ export const guides: ResearchArticle[] = [
   tags: ['tesamorelin', 'ipamorelin', 'ghrh', 'ghs-r1a', 'stack', 'fat-loss', 'visceral-fat', 'belly-fat', 'gh', 'igf-1', 'goals'],
 },
 {
-  title: 'Best Peptide Stack for Recovery: BPC-157 + TB-500',
+  title: 'Best Peptide Stack for Recovery: BPC-157 + TB-500 — Research Overview',
   desc: 'A goal-stack article on the BPC-157 + TB-500 pairing for tissue-recovery research - how the gastric pentadecapeptide that coordinates angiogenesis, organised collagen and blood flow (BPC-157) combines with the thymosin beta-4 fragment that drives actin-mediated cell migration (TB-500) to cover both the vascular and the structural phases of repair. Synergy, dosing, evidence, safety, and UK supplier pricing.',
   category: 'Articles',
   section: 'goals',
@@ -1145,7 +1134,7 @@ export const guides: ResearchArticle[] = [
   tags: ['bpc-157', 'tb-500', 'recovery', 'tissue-repair', 'angiogenesis', 'actin', 'wolverine-stack', 'stack', 'goals'],
 },
 {
-  title: 'CJC-1295 vs Sermorelin: DAC-Reengineered GHRH Analog vs the Native 1-29 Fragment',
+  title: 'CJC-1295 vs Sermorelin: DAC-Reengineered GHRH Analog vs the Native',
   desc: 'A detailed head-to-head on two GHRH-receptor ligands separated by engineering: the DPP-IV-resistant, DAC-conjugated analog that holds GH/IGF-1 elevation for days (CJC-1295) against the plain 29-aa GRF 1-29 fragment with a short half-life and former Geref clinical history (Sermorelin). Shared mechanism, extended-action kinetics, evidence, dosing, and which to choose.',
   category: 'Articles',
   section: 'comparisons',
@@ -1156,7 +1145,7 @@ export const guides: ResearchArticle[] = [
   tags: ['cjc-1295', 'sermorelin', 'comparison', 'ghrh', 'dac', 'grf-1-29', 'gh'],
 },
 {
-  title: 'How to Verify a KPV Supplier in the UK: Five Checks',
+  title: 'How to Verify a KPV Supplier in the UK: Five Checks — UK Guide',
   desc: 'How to verify a KPV vendor in the UK: the three supplier types, what each documents, and five checks covering batch-matched COAs and named testing laboratories.',
   category: 'Articles',
   section: 'research-hub',
@@ -1178,7 +1167,7 @@ export const guides: ResearchArticle[] = [
   tags: ['retatrutide', 'survodutide', 'comparison', 'glp-1', 'gip', 'glucagon', 'triple-agonist', 'dual-agonist', 'incretin'],
 },
 {
-  title: 'P21 Deep Dive: The CNTF-Derived CDK5 Inhibitor for Neuroprotection Research',
+  title: 'P21 Deep Dive: The CNTF-Derived CDK5 Inhibitor for Neuroprotection',
   desc: 'A full deep dive on P21 (P021), the small D-amino-acid peptide derived from ciliary neurotrophic factor that selectively interrupts the pathological p25-CDK5 complex. Mechanism of CDK5 inhibition, the CNTF connection and why the fragment approach works, key preclinical findings in Alzheimer\'s and traumatic brain injury models, intranasal delivery, the honest limitations of a small literature, and the realities of thin UK research supply.',
   category: 'Articles',
   section: 'peptides',
@@ -1189,7 +1178,7 @@ export const guides: ResearchArticle[] = [
   tags: ['p21', 'p021', 'cdk5', 'cntf', 'neuropeptide', 'neuroprotection', 'neurogenesis', 'deep-dive', 'intranasal'],
 },
   {
-    title: "Epitalon for Longevity: What the Research Actually Shows",
+    title: "Epitalon for Longevity: What the Research Actually Shows — UK Guide",
     desc: "Epitalon (AEDG) for longevity — the telomerase induction and pineal/circadian hypotheses, what the preclinical and small clinical literature supports, and where the evidence runs out.",
     category: "Guide",
     section: "goals",
@@ -1211,7 +1200,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cjc-1295", "dac", "ghrh", "growth-hormone", "albumin", "half-life", "deep-dive"],
   },
   {
-    title: "Types of Research Peptides: A Structural and Functional Map",
+    title: "Types of Research Peptides: A Structural and Functional Map — UK Guide",
     desc: "The five structural classes of research peptides — native sequences, modified analogues, minimal fragments, conjugated peptides and cyclic/constrained peptides — plus the nine functional research areas in the UK catalogue.",
     category: "Guide",
     section: "research-hub",
@@ -1232,7 +1221,7 @@ export const guides: ResearchArticle[] = [
     tags: ["follistatin", "follistatin-344", "buying-guide", "myostatin", "recombinant-protein", "coa", "uk-suppliers"],
   },
   {
-    title: "Tirzepatide Suppliers UK: How to Compare 30 Vendors",
+    title: "Tirzepatide Suppliers UK: How to Compare 30 Vendors — UK Guide",
     desc: "Tirzepatide is the most heavily stocked research peptide in the UK — 30 vendors, 69 listings, and prices from £24.99 to £345.00. How the supply base is structured, how to spot an unmaintained listing, and how to verify a vendor.",
     category: "Guide",
     section: "research-hub",
@@ -1243,7 +1232,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tirzepatide", "suppliers", "uk", "glp-1", "gip", "price-per-mg", "buying-guide"],
   },
   {
-    title: "TB-500 vs GHK-Cu: Actin Regulation vs Copper Signalling",
+    title: "TB-500 vs GHK-Cu: Actin Regulation vs Copper Signalling — UK Guide",
     desc: "Two repair peptides with almost nothing in common. TB-500 sequesters actin and drives cell migration within hours; GHK-Cu delivers copper and shifts gene expression over days. Mechanism, evidence base, UK supply and which to choose.",
     category: "Articles",
     section: "comparisons",
@@ -1265,7 +1254,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "selank", "cognitive", "nootropic", "suppliers", "uk", "dsip", "pinealon", "cerebrolysin", "p21"],
   },
   {
-    title: "UK Peptide Directory: How to Read the Vendor, Compound and Listing Data",
+    title: "UK Peptide Directory: How to Read the Vendor, Compound and Listing",
     desc: "88 UK vendors, 154 research compounds and 2,894 tracked listings — and why conflating those three numbers breaks every market claim. The metrics that actually discriminate, what each badge means, and what a directory cannot tell you.",
     category: "Guide",
     section: "research-hub",
@@ -1275,7 +1264,7 @@ export const guides: ResearchArticle[] = [
     tags: ["directory", "uk", "vendors", "suppliers", "comparison", "ratings", "lab-tested", "research-hub"],
   },
   {
-    title: "Where to Buy Peptides UK: The Four Checks That Matter",
+    title: "Where to Buy Peptides UK: The Four Checks That Matter — UK Guide",
     desc: "Research-use-only peptide supply is lawful in the UK and 88 vendors trade in it. The four checks that separate a supplier from a listing — batch-matched COA, mass identity, RUO labelling and stated strengths — how each one gets faked, and the legal position.",
     category: "Guide",
     section: "research-hub",
@@ -1307,7 +1296,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "suppliers", "uk", "nootropic", "neuroprotective", "coa", "purity", "price-comparison"],
   },
   {
-    title: "Cardiogen Suppliers UK: The Thinnest Supply Base in the Bioregulator Range",
+    title: "Cardiogen Suppliers UK: The Thinnest Supply Base in the Bioregulator",
     desc: "Two UK vendors carry Cardiogen (AEDR) against 48 for Epitalon. Why the supply base is thin, the cost-per-milligram trap across the two listings, how to verify identity with no CAS number, and what the published literature actually supports.",
     category: "Guide",
     section: "research-hub",
@@ -1317,7 +1306,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cardiogen", "aedr", "suppliers", "uk", "khavinson", "bioregulator", "coa", "purity", "price-comparison"],
   },
   {
-    title: "Melanotan II UK Law: Why It Is Not a Licensed Medicine",
+    title: "Melanotan II UK Law: Why It Is Not a Licensed Medicine — UK Guide",
     desc: "Melanotan II is stocked by 46 UK vendors and holds no marketing authorisation anywhere. What UK law says on unlicensed peptides, and what it means for buyers.",
     category: "Guide",
     section: "research-hub",
@@ -1338,7 +1327,7 @@ export const guides: ResearchArticle[] = [
     tags: ["research-peptides", "uk", "market", "sourcing", "suppliers", "coa", "purity", "buying-guide", "directory"],
   },
   {
-    title: "KPV Deep Dive: How a Three-Residue Fragment Keeps α-MSH's Anti-Inflammatory Activity",
+    title: "KPV Deep Dive: How a Three-Residue Fragment Blocks Inflammation",
     desc: "KPV (Lys-Pro-Val) is the C-terminal tripeptide of α-MSH — and it retains the parent hormone's anti-inflammatory and antimicrobial activity while shedding its pigmenting effects. PepT1 uptake, NF-κB and MAPK mechanisms, the murine colitis evidence, the missing human data, and the UK supply picture across 52 vendors.",
     category: "Compound Profiles",
     section: "peptides",
@@ -1360,7 +1349,7 @@ export const guides: ResearchArticle[] = [
     tags: ["epitalon", "thymalin", "comparison", "bioregulator", "khavinson", "telomerase", "thymus", "immune-senescence", "aedg"],
   },
   {
-    title: "P21 for Neurogenesis: A CDK5 Inhibitor, Not a Growth Factor",
+    title: "P21 for Neurogenesis: A CDK5 Inhibitor, Not a Growth Factor — UK Guide",
     desc: "P21 is a short synthetic peptide engineered from ciliary neurotrophic factor that inhibits the CDK5/p35 kinase complex. How the calpain-p25 cascade drives tau hyperphosphorylation, why restored BDNF and LTP make it a neurogenesis candidate, what the 2023 PNAS characterisation adds, and why the entire UK market is currently one vendor at GBP 32.00.",
     category: "Compound Profiles",
     section: "goals",
@@ -1381,7 +1370,7 @@ export const guides: ResearchArticle[] = [
     tags: ["growth-hormone", "ghrp", "ghrh", "tesamorelin", "ipamorelin", "cjc-1295", "sermorelin", "suppliers", "uk", "supplier-guide", "verification", "coa"],
   },
   {
-    title: "Peptides for Sale UK: What the Price Is Telling You",
+    title: "Peptides for Sale UK: What the Price Is Telling You — UK Guide",
     desc: "91 vendors, 154 compounds and 2,965 listings, and prices for the same peptide vary by up to ten times. What is legal, what is verifiable and where the price spread actually comes from — the four reasons identical vials carry different prices, why HPLC purity alone is not an identity check, and the payment and consumer-rights realities of buying research peptides in the UK.",
     category: "Guide",
     section: "research-hub",
@@ -1391,7 +1380,7 @@ export const guides: ResearchArticle[] = [
     tags: ["peptides-for-sale", "uk", "market", "sourcing", "suppliers", "legal", "regulatory", "coa", "purity", "mass-spectrometry", "buying-guide", "price-comparison"],
   },
 {
-  title: 'Tirzepatide vs Survodutide: Dual Agonist Comparison for Metabolic Research',
+  title: 'Tirzepatide vs Survodutide: Dual Agonist Comparison for Metabolic',
   desc: 'Tirzepatide (GIP + GLP-1, LY3298176) compared with survodutide (glucagon + GLP-1, BI 456906). The shared GLP-1 foundation, why tirzepatide adds GIP and survodutide adds glucagon, the evidence gap between a licensed medicine and a phase 2 candidate, tolerability caveats, and the very different UK research-supply pictures.',
   category: 'Articles',
   section: 'comparisons',
@@ -1413,7 +1402,7 @@ export const guides: ResearchArticle[] = [
   tags: ['oxytocin', 'nasal-spray', 'intranasal', 'suppliers', 'nose-to-brain', 'neuropeptide', 'uk'],
 },
   {
-    title: 'Follistatin 344 Deep Dive — Myostatin, Muscle and the Missing Human Data',
+    title: 'Follistatin 344 Deep Dive — Myostatin, Muscle and the Missing Human',
     desc: 'A full research review of follistatin 344: myostatin and activin neutralisation, the satellite cell mechanism, the preclinical evidence base, the 37,000 g/mol manufacturing problem, and why the human trial used gene transfer rather than the protein.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -1435,7 +1424,7 @@ export const guides: ResearchArticle[] = [
     tags: ['cjc-1295', 'cjc-1295-dac', 'ghrh', 'growth-hormone', 'suppliers', 'uk', 'prices', 'albumin'],
   },
   {
-    title: 'Buy Peptides Online UK — How the Market Actually Works',
+    title: 'Buy Peptides Online UK — How the Market Actually Works — UK Guide',
     desc: 'A buyer\'s guide to the UK research peptide market: 93 suppliers, 406 listings and 2,904 prices analysed, what separates a verifiable listing from one that only looks credible, plus the legal position stated plainly.',
     category: 'Guide',
     section: 'research-hub',
@@ -1456,7 +1445,7 @@ export const guides: ResearchArticle[] = [
     tags: ['tb-500', 'tb500', 'thymosin-beta-4', 'buy', 'uk', 'prices', 'suppliers', 'certificate-of-analysis', 'coa'],
   },
   {
-    title: 'MOTS-c for Metabolism \u2014 AMPK, the Folate Cycle and Where the Evidence Stops',
+    title: 'MOTS-c for Metabolism \u2014 AMPK, the Folate Cycle and Where the',
     desc: 'A research profile of MOTS-c: the mitochondrial-encoded 16-amino-acid peptide, its indirect AMPK activation via the folate cycle, the high-fat-diet mouse data, the exercise-mimetic framing, and why the human intervention evidence is essentially absent despite the price tag it carries.',
     category: 'Compound Profiles',
     section: 'goals',
@@ -1467,7 +1456,7 @@ export const guides: ResearchArticle[] = [
     tags: ['mots-c', 'motsc', 'mitochondrial', 'ampk', 'metabolism', 'insulin-sensitivity', 'folate-cycle', 'uk'],
   },
   {
-    title: 'KPV vs Thymosin Alpha-1 \u2014 A Three-Residue Fragment Against a 28-Residue Thymic Peptide',
+    title: 'KPV vs Thymosin Alpha-1 \u2014 A Three-Residue Fragment Against a',
     desc: 'Both are filed as immunity peptides and that is where the resemblance ends. KPV is Lys-Pro-Val, a 342-Da \u03b1-MSH fragment with no human trial data; Thymosin Alpha-1 is a 3,108-Da acetylated thymic peptide with randomised trials in pancreatitis, sepsis and HBV-ACLF behind it. Mechanism, evidence quality, the PepT1 uptake route, and why the weaker-evidence compound has 66 UK listings against 38.',
     category: 'Articles',
     section: 'comparisons',
@@ -1478,7 +1467,7 @@ export const guides: ResearchArticle[] = [
     tags: ['kpv', 'thymosin-alpha-1', 'thymalfasin', 'immunity', 'comparison', 'vs', 'alpha-msh', 'nf-kb', 'pept1', 'tlr'],
   },
   {
-    title: 'Epitalon Deep Dive \u2014 The Telomerase Finding and What It Does Not Show',
+    title: 'Epitalon Deep Dive \u2014 The Telomerase Finding and What It Does Not',
     desc: 'Ala-Glu-Asp-Gly, CAS 130268-60-9, reported half-life around ten minutes. The 2003 in-vitro telomerase induction result, the 2004 Hayflick-limit follow-up, the DNA-binding mechanistic papers, the 2022 mouse oocyte protection study, the 2025 review \u2014 and the honest reading of a literature with no human trial data anywhere in it.',
     category: 'Compound Profiles',
     section: 'peptides',
@@ -1501,7 +1490,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: 'Cardiogen for Heart Health: A Cardiac Designation With No Cardiac Function Data',
+    title: 'Cardiogen for Heart Health: A Cardiac Designation With No Cardiac',
     desc: 'Cardiogen (AEDR) is a Khavinson tetrapeptide whose cardiac designation traces to a patent title, not a physiological finding. The four studies that make up its entire published record, why the most substantive result is in a sarcoma model, the verification problem created by having no CAS number, the 5 mg-versus-20 mg cost-per-milligram trap across three UK vendors, and how it compares with its far better-characterised sibling Epitalon.',
     category: 'Compound Profiles',
     section: 'goals',
@@ -1523,7 +1512,7 @@ export const guides: ResearchArticle[] = [
     tags: ['aod-9604', 'aod9604', 'hgh-fragment', '176-191', 'lipolysis', 'fat-loss', 'metabolic', 'suppliers', 'uk', 'coa'],
   },
   {
-    title: 'KPV vs LL-37: A 3-Residue PepT1 Substrate Against a 37-Residue Pore Former',
+    title: 'KPV vs LL-37: A 3-Residue PepT1 Substrate Against a 37-Residue Pore',
     desc: 'Both are filed as antimicrobial immunity peptides in UK catalogues, and they have almost nothing in common. KPV is a tripeptide that enters cells through PepT1 and dampens NF-kB signalling from inside; LL-37 is a 37-residue amphipathic helix that physically disrupts microbial membranes before modulating immune signalling through FPR2. Mechanism, evidence depth, handling burden, and the 66-versus-45 UK supply gap.',
     category: 'Articles',
     section: 'comparisons',
@@ -1556,7 +1545,7 @@ export const guides: ResearchArticle[] = [
     tags: ['tirzepatide', 'where-to-buy', 'buy', 'uk', 'mounjaro', 'prescription', 'research-use-only', 'legal', 'mhra', 'glp-1', 'gip', 'price-comparison'],
   },
   {
-    title: 'Oxytocin Nasal Spray Research Summary: The Route, the Evidence, the Null Result',
+    title: 'Oxytocin Nasal Spray Research Summary: The Route, the Evidence, the',
     desc: 'A research summary of intranasal oxytocin covering the nose-to-brain delivery route, the roughly 2% nasal bioavailability figure, the 3-5 minute plasma versus 19 minute CSF half-life split, and the full clinical picture \u2014 including the large multicentre NEJM trial in autistic children and adolescents that found no benefit on social function. Why the field\'s most important finding is a negative one.',
     category: 'Research Summaries',
     section: 'peptides',
@@ -1579,7 +1568,7 @@ export const guides: ResearchArticle[] = [
     tags: ["follistatin-344", "mgf", "mechano-growth-factor", "myostatin", "igf-1ec", "comparison", "muscle", "growth-hormone"],
   },
   {
-    title: "How to Verify a Selank Supplier in the UK: Six Checks",
+    title: "How to Verify a Selank Supplier in the UK: Six Checks — UK Guide",
     desc: "How to verify a Selank vendor in the UK: batch-matched COAs, named testing labs and research-use labelling before ordering, plus why a nasal spray is not a vial",
     category: "Articles",
     section: "research-hub",
@@ -1590,7 +1579,7 @@ export const guides: ResearchArticle[] = [
     tags: ["selank", "suppliers", "uk", "verify", "certificate-of-analysis", "tuftsin", "anxiolytic", "research-hub"],
   },
   {
-    title: "Skin and Hair Peptide Suppliers UK: Copper Peptides, Cosmetic Peptides and the Presentation Trap",
+    title: "Skin and Hair Peptide Suppliers UK: Copper Peptides, Cosmetic Peptides",
     desc: "A grouped supplier guide to the skin, hair and cosmetic peptide category \u2014 94 vendors stocking GHK-Cu across 130 listings, SNAP-8 as a topical cosmetic ingredient rather than an injectable, and the melanocortin peptides that ride along in the same catalogues. Why the category's strongest molecule is its cheapest, how to tell a research vial from a cosmetic serum, and the 54x spread that makes GHK-Cu the widest-priced compound on the site.",
     category: "Guide",
     section: "research-hub",
@@ -1601,7 +1590,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "copper-peptide", "skin", "hair", "snap-8", "acetyl-octapeptide-3", "melanotan", "suppliers", "uk", "cosmetic", "anti-aging", "collagen"],
   },
   {
-    title: "UK Peptide Price Comparison: 102 Vendors, 158 Compounds, 3,354 Listings",
+    title: "UK Peptide Price Comparison: 102 Vendors, 158 Compounds, 3,354",
     desc: "The pillar price comparison for the UK research peptide market. How 3,354 tracked listings from 102 vendors actually price \u2014 why the same molecule carries a 54x spread, why Retatrutide costs six times what GHK-Cu does, why a narrow spread says nothing about quality and a wide one says nothing about value, and the four-step method (fix the tier, price per milligram, check the presentation, price the certificate) that turns a list of numbers into a comparison.",
     category: "Guide",
     section: "research-hub",
@@ -1613,7 +1602,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide for Weight Loss: What the Phase 3 Data Show — and Why It Is Still Unapproved",
+    title: "Survodutide for Weight Loss: What the Phase 3 Data Show — and Why It",
     desc: "The glucagon/GLP-1 dual agonist that attacks visceral fat and liver fat directly. How the SYNCHRONIZE trials produced up to 16.6% weight loss, a 34% visceral fat reduction and a 63% liver fat reduction, why the glucagon arm is the whole point, and the 19% GI discontinuation rate that is the honest cost of it. Plus the UK research market: five vendors, five listings, £39 to £160.",
     category: "Guide",
     section: "goals",
@@ -1624,7 +1613,7 @@ export const guides: ResearchArticle[] = [
     tags: ["survodutide", "glp-1", "glucagon", "weight-loss", "obesity", "masld", "liver-fat", "visceral-fat", "phsae-3", "synchronize", "for", "metabolic"],
   },
   {
-    title: "Melanotan II Legal Status UK: The MHRA Warning Explained",
+    title: "Melanotan II Legal Status UK: The MHRA Warning Explained — UK Guide",
     desc: "Melanotan II is the most widely supplied peptide in the UK catalogue and carries the most explicit regulatory warning. What the MHRA advisory says about it.",
     category: "Guide",
     section: "research-hub",
@@ -1635,7 +1624,7 @@ export const guides: ResearchArticle[] = [
     tags: ["melanotan-ii", "melanotan-2", "mt-2", "suppliers", "uk", "tanning", "melanocortin", "alpha-msh", "mhra", "safety", "vendors"],
   },
   {
-    title: "KPV for Inflammation: PepT1, NF-kB and the Tripeptide That Is Not Immunosuppressive",
+    title: "KPV for Inflammation: PepT1, NF-kB and the Tripeptide That Is Not",
     desc: "Why a three-amino-acid fragment of alpha-MSH is studied for colitis and IBD. The 2008 Gastroenterology paper that showed KPV enters intestinal cells through the PepT1 transporter and suppresses NF-kB signalling from inside, the 2016 colitis-associated cancer model that extended it, and the honest limits — preclinical only, no human trials. Plus the UK market: 68 vendors from £12.75, and why the 500 mcg listing at £95 is the most expensive KPV on the site.",
     category: "Guide",
     section: "goals",
@@ -1646,7 +1635,7 @@ export const guides: ResearchArticle[] = [
     tags: ["kpv", "inflammation", "colitis", "ibd", "nf-kb", "pept1", "anti-inflammatory", "alpha-msh", "gut-health", "for", "immune"],
   },
   {
-    title: "How to Verify an Epitalon Supplier in the UK: Five Traps",
+    title: "How to Verify an Epitalon Supplier in the UK: Five Traps — UK Guide",
     desc: "How to verify an Epitalon vendor in the UK: five traps that matter more than price on a molecule this cheap, from cosmetic substitutions to mismatched COAs.",
     category: "Guide",
     section: "research-hub",
@@ -1657,7 +1646,7 @@ export const guides: ResearchArticle[] = [
     tags: ["epitalon", "epithalon", "aedg", "suppliers", "uk", "longevity", "telomerase", "telomere", "anti-aging", "pineal", "vendors", "khavinson"],
   },
   {
-    title: "CJC-1295 With DAC vs Without DAC: One Linker, Two Very Different Molecules",
+    title: "CJC-1295 With DAC vs Without DAC: One Linker, Two Very Different",
     desc: "The two compounds sold as CJC-1295 share the same modified GHRH(1-29) backbone. The with-DAC form carries a maleimidopropionic acid linker that bonds covalently to albumin Cys34, taking the half-life from about thirty minutes to 5.8 to 8.1 days. Why pulsatile GH survives the continuous stimulus, why IGF-1 outlasts GH by three days, and the honest caveat that neither trial measured an outcome. Plus the two UK markets: 23 vendors at \u00a316.95 and 33 vendors at \u00a39.95.",
     category: "Guide",
     section: "comparisons",
@@ -1668,7 +1657,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cjc-1295", "cjc-1295-dac", "cjc-1295-no-dac", "ghrh", "growth-hormone", "dac", "albumin", "half-life", "comparison", "vs", "uk"],
   },
   {
-    title: "Research Peptides Guide: How to Verify a Reagent in a 104-Vendor Market",
+    title: "Research Peptides Guide: How to Verify a Reagent in a 104-Vendor",
     desc: "A research peptide is a regulatory category, not a chemical one \u2014 and the difference determines what quality assurance you can expect. The UK market holds 104 vendors, 158 compounds and 3,409 priced listings, skewed so a handful of compounds hold most of the supply. The four independent verification checks \u2014 mass-spectrometry identity, HPLC purity with a stated method, batch matching, and presentation \u2014 plus the storage and stability rules and the plain regulatory position under the Human Medicines Regulations 2012.",
     category: "Guide",
     section: "research-hub",
@@ -1688,7 +1677,7 @@ export const guides: ResearchArticle[] = [
     tags: ["tb-500", "suppliers", "recovery", "thymosin-beta-4"],
   },
   {
-    title: "Cardiogen Research Summary: AEDR, p53 and the Khavinson Cardiac Bioregulator",
+    title: "Cardiogen Research Summary: AEDR, p53 and the Khavinson Cardiac",
     desc: "Research summary of Cardiogen (AEDR), the heart-targeted Khavinson tetrapeptide \u2014 its epigenetic mechanism, cardiac findings, and the unresolved p53 safety question.",
     category: "Compound Profiles",
     section: "peptides",
@@ -1698,7 +1687,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cardiogen", "aedr", "cardiac", "bioregulator", "longevity"],
   },
   {
-    title: "P21 vs Semax: Neurogenesis Hypothesis vs Clinical History",
+    title: "P21 vs Semax: Neurogenesis Hypothesis vs Clinical History — UK Guide",
     desc: "A head-to-head comparison of P21 (P021), a CNTF-derived neurotrophic peptide with a single-laboratory evidence base, and Semax, a synthetic ACTH(4-10) analogue with decades of Russian clinical use. Mechanism, evidence quality, and the UK supply and price picture for both.",
     category: "Articles",
     section: "comparisons",
@@ -1726,7 +1715,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cheapest", "price", "value", "uk", "directory", "ghk-cu", "pillar"],
   },
 {
-    title: 'Buy Tirzepatide UK: The Two Markets, the Legal Line and What You Are Actually Paying For',
+    title: 'Buy Tirzepatide UK: The Two Markets, the Legal Line and What You Are',
     desc: 'A buyer\\u2019s guide to tirzepatide in the UK, where the same name covers a licensed prescription medicine and a research-grade laboratory reagent. Covers the MHRA position on Mounjaro, the Human Medicines Regulations 2012 boundary that makes research-use-only labelling load-bearing, why the research market runs from GBP 14.75 to GBP 345.00 across 90 listings and 36 vendors, vial-size economics, and the five verification questions that separate a documented reagent from an anonymous PDF.',
     category: 'Guide',
     section: 'research-hub',
@@ -1737,7 +1726,7 @@ export const guides: ResearchArticle[] = [
     tags: ['tirzepatide', 'buy', 'uk', 'mounjaro', 'prescription', 'research-use-only', 'legal', 'mhra', 'glp-1', 'gip', 'price-comparison', 'coa'],
   },
   {
-    title: 'Retatrutide Suppliers UK: 55 Vendors, 138 Listings and a 27x Price Range',
+    title: 'Retatrutide Suppliers UK: 55 Vendors, 138 Listings and a 27x Price',
     desc: 'A supplier guide to the largest unlicensed GLP-1 market in the UK. Retatrutide has no marketing authorisation anywhere, no reference price and no regulatory floor, which is why 138 listings across 55 vendors span GBP 18.45 to GBP 489.00 without any product-level explanation. Covers why supply ran ahead of the evidence, the bimodal price distribution, identity-versus-purity testing, why pen presentations signal a vendor outside the reagent lane, and how the vendor count compares to tirzepatide.',
     category: 'Guide',
     section: 'research-hub',
@@ -1748,7 +1737,7 @@ export const guides: ResearchArticle[] = [
     tags: ['retatrutide', 'suppliers', 'uk', 'glp-1', 'triple-agonist', 'unlicensed', 'mhra', 'price-comparison', 'verification', 'coa', 'research-use-only'],
   },
   {
-    title: 'PT-141 vs Melanotan II: One Backbone, Two Receptor Profiles',
+    title: 'PT-141 vs Melanotan II: One Backbone, Two Receptor Profiles — UK Guide',
     desc: 'A head-to-head on two compounds that share the identical cyclic heptapeptide backbone at 1,024.2 g/mol and are separated almost entirely by melanocortin receptor selectivity. Melanotan II is non-selective across MC1R to MC5R, which is why it tans. PT-141 was developed to favour MC3R and MC4R over MC1R, which is why it does not. Covers the RECONNECT phase 3 trials and the FDA approval of bremelanotide as Vyleesi, Melanotan II\\u2019s unapproved status and documented label-mismatch problem, and the two UK supply pictures.',
     category: 'Articles',
     section: 'comparisons',
@@ -1760,7 +1749,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: 'KPV Cost Per mg UK: What a Tripeptide Should Actually Cost',
+    title: 'KPV Cost Per mg UK: What a Tripeptide Should Actually Cost — UK Guide',
     desc: 'Why a three-amino-acid KPV peptide spans £12.75 to £199.99 for the same 10mg vial, how to work out cost per milligram across 69 listings, and where the ceiling.',
     category: 'Guide',
     section: 'research-hub',
@@ -1771,7 +1760,7 @@ export const guides: ResearchArticle[] = [
     tags: ['kpv', 'buy', 'uk', 'tripeptide', 'coa', 'suppliers', 'price'],
   },
   {
-    title: 'AOD-9604 vs MOTS-c: Two Metabolic Fragments Compared',
+    title: 'AOD-9604 vs MOTS-c: Two Metabolic Fragments Compared — UK Guide',
     desc: 'AOD-9604 is a fragment of human growth hormone; MOTS-c is encoded in mitochondrial DNA. A head-to-head comparison of mechanism, evidence base, and UK price — and why neither is anchored to a licensed product.',
     category: 'Articles',
     section: 'comparisons',
@@ -1793,7 +1782,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide Deep Dive: The Glucagon-Biased Dual Agonist",
+    title: "Survodutide Deep Dive: The Glucagon-Biased Dual Agonist — UK Guide",
     desc: "A full research review of survodutide (BI 456906) - how an oxyntomodulin analogue engineered to bias the glucagon receptor differs from every incretin drug before it, the 2026 SYNCHRONIZE-1 and SYNCHRONIZE-2 phase 3 results at week 76, the phase 2 MASH data and why the 6 mg arm underperformed, the mediation question that decides whether the liver benefit is a real mechanism, and the five-vendor UK research supply picture from GBP 39.00 to GBP 160.00.",
     category: "Compound Profiles",
     section: "peptides",
@@ -1804,7 +1793,7 @@ export const guides: ResearchArticle[] = [
     tags: ["survodutide", "bi-456906", "glucagon", "gcg", "glp-1", "dual-agonist", "synchronize", "mash", "deep-dive"],
   },
   {
-    title: "Follistatin 344 Suppliers UK: A Protein Sold Like a Peptide",
+    title: "Follistatin 344 Suppliers UK: A Protein Sold Like a Peptide — UK Guide",
     desc: "A UK supplier guide to follistatin 344 - why a 344-residue recombinant glycoprotein cannot be verified the way a 5 mg synthetic peptide can, the 11 vendors and 7.6-fold price spread, what a real certificate of analysis requires for an expressed protein (purity by method, endotoxin, lot traceability), the published central serous chorioretinopathy signal, and why there is no bioactivity assay to ask for.",
     category: "Guide",
     section: "research-hub",
@@ -1816,7 +1805,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Cardiogen vs BPC-157: Two Heart Research Peptides, Two Very Different Paper Trails",
+    title: "Cardiogen vs BPC-157: Two Heart Research Peptides, Two Very Different",
     desc: "A head-to-head comparison of Cardiogen and BPC-157 for cardiac research - why the two compounds are grouped in the same vendor category despite sitting at opposite ends of the evidence curve. Covers BPC-157's multi-lab, internationally indexed preclinical literature (VEGFR2, angiogenesis, tendon fibroblast work) against Cardiogen's single-programme organotypic tissue-culture base in the Russian gerontology tradition, with market data on 133 BPC-157 listings versus 3 Cardiogen listings and the practical problem of verifying a compound with no published sequence.",
     category: "Guide",
     section: "comparisons",
@@ -1827,7 +1816,7 @@ export const guides: ResearchArticle[] = [
     tags: ["cardiogen", "bpc-157", "comparison", "cardiac", "heart", "bioregulator", "khavinson", "evidence"],
   },
   {
-    title: "Longevity Peptide Suppliers UK: 26 Compounds, 716 Listings, Three Different Markets",
+    title: "Longevity Peptide Suppliers UK: 26 Compounds, 716 Listings, Three",
     desc: "A UK supplier guide to the longevity and anti-ageing research peptide category - why it is actually three distinct markets (compounds with replicated biology, the single-programme bioregulator family, and single-source novelties), the 54x price spread on GHK-Cu and why wide spreads signal a consumer channel rather than a quality difference, which vendors specialise in the thin compounds nobody else stocks, and the five verification questions to ask before buying.",
     category: "Guide",
     section: "research-hub",
@@ -1847,7 +1836,7 @@ export const guides: ResearchArticle[] = [
     tags: ["purity", "hplc", "mass-spectrometry", "endotoxin", "coa", "quality", "analytical", "verification"],
   },
   {
-    title: "GLOW Peptide UK: The GHK-Cu, BPC-157 and TB-500 Blend",
+    title: "GLOW Peptide UK: The GHK-Cu, BPC-157 and TB-500 Blend — UK Guide",
     desc: "A UK guide to the GLOW peptide blend of GHK-Cu, BPC-157 and TB-500. What is in the vial, why the stated masses across these listings do not reconcile, the reconstitution problem three peptides in one vial creates, and the certificate checks that matter when three compounds share one cake.",
     category: "Guide",
     section: "research-hub",
@@ -1858,7 +1847,7 @@ export const guides: ResearchArticle[] = [
     tags: ["glow", "ghk-cu", "bpc-157", "tb-500", "blend", "uk", "suppliers", "coa", "skin", "collagen"],
   },
   {
-    title: "Peptide Suppliers UK: The Full Landscape, Not One Aisle",
+    title: "Peptide Suppliers UK: The Full Landscape, Not One Aisle — UK Guide",
     desc: "A structural guide to the UK research peptide supplier market - how vendor catalogues, pricing and documentation really distribute across the 100+ suppliers tracked on ViralPeps, why niche guides overstate the specialists, and the four questions that separate a broad vendor from a reliable one.",
     category: "Guide",
     section: "research-hub",
@@ -1868,7 +1857,7 @@ export const guides: ResearchArticle[] = [
     tags: ["suppliers", "uk", "vendors", "market", "comparison", "catalogue", "coa", "trust-score"],
   },
   {
-    title: "Pure Peptides UK: Purity, HPLC and COA Verification",
+    title: "Pure Peptides UK: Purity, HPLC and COA Verification — UK Guide",
     desc: "What 'pure peptides' should mean in the UK research market - how reverse-phase HPLC reports purity, what mass spectrometry adds, how to reconcile a certificate against a sequence, and the product-side signs of an underdosed vial that no certificate will catch.",
     category: "Guide",
     section: "research-hub",
@@ -1879,7 +1868,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: 'GHK-Cu vs AHK-Cu: One Residue, Two Very Different Markets',
+    title: 'GHK-Cu vs AHK-Cu: One Residue, Two Very Different Markets — UK Guide',
     desc: 'The two copper tripeptides sold side by side on every UK shelf differ by a single amino acid — glycine in GHK-Cu, alanine in AHK-Cu. A head-to-head on what that residue changes, why the copper-binding end is identical, why 143 GHK-Cu listings sit against 17 for AHK-Cu, why the more expensive compound is the less characterised one, and the verification problem created by AHK-Cu having no CAS number and no published complex mass.',
     category: 'Articles',
     section: 'comparisons',
@@ -1890,7 +1879,7 @@ export const guides: ResearchArticle[] = [
     tags: ['ghk-cu', 'ahk-cu', 'copper-peptide', 'copper-tripeptide', 'comparison', 'vs', 'collagen', 'skin', 'hair', 'uk', 'prices'],
   },
   {
-    title: 'TB-500 Deep Dive: One Fragment, Four Names, Three Molecules',
+    title: 'TB-500 Deep Dive: One Fragment, Four Names, Three Molecules — UK Guide',
     desc: 'TB-500 is sold as thymosin beta-4, TB4, Tbeta4 and TB-500 — and those names describe a 43-residue protein, a 17-residue fragment and a 7-residue fragment. The actin-binding mechanism, the LKKTETQ motif at residues 17-23, what the equine anti-doping work established about the real TB-500 product, the phase I safety and venous-ulcer and dry-eye trial data, the Ac-SDKP degradation pathway, and how to use the certificate of analysis mass to tell which molecule a UK listing actually contains. 88 vendors, 118 listings, from GBP 11.95.',
     category: 'Guide',
     section: 'peptides',
@@ -1923,7 +1912,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide Suppliers UK: Five Vendors, a 4x Price Spread and the Verification Problem",
+    title: "Survodutide Suppliers UK: Five Vendors, a 4x Price Spread and the",
     desc: "A supplier guide to survodutide in the UK \\u2014 5 tracked vendors and 5 listings, from GBP 39.00 to GBP 160.00 for an identical 10 mg vial. Why the thinnest supply line in the incretin market cannot discipline its own prices, what five vendors costs the buyer in substitution and feedback, the five specification checks that separate a real listing from a relabelled one, and why the phase 3 evidence says nothing about the vial.",
     category: "Articles",
     section: "research-hub",
@@ -1934,7 +1923,7 @@ export const guides: ResearchArticle[] = [
     tags: ["survodutide", "suppliers", "uk", "sourcing", "verification", "coa", "gcgr", "glp-1", "incretin", "bi-456906", "price-comparison", "research-hub"],
   },
   {
-    title: "Epitalon Cost Per mg UK: Why the 18x Spread Is Fiction",
+    title: "Epitalon Cost Per mg UK: Why the 18x Spread Is Fiction — UK Guide",
     desc: "Epitalon spans 18x on paper but 4.1x once quantity is held constant. How to normalise cost per milligram across 69 UK listings, and which vial size is best.",
     category: "Guide",
     section: "research-hub",
@@ -1945,7 +1934,7 @@ export const guides: ResearchArticle[] = [
     tags: ["epitalon", "epithalon", "aedg", "buy", "uk", "sourcing", "certificate-of-analysis", "longevity", "telomerase", "price-comparison", "research-hub"],
   },
   {
-    title: "Follistatin 344 for Muscle Growth: The Brake, and the Letter Nobody Mentions",
+    title: "Follistatin 344 for Muscle Growth: The Brake, and the Letter Nobody",
     desc: "Follistatin does not build muscle \\u2014 it removes the myostatin brake. A goal article on what the mechanism actually is, why every successful hypertrophy experiment used genetic manipulation rather than injected protein, the ACE-083 work showing the effect is local, and the one human trial whose functional result was formally contested in Molecular Therapy. Plus the 7.6x UK price spread and what a protein-appropriate certificate has to contain.",
     category: "Articles",
     section: "goals",
@@ -1956,7 +1945,7 @@ export const guides: ResearchArticle[] = [
     tags: ["follistatin-344", "fst-344", "myostatin", "muscle-growth", "goals", "gdf-8", "activin", "ibm", "gene-therapy", "ace-083", "recombinant-protein", "sourcing"],
   },
   {
-    title: "MOTS-c Suppliers UK: 93 Vendors and a Price List That Ranks the Wrong Vial First",
+    title: "MOTS-c Suppliers UK: 93 Vendors and a Price List That Ranks the Wrong",
     desc: "MOTS-c is one of the best-supplied peptides in the UK \u2014 93 vendors, 127 listings \u2014 and the cheapest sticker price in the market is a 5 mg vial that costs more per milligram than most 40 mg listings. A supplier guide to the presentation bands, the 27.4%-style unstated-size problem, the four specification checks that matter on a mitochondrial-encoded peptide, and how to short-list 93 vendors in ten minutes.",
     category: "Guide",
     section: "research-hub",
@@ -1977,7 +1966,7 @@ export const guides: ResearchArticle[] = [
     tags: ["buy", "research-peptides", "uk", "procurement", "sourcing", "certificate-of-analysis", "cost-per-milligram", "price-comparison", "research-use-only", "mhra", "research-hub"],
   },
   {
-    title: "The Staircase of Vial Sizes: Why the Cheapest Peptide Is Almost Never the Cheapest Peptide",
+    title: "The Staircase of Vial Sizes: Why the Cheapest Peptide Is Almost Never",
     desc: "Across 3,580 listings and 67 testable compounds, the cheapest sticker price is not the cheapest per milligram on 49 of them \u2014 a median penalty of 2.0x, and 13x on GHK-Cu. The economics of filling a vial, why cheap peptides are distorted most, why multi-vial packs are the most misread format in the market, and the 27.4% of listings you cannot price at all.",
     category: "Guide",
     section: "research-hub",
@@ -1988,7 +1977,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Thymosin Alpha-1 Research Guide: The 42-Dalton Tell",
+    title: "Thymosin Alpha-1 Research Guide: The 42-Dalton Tell — UK Guide",
     desc: "A 28-residue fragment where N-terminal acetylation is the key identity test. TLR2/9 signalling, dendritic-cell IDO, and the phase 3 sepsis trial that failed.",
     category: "Guide",
     section: "research-hub",
@@ -2000,7 +1989,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Thymosin Alpha-1 UK Price Per mg: 42 Listings",
+    title: "Thymosin Alpha-1 UK Price Per mg: 42 Listings — A UK Research Overview",
     desc: "Vial-size bands for 33 UK listings, a £2.20 to £28.00 per mg spread, why the cheapest sticker is not the cheapest milligram, and the 42-dalton identity check.",
     category: "Guide",
     section: "research-hub",
@@ -2012,7 +2001,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "IGF-1 LR3 Research Guide: The Half-Life That Went Backwards",
+    title: "IGF-1 LR3 Research Guide: The Half-Life That Went Backwards — UK Guide",
     desc: "An 83-residue IGF-1 analogue whose potency comes from bioavailability, not duration. It corrects the 20-30 hour half-life claim the ranking pages all repeat.",
     category: "Guide",
     section: "research-hub",
@@ -2024,7 +2013,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "IGF-1 LR3 UK Price Per mg: 62 Listings",
+    title: "IGF-1 LR3 UK Price Per mg: 62 Listings — Evidence, Dosage and Effects",
     desc: "62 UK listings, 45 priceable, £22.00 to £180.00 per mg in the 1mg band. Why a 10x100mcg pack costs 68 times more, and how to read a COA for a protein chain.",
     category: "Guide",
     section: "research-hub",
@@ -2062,7 +2051,7 @@ export const guides: ResearchArticle[] = [
 
 
   {
-    title: "HCG Research Guide: The Hormone With No Molecular Formula",
+    title: "HCG Research Guide: The Hormone With No Molecular Formula — UK Guide",
     desc: "hCG has no molecular formula and no fixed molecular mass. So what is actually in the vial? The measured 5.8-day half-life, and the four molecules sold as hCG.",
     category: "Guide",
     section: "research-hub",
@@ -2074,7 +2063,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "HCG UK Price Per IU: 10 Listings, One Broken Column",
+    title: "HCG UK Price Per IU: 10 Listings, One Broken Column — UK Guide",
     desc: "Ten UK listings priced in IU, because hCG has no mass to divide by at all. The market spans just 2.2 times, and the 10,000 IU vial halves the rate per unit.",
     category: "Guide",
     section: "research-hub",
@@ -2086,7 +2075,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "GHRP-2 Research Guide: The Peptide That Became a Blood Test",
+    title: "GHRP-2 Research Guide: The Peptide That Became a Blood Test — UK Guide",
     desc: "GHRP-2's evidence base is diagnostic, not therapeutic. The 4.5-fold vs 79-fold GHRH-receptor result, the five-day attenuation study, and the 3x potency myth.",
     category: "Guide",
     section: "research-hub",
@@ -2098,7 +2087,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "GHRP-2 UK Price Per mg: £1.00 to £4.45, One Premium Trick",
+    title: "GHRP-2 UK Price Per mg: £1.00 to £4.45, One Premium Trick — UK Guide",
     desc: "33 UK listings but only 27 state a mass. Sticker prices span 5.7x and per-mg just 4.5x, and one vendor sells the same 5mg vial at two very different prices.",
     category: "Guide",
     section: "research-hub",
@@ -2110,7 +2099,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "DSIP Research Guide: A Receptor Nobody Ever Found",
+    title: "DSIP Research Guide: A Receptor Nobody Ever Found — Research Overview",
     desc: "DSIP's three human sleep trials all concluded the effect was weak. What the 1978 sequence, the receptor vacuum and the aggregation problem actually show.",
     category: "Guide",
     section: "research-hub",
@@ -2122,7 +2111,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "DSIP UK Price Per mg: £2.00 to £4.99, Not £9.99 to £199.99",
+    title: "DSIP UK Price Per mg: £2.00 to £4.99, Not £9.99 to £199.99 — UK Guide",
     desc: "Twenty-nine UK vendors sell 5 mg DSIP. Per milligram the real spread is 2.5-fold, and the biggest premium in the market is the pen, not the peptide.",
     category: "Guide",
     section: "research-hub",
@@ -2134,7 +2123,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "AICAR Research Guide: A Nucleoside, Not a Peptide",
+    title: "AICAR Research Guide: A Nucleoside, Not a Peptide — Research Overview",
     desc: "AICAR is sold as a peptide and is not one. Two CAS numbers for two molecules, and the only large human trial was stopped for futility after 3,080 patients.",
     category: "Guide",
     section: "research-hub",
@@ -2146,7 +2135,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "AICAR UK Price Per mg: 29p to 80p, Pack Size Rules",
+    title: "AICAR UK Price Per mg: 29p to 80p, Pack Size Rules — Research Overview",
     desc: "Eleven UK AICAR listings span £16.95 to £39.99 for 50 mg. Per milligram the spread is 2.8-fold, and the 100 mg vials are quietly the best value.",
     category: "Guide",
     section: "research-hub",
@@ -2158,7 +2147,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Hexarelin Research Guide: Two Receptors, One Rat Story",
+    title: "Hexarelin Research Guide: Two Receptors, One Rat Story — UK Guide",
     desc: "The GH arm was measured in humans in 1994 and holds up. The cardiac arm is rodent work on a receptor that constricts coronary arteries. What each shows.",
     category: "Guide",
     section: "research-hub",
@@ -2170,7 +2159,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Hexarelin UK Price Per mg: £3.95 to £20, Pack Size Wins",
+    title: "Hexarelin UK Price Per mg: £3.95 to £20, Pack Size Wins — UK Guide",
     desc: "Sixteen UK hexarelin listings across four pack sizes span £3.95 to £20.00 per milligram. The 5 mg vial is the efficient unit, not the cheapest sticker.",
     category: "Guide",
     section: "research-hub",
@@ -2182,7 +2171,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "SNAP-8 Research Guide: Assembly Blocker, Not a Dissolver",
+    title: "SNAP-8 Research Guide: Assembly Blocker, Not a Dissolver — UK Guide",
     desc: "SNAP-8 stops the SNARE complex being built, not breaking it apart. Both human trials used multi-ingredient patches. Where the evidence stops.",
     category: "Guide",
     section: "research-hub",
@@ -2194,7 +2183,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "SNAP-8 UK Price Per mg: £1.43 to £3.00, One Pack Size",
+    title: "SNAP-8 UK Price Per mg: £1.43 to £3.00, One Pack Size — UK Guide",
     desc: "Eighteen UK SNAP-8 vials all sell 10 mg, so the 2.1× spread is pure vendor pricing. What a certificate should resolve, and why averages mislead.",
     category: "Guide",
     section: "research-hub",
@@ -2206,7 +2195,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "HMG Research Guide: No CAS, No Formula, No MW",
+    title: "HMG Research Guide: No CAS, No Formula, No MW — A UK Research Overview",
     desc: "HMG is a urinary extract with no CAS, formula or molecular weight, and its LH activity is mostly hCG. What a 2024 composition analysis changes for research use.",
     category: "Guide",
     section: "research-hub",
@@ -2218,7 +2207,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "HMG UK Price Per IU: £36.00 to £60.00, One Supplier",
+    title: "HMG UK Price Per IU: £36.00 to £60.00, One Supplier — UK Guide",
     desc: "Two UK HMG listings, one supplier, £0.48 to £0.80 per IU. Why HMG is priced per IU not per mg, what the £24 pen premium buys, and what a spec should state.",
     category: "Guide",
     section: "research-hub",
@@ -2230,7 +2219,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "KLOW Research Guide",
+    title: "KLOW Research Guide: Evidence, Dosage and UK Supplier Pricing",
     desc: "KLOW is a four-peptide formulation with no CAS or formula of its own. Verified identity for BPC-157, GHK-Cu, TB-500 and KPV, and what the blend does not show.",
     category: "Guide",
     section: "research-hub",
@@ -2242,7 +2231,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "KLOW UK Price Per mg: £52.00 to £143.20",
+    title: "KLOW UK Price Per mg: £52.00 to £143.20 — Evidence, Dosage and Effects",
     desc: "Sixty-five UK KLOW sources, £0.65 to £1.79 per mg for an identical 80 mg blend. Why the spread exists, how to read a blend COA, and what a fair price looks like.",
     category: "Guide",
     section: "research-hub",
@@ -2254,7 +2243,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Mazdutide Research Guide: Trials and Identity",
+    title: "Mazdutide Research Guide: Trials and Identity — A UK Research Overview",
     desc: "Two China approvals and five phase 3 trials — none on a research vial. PubChem-verified identity, the unpublished sequence, and what the data cannot show.",
     category: "Guide",
     section: "research-hub",
@@ -2266,7 +2255,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Mazdutide UK Price Per mg",
+    title: "Mazdutide UK Price Per mg — Evidence, Dosage and UK Suppliers",
     desc: "Eight UK mazdutide listings, all 10 mg, from £27.99 to £110.99 — £2.80 to £11.10 per mg. Why the spread exists and how to read a lot-specific COA first.",
     category: "Guide",
     section: "research-hub",
@@ -2278,7 +2267,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide vs Mazdutide: Two Glucagon Dual Agonists",
+    title: "Survodutide vs Mazdutide: Two Glucagon Dual Agonists — UK Guide",
     desc: "Survodutide vs mazdutide: SYNCHRONIZE-1 ran 76 weeks, GLORY-1 ran 48. What the estimands hide, where liver data favours one, and why no winner exists.",
     category: "Guide",
     section: "comparisons",
@@ -2290,7 +2279,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Tirzepatide vs Mazdutide: GIP/GLP-1 Against GLP-1/Glucagon",
+    title: "Tirzepatide vs Mazdutide: GIP/GLP-1 Against GLP-1/Glucagon — UK Guide",
     desc: "Tirzepatide vs mazdutide: 20.9% at 72 weeks is not comparable with 14.01% at 48. Why the estimands differ, and the one near-matched trial pair nobody quotes.",
     category: "Guide",
     section: "comparisons",
@@ -2302,7 +2291,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "GHK-Cu Skin Results: One Trial, 13 Patients, No Difference",
+    title: "GHK-Cu Skin Results: One Trial, 13 Patients, No Difference — UK Guide",
     desc: "GHK-Cu skin results: one randomised human trial with 13 patients and null objective endpoints, rabbit wound data, and a gene screen mistaken for an outcome.",
     category: "Guide",
     section: "goals",
@@ -2313,7 +2302,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "copper-peptide", "skin", "collagen", "wound-healing", "gene-expression", "evidence", "laser-resurfacing", "pubchem"],
   },
   {
-    title: "GHK-Cu vs Retinol: A Comparison the Evidence Cannot Settle",
+    title: "GHK-Cu vs Retinol: A Comparison the Evidence Cannot Settle — UK Guide",
     desc: "GHK-Cu vs retinol compared on verified molecular identity, receptor route and trial design, and why the single head-to-head study cannot be found on MEDLINE.",
     category: "Guide",
     section: "comparisons",
@@ -2325,7 +2314,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Mazdutide vs Semaglutide: Why DREAMS-3 Cannot Settle It",
+    title: "Mazdutide vs Semaglutide: Why DREAMS-3 Cannot Settle It — UK Guide",
     desc: "Mazdutide vs semaglutide: the DREAMS-3 head-to-head has published no efficacy result. What GLORY-1 and STEP 1 really show, and why the dose chosen matters.",
     category: "Guide",
     section: "comparisons",
@@ -2336,7 +2325,7 @@ export const guides: ResearchArticle[] = [
     tags: ["mazdutide", "semaglutide", "comparison", "glp-1", "glucagon", "dreams-3", "estimand", "glory", "step-1"],
   },
   {
-    title: "Gonadorelin Research Guide: GnRH Pharmacology",
+    title: "Gonadorelin Research Guide: GnRH Pharmacology — A UK Research Overview",
     desc: "The native GnRH decapeptide, PubChem-verified identity, and why delivery pattern rather than dose decides whether it drives or suppresses the reproductive axis.",
     category: "Guide",
     section: "research-hub",
@@ -2348,7 +2337,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Gonadorelin UK Price Per mg",
+    title: "Gonadorelin UK Price Per mg — Evidence, Dosage and UK Suppliers",
     desc: "Six UK gonadorelin listings from \u00a39.75 to \u00a342.99 \u2014 \u00a34.88 to \u00a38.60 per mg. Why the spread is vial size, and how to read a lot-specific COA.",
     category: "Guide",
     section: "research-hub",
@@ -2360,7 +2349,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "GHRP-6 Research Guide: The Original Secretagogue",
+    title: "GHRP-6 Research Guide: The Original Secretagogue — Evidence and Dosage",
     desc: "GHRP-6 was designed before anyone knew its receptor. PubChem-verified identity, the ACTH/cortisol bundle, and where the evidence stops.",
     category: "Guide",
     section: "research-hub",
@@ -2372,7 +2361,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "GHRP-6 UK Price Per mg",
+    title: "GHRP-6 UK Price Per mg: Evidence, Dosage and UK Supplier Pricing",
     desc: "Thirty-two UK GHRP-6 listings, £7.95 to £49.99 for 5 mg — £1.59 to £10.00 per mg. Why the spread exists and how to read a lot-matched COA.",
     category: "Guide",
     section: "research-hub",
@@ -2384,7 +2373,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Pramipexole Research Guide: The Not-A-Peptide",
+    title: "Pramipexole Research Guide: The Not-A-Peptide — A UK Research Overview",
     desc: "A licence-only D2/D3 agonist sold beside peptides. Verified identity, the 5-fold D3 figure that replaces the wrong one, and a failed phase 3 ALS programme.",
     category: "Guide",
     section: "research-hub",
@@ -2396,7 +2385,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Pramipexole UK Price Per mg",
+    title: "Pramipexole UK Price Per mg — Evidence, Dosage and UK Suppliers",
     desc: "No UK supplier stocks it — pramipexole is prescription-only here. Verified tablet prices of £0.19–£0.55 per 0.088 mg, and the base-to-salt 1.43× arithmetic.",
     category: "Guide",
     section: "research-hub",
@@ -2408,7 +2397,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Pinealon Research Guide: The EDR Tripeptide",
+    title: "Pinealon Research Guide: The EDR Tripeptide — A UK Research Overview",
     desc: "Verified identity for the Glu-Asp-Arg tripeptide, the net-charge error that rival pages make, one internal negative result, and the 2023 transporter screen.",
     category: "Guide",
     section: "research-hub",
@@ -2420,7 +2409,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Pinealon UK Price Per mg: What a Vial Costs",
+    title: "Pinealon UK Price Per mg: What a Vial Costs — A UK Research Overview",
     desc: "19 identical 10 mg vials priced £17.50 to £40.00, with a median of £2.70 per milligram, and why the 20 mg fill can still beat most of the smaller listings.",
     category: "Guide",
     section: "research-hub",
@@ -2432,7 +2421,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Glutathione Research Guide: GSH and the Trials",
+    title: "Glutathione Research Guide: GSH and the Trials — Evidence and Dosage",
     desc: "Verified identity for the gamma-linked tripeptide, the mechanism in three enzyme systems, and the two null randomised trials that competitor pages never report.",
     category: "Guide",
     section: "research-hub",
@@ -2444,7 +2433,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Glutathione UK Price Per mg: 1500 mg Vials",
+    title: "Glutathione UK Price Per mg: 1500 mg Vials — Evidence, Dosage and Data",
     desc: "20 UK 1500 mg glutathione vials priced from £19.99 to £89.00, a median of £26.32 per gram, and what a fair price looks like at each of the four fill sizes.",
     category: "Guide",
     section: "research-hub",
@@ -2456,7 +2445,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Humanin Research Guide: Identity, Mechanism, Evidence",
+    title: "Humanin Research Guide: Identity, Mechanism, Evidence — UK Guide",
     desc: "Verified identity for the 24-amino-acid mitochondrial peptide, the FPRL1 receptor, and why no human trial exists — including the errors top pages copy.",
     category: "Guide",
     section: "research-hub",
@@ -2468,7 +2457,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Humanin UK Price Per mg: A Market of Two",
+    title: "Humanin UK Price Per mg: A Market of Two — Evidence, Dosage and Data",
     desc: "Two UK humanin listings — £49.00 to £80.00 per 10 mg. Why the spread is what it is, the 2687.2 vs 2801.3 COA trap, and what a fair price looks like.",
     category: "Guide",
     section: "research-hub",
@@ -2480,7 +2469,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Adamax Research Guide: Identity and a 48-Da Trap",
+    title: "Adamax Research Guide: Identity and a 48-Da Trap — Evidence and Dosage",
     desc: "The ~1032 Da adamantyl Semax analogue has no CAS, no PubChem record and zero published studies. See the formula that does not compute, and the 984 vs 1032 trap.",
     category: "Guide",
     section: "research-hub",
@@ -2492,7 +2481,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Adamax UK Price Per mg: Ten Listings, Two Bands",
+    title: "Adamax UK Price Per mg: Ten Listings, Two Bands — Evidence and Dosage",
     desc: "Ten UK Adamax listings, £4.30 to £10.00 per mg. Why the 10 mg band is so tight, why a 5 mg vial can cost more, and the 1032 vs 984 COA check worth running.",
     category: "Guide",
     section: "research-hub",
@@ -2504,7 +2493,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "VIP Research Guide: The Two-Minute Problem",
+    title: "VIP Research Guide: The Two-Minute Problem — Evidence, Dosage and Data",
     desc: "Vasoactive intestinal peptide: 28 residues, C-terminal amide, a two-minute half-life. Two UK vendors publish the wrong formula and the biggest trial failed.",
     category: "Guide",
     section: "research-hub",
@@ -2516,7 +2505,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "VIP UK Price Per mg: Two Bands, One Trap",
+    title: "VIP UK Price Per mg: Two Bands, One Trap — Evidence, Dosage and Data",
     desc: "16 UK VIP listings, £2.90 to £11.00 per milligram. Why the 5 mg band costs 78% more per mg than the 10 mg band, and the formula two UK suppliers get wrong.",
     category: "Guide",
     section: "research-hub",
@@ -2528,7 +2517,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Tirzepatide User Reports: What Users Actually Describe",
+    title: "Tirzepatide User Reports: What Users Actually Describe — UK Guide",
     desc: "Tirzepatide user reports checked against the trials: 410,198 posts analysed, why 43.5% is not a rate, and the lean mass figures that no forum thread carries.",
     category: "Guide",
     section: "peptides",
@@ -2540,7 +2529,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Retatrutide User Reports: What the Threads Say",
+    title: "Retatrutide User Reports: What the Threads Say — Evidence and Dosage",
     desc: "Retatrutide user reports against 150,000 screened posts: why increased appetite topped the symptom list, and what threads describe that trials never measured.",
     category: "Guide",
     section: "peptides",
@@ -2552,7 +2541,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Retatrutide Fat Loss: What the Trial Data Measured",
+    title: "Retatrutide Fat Loss: What the Trial Data Measured — Research Overview",
     desc: "Retatrutide fat loss results: the 24.2% figure was a secondary endpoint. What the 24-week primary showed, and where body-composition data actually comes from.",
     category: "Guide",
     section: "goals",
@@ -2564,7 +2553,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Tirzepatide Fat Loss: Muscle Retention and What Changed",
+    title: "Tirzepatide Fat Loss: Muscle Retention and What Changed — UK Guide",
     desc: "Tirzepatide fat loss data: the 75/25 fat-to-lean split came from a 160-person substudy, and placebo showed the same ratio. What a DXA scan did and did not show.",
     category: "Guide",
     section: "goals",
@@ -2576,7 +2565,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide User Reports: Five Vendors, Few Voices",
+    title: "Survodutide User Reports: Five Vendors, Few Voices — Research Overview",
     desc: "Survodutide user reports examined: under ten real accounts exist, why appetite suppression complaints match the trial's dose curve, and the heart-rate claim nobody can check.",
     category: "Guide",
     section: "peptides",
@@ -2588,7 +2577,7 @@ export const guides: ResearchArticle[] = [
   },
 
   {
-    title: "Survodutide Fat Loss: The Liver Data Beats the Scale",
+    title: "Survodutide Fat Loss: The Liver Data Beats the Scale — UK Guide",
     desc: "Survodutide fat loss results, read by estimand: 13.0% treatment-regimen, 84.2% liver-fat response, a 5,530-person CVOT, and no body-composition data at all.",
     category: "Guide",
     section: "goals",
@@ -2599,7 +2588,7 @@ export const guides: ResearchArticle[] = [
     tags: ["survodutide", "fat-loss", "weight-loss", "glucagon", "glp-1", "estimand", "synchronize", "liver-fat", "masld", "cvot", "body-composition"],
   },
   {
-    title: "Mazdutide Fat Loss: What GLORY-1 and GLORY-2 Recorded",
+    title: "Mazdutide Fat Loss: What GLORY-1 and GLORY-2 Recorded — UK Guide",
     desc: "Mazdutide fat loss, read by estimand: 16mg US phase 2 at −18.1%, a 20% discontinuation rate at that dose, and no body-composition data published at all.",
     category: "Guide",
     section: "goals",
@@ -2610,7 +2599,7 @@ export const guides: ResearchArticle[] = [
     tags: ["mazdutide", "fat-loss", "weight-loss", "glucagon", "glp-1", "estimand", "glory-1", "glory-2", "body-composition", "lean-mass", "ibi362"],
   },
   {
-    title: "Mazdutide User Reports: What Chinese and UK Threads Say",
+    title: "Mazdutide User Reports: What Chinese and UK Threads Say — UK Guide",
     desc: "Mazdutide user reports examined: 22 real accounts, why almost everyone stacks it with tirzepatide, and the heart-rate fear no trial measures.",
     category: "Guide",
     section: "peptides",
@@ -2621,7 +2610,7 @@ export const guides: ResearchArticle[] = [
     tags: ["mazdutide", "user-reports", "ibi362", "glucagon", "glp-1", "forum", "heart-rate", "stacking", "tirzepatide", "pharmacovigilance"],
   },
   {
-    title: "GHK-Cu User Reports: Two Counts and the Trial Nobody Ran",
+    title: "GHK-Cu User Reports: Two Counts and the Trial Nobody Ran — UK Guide",
     desc: "GHK-Cu user reports examined: 528 users counted two different ways, why injection is the least tested route, and the topical hair trial that actually exists.",
     category: "Guide",
     section: "peptides",
@@ -2632,7 +2621,7 @@ export const guides: ResearchArticle[] = [
     tags: ["ghk-cu", "user-reports", "copper-peptide", "skin", "hair", "collagen", "injection", "topical", "forum", "pharmacovigilance"],
   },
   {
-    title: "Semax User Reports: What Focus Threads Actually Describe",
+    title: "Semax User Reports: What Focus Threads Actually Describe — UK Guide",
     desc: "Semax user reports examined: the day-one-then-nothing pattern, stacking that blurs every result, and the Val66Met self-diagnosis users invented with no data.",
     category: "Guide",
     section: "peptides",
@@ -2643,7 +2632,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "user-reports", "nootropic", "bdnf", "focus", "headache", "tolerance", "selank", "val66met", "pharmacovigilance"],
   },
   {
-    title: "Semax Cognitive Benefits: BDNF, Memory and Trial Data",
+    title: "Semax Cognitive Benefits: BDNF, Memory and Trial Data — UK Guide",
     desc: "Semax cognitive benefits: the BDNF and trkB figures come from rats, the fMRI signal from two small imaging studies, and one negative trial most pages hide.",
     category: "Guide",
     section: "goals",
@@ -2665,7 +2654,7 @@ export const guides: ResearchArticle[] = [
     tags: ["selank", "user-reports", "anxiolytic", "calm", "tolerance", "gaba", "tuftsin", "n-acetyl-selank", "pharmacovigilance"],
   },
   {
-    title: "Selank Stress Benefits: What the Comparator Trials Show",
+    title: "Selank Stress Benefits: What the Comparator Trials Show — UK Guide",
     desc: "Selank stress benefits: two Russian benzodiazepine-comparator studies, 45 of 84 genes changed at one hour, and a 2019 paper where BDNF normalised, not rose.",
     category: "Guide",
     section: "goals",
@@ -2676,7 +2665,7 @@ export const guides: ResearchArticle[] = [
     tags: ["selank", "stress", "anxiolytic", "gaba", "medazepam", "phenazepam", "bdnf", "tuftsin", "pubchem"],
   },
   {
-    title: "Oxytocin User Reports: What Users Report vs Trials",
+    title: "Oxytocin User Reports: What Users Report vs Trials — Research Overview",
     desc: "Oxytocin user reports read against the evidence: the modal 'did nothing' spray response, a long account that ends badly, and two failed trust replications.",
     category: "Guide",
     section: "peptides",
@@ -2687,7 +2676,7 @@ export const guides: ResearchArticle[] = [
     tags: ["oxytocin", "user-reports", "nasal-spray", "trust", "replication", "erowid", "cognitive", "pharmacovigilance", "oxytocin-receptor"],
   },
   {
-    title: "Oxytocin Skin and Hair: What the Dermal Papers Measured",
+    title: "Oxytocin Skin and Hair: What the Dermal Papers Measured — UK Guide",
     desc: "Oxytocin skin and hair claims checked against the records: follicloid sprouting at 10 µM, a cell finding that runs backwards, and a 160-person wound trial.",
     category: "Guide",
     section: "goals",
@@ -2709,7 +2698,7 @@ export const guides: ResearchArticle[] = [
     tags: ["retatrutide", "mazdutide", "comparison", "triumph-1", "glory-2", "glucagon", "gip", "estimand", "pubmed", "ruo"],
   },
   {
-    title: "Semax vs Modafinil: Two Routes to the Same Complaint",
+    title: "Semax vs Modafinil: Two Routes to the Same Complaint — UK Guide",
     desc: "Semax vs modafinil compared without a head-to-head trial: rat BDNF mechanism against a licensed wakefulness drug, and what the meta-analysed data shows.",
     category: "Guide",
     section: "comparisons",
@@ -2720,7 +2709,7 @@ export const guides: ResearchArticle[] = [
     tags: ["semax", "modafinil", "comparison", "bdnf", "nootropic", "evidence", "meta-analysis", "pubchem", "ruo"],
   },
   {
-    title: "Selank vs Benzodiazepines: Three Trials, No Placebo Arm",
+    title: "Selank vs Benzodiazepines: Three Trials, No Placebo Arm — UK Guide",
     desc: "Selank vs benzodiazepines: 62 patients against medazepam, 60 against phenazepam, an add-on study and no placebo arm in any of them.",
     category: "Guide",
     section: "comparisons",
@@ -2731,7 +2720,7 @@ export const guides: ResearchArticle[] = [
     tags: ["selank", "benzodiazepines", "medazepam", "phenazepam", "comparison", "gaba", "gaba-a", "anxiolytic", "pubchem", "ruo"],
   },
   {
-    title: "Oxytocin vs Melanotan II: One Drug, One Never Licensed",
+    title: "Oxytocin vs Melanotan II: One Drug, One Never Licensed — UK Guide",
     desc: "Oxytocin vs Melanotan II with no head-to-head trial: 23 men in the Melanotan record, a licensed obstetric drug, and one rat study that links the two compounds.",
     category: "Guide",
     section: "comparisons",

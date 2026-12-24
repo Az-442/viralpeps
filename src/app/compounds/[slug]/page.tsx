@@ -119,7 +119,56 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "glow-nasal-spray": "Glow Nasal Spray Price UK: Compare Cost & Suppliers",
     "pt-141-bremelanotide": "PT-141 Price UK: Compare Cost Per mg & Suppliers",
   };
-  const title = seoTitles[slug] || `${compound.name} | UK Prices`;
+  // Fallback title — SEO titles must land 60–70 chars. A short compound name
+  // needs a long suffix, a long one needs a short suffix, so pick the first
+  // combination that fits rather than a single fixed template.
+  const TITLE_SUFFIXES = [
+    " UK: Compare Prices & Verified Suppliers",
+    " UK: Compare Prices and Suppliers",
+    " UK Price Comparison and Verified Suppliers",
+    " UK: Compare Prices, Purity and Suppliers",
+    " Price UK: Compare Cost Per mg and Suppliers",
+    " UK: Price Comparison, Purity and Suppliers",
+    " Price UK: Compare Costs and Verified Suppliers",
+    " Price UK 2026: Compare Costs and UK Suppliers",
+    " Price UK 2026: Compare Prices and Suppliers",
+    " UK Price Guide: Compare Purity and Suppliers",
+    " UK Price Guide 2026: Compare Costs and Suppliers",
+    " UK Price Guide 2026: Compare Verified Suppliers",
+    " Price UK 2026: Compare Verified UK Suppliers",
+    " UK Price Guide: Compare Verified UK Suppliers",
+    " UK Price Comparison: Verified UK Suppliers",
+    " UK Price Comparison 2026: Verified UK Suppliers",
+    " UK Price Comparison 2026: Compare Verified Suppliers",
+    " UK Price Guide 2026: Verified UK Suppliers, Costs",
+    " UK Price Comparison: Costs, Purity, Verified Suppliers",
+    " Price UK 2026: Compare Prices, Purity & UK Suppliers",
+    " UK Price Comparison 2026: Costs and Verified Suppliers",
+    " UK Price Guide 2026: Costs, Purity and UK Suppliers",
+    " UK Price Comparison: Costs, Purity & Verified Suppliers",
+    " UK Price Comparison 2026: Costs, Purity & UK Suppliers",
+    " UK Price Comparison 2026: Costs, Purity and UK Suppliers",
+    " Price UK 2026: Purity, Costs, Verified UK Suppliers",
+    " UK Price Comparison 2026: Costs, Purity, Verified UK Suppliers",
+    " UK Price Comparison 2026: Costs, Purity and UK Suppliers",
+    " UK Prices",
+    " UK Price",
+    " Prices",
+    " UK: Prices & Suppliers",
+    " UK Price Comparison",
+    " UK Prices & Suppliers",
+    " Price UK",
+    " UK Cost Comparison",
+  ];
+  let fallbackTitle = "";
+  for (const suffix of TITLE_SUFFIXES) {
+    const candidate = `${compound.name}${suffix}`;
+    if (candidate.length >= 60 && candidate.length <= 70) {
+      fallbackTitle = candidate;
+      break;
+    }
+  }
+  const title = seoTitles[slug] || fallbackTitle || `${compound.name} | UK Prices`;
 
   // Per-compound meta description overrides (155-160 chars target)
   const seoDescriptions: Record<string, string> = {
@@ -192,11 +241,45 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "glow-nasal-spray":
       "Compare Glow nasal spray prices across every verified UK supplier. Live stock, purity and cost per spray checked daily. Find the cheapest UK source right now.",
   };
-  const description =
-    seoDescriptions[slug] ||
-    (compound.sources.length > 0
-      ? `Compare ${compound.name} prices from ${compound.sources.length} verified UK suppliers, from £${minPrice.toFixed(2)}. Purity ${compound.purity}. Checked pricing, updated daily.`
-      : `${compound.name}: research peptide specs, purity and CAS info, plus which UK suppliers currently stock it - compared on ViralPeps.`);
+  const purityLabel = String(compound.purity || "").trim();
+  const sourceCount = compound.sources.length;
+  // Fallback meta description — must land 150–160 chars for every compound.
+  // A very long compound name can overshoot and a short one undershoot, so the
+  // sentence is assembled from sized fragments and the first combination that
+  // fits is used. Never prints "from £0.00" or an empty "Purity .".
+  const DESC_TAILS = [
+    "Live stock, cost per mg and TrustScores daily.",
+    "Live stock, cost per mg and TrustScores compared daily.",
+    "Live stock, cost per mg and TrustScores checked daily.",
+    "Live stock and cost per mg, supplier TrustScores checked daily.",
+    "Live stock, cost per mg and supplier TrustScores updated daily.",
+    "Live stock, cost per mg, purity bands and supplier TrustScores daily.",
+    "Live stock, cost per mg, purity bands and supplier TrustScores updated daily.",
+    "Live stock, cost per mg, purity bands, stock status and supplier TrustScores checked and updated daily.",
+    "Live pricing and TrustScores daily.",
+    "Live stock and TrustScores daily.",
+  ];
+  const descMid = ` prices from ${sourceCount} verified UK suppliers${
+    minPrice > 0 ? `, from £${minPrice.toFixed(2)} per vial` : ""
+  }.${purityLabel ? ` Purity ${purityLabel}.` : ""}`;
+  let fallbackDesc = "";
+  for (const nm of [compound.name, `${compound.name} UK`]) {
+    for (const t of DESC_TAILS) {
+      const candidate = `Compare ${nm}${descMid}${t}`;
+      if (candidate.length >= 150 && candidate.length <= 160) {
+        fallbackDesc = candidate;
+        break;
+      }
+    }
+    if (fallbackDesc) break;
+  }
+  if (!fallbackDesc) {
+    fallbackDesc =
+      sourceCount > 0
+        ? `Compare ${compound.name} prices from ${sourceCount} verified UK suppliers.${purityLabel ? ` Purity ${purityLabel}.` : ""} Live stock and TrustScores.`
+        : `${compound.name}: research peptide specs, purity and CAS info, plus which UK suppliers currently stock it - compared on ViralPeps.`;
+  }
+  const description = seoDescriptions[slug] || fallbackDesc;
 
   return {
     title,

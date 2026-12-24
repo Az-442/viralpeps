@@ -213,7 +213,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: "Safety and Tolerability",
-        body: "Tirzepatide has a well-characterised safety profile based on extensive clinical trial data. The most common adverse events are gastrointestinal: nausea (18–33%), diarrhoea (15–22%), vomiting (6–13%), and constipation (7–10%). These are dose-dependent and typically occur during the escalation phase.\n\nSerious adverse events are uncommon but include pancreatitis, gallbladder disease, and severe gastrointestinal events. Tirzepatide carries a boxed warning regarding thyroid C-cell tumours based on animal studies, though relevance to humans is not established.\n\nTirzepatide is strictly for research purposes and must not be administered to humans outside approved indications.",
+        body: "Tirzepatide has a well-characterised safety profile based on extensive clinical trial data. \n\nRelated research: [Tirzepatide Deep Dive 2](/research/tirzepatide-deep-dive-2) [Tirzepatide User Reports](/research/tirzepatide-user-reports) [Tirzepatide Fat Loss Results](/research/tirzepatide-fat-loss-results) [Tirzepatide Suppliers Uk](/research/tirzepatide-suppliers-uk)The most common adverse events are gastrointestinal: nausea (18–33%), diarrhoea (15–22%), vomiting (6–13%), and constipation (7–10%). These are dose-dependent and typically occur during the escalation phase.\n\nSerious adverse events are uncommon but include pancreatitis, gallbladder disease, and severe gastrointestinal events. Tirzepatide carries a boxed warning regarding thyroid C-cell tumours based on animal studies, though relevance to humans is not established.\n\nTirzepatide is strictly for research purposes and must not be administered to humans outside approved indications.",
       },
     ],
     references: [
@@ -328,7 +328,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: "Safety Profile",
-        body: "GHK-Cu has demonstrated a remarkably wide safety margin across multiple animal and human studies. As an endogenous compound naturally present in human plasma, GHK-Cu is well-tolerated at research doses significantly above physiological levels.\n\n**Key safety data points:**\n\n- No observed toxicity in animal studies at doses up to 10× the effective range\n- Human topical studies (0.5–2% creams) show no significant adverse effects beyond mild, transient irritation in some individuals\n- No known drug-drug interactions at research doses\n- Common side effects are limited to injection-site reactions (mild erythema, transient pruritus)\n\n**Age-related decline:** GHK-Cu levels in human plasma decrease from approximately 200 ng/mL at age 20 to approximately 80 ng/mL at age 60. This natural decline has been correlated with reduced wound healing capacity, decreased skin elasticity, and impaired collagen turnover in aging populations — which is the biological rationale for GHK-Cu supplementation in research models.\n\nGHK-Cu is strictly for laboratory research use. Not for human consumption.",
+        body: "GHK-Cu has demonstrated a remarkably wide safety margin across multiple animal and human studies. As an endogenous compound naturally present in human plasma, \n\nRelated research: [Ghkcu Deep Dive](/research/ghkcu-deep-dive) [Ghk Cu User Reports](/research/ghk-cu-user-reports) [Ghk Cu Skin Results](/research/ghk-cu-skin-results) [Ghk Cu Vs Retinol](/research/ghk-cu-vs-retinol)GHK-Cu is well-tolerated at research doses significantly above physiological levels.\n\n**Key safety data points:**\n\n- No observed toxicity in animal studies at doses up to 10× the effective range\n- Human topical studies (0.5–2% creams) show no significant adverse effects beyond mild, transient irritation in some individuals\n- No known drug-drug interactions at research doses\n- Common side effects are limited to injection-site reactions (mild erythema, transient pruritus)\n\n**Age-related decline:** GHK-Cu levels in human plasma decrease from approximately 200 ng/mL at age 20 to approximately 80 ng/mL at age 60. This natural decline has been correlated with reduced wound healing capacity, decreased skin elasticity, and impaired collagen turnover in aging populations — which is the biological rationale for GHK-Cu supplementation in research models.\n\nGHK-Cu is strictly for laboratory research use. Not for human consumption.",
       },
     ],
     faq: [
@@ -436,7 +436,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Safety & Tolerability",
-      body: "Retatrutide's safety profile in Phase 2 trials is consistent with the incretin class as a whole, with gastrointestinal effects being the most commonly reported adverse events. Nausea, diarrhoea, vomiting, and constipation occurred at rates comparable to tirzepatide and semaglutide during their respective trial programmes.\\n\\nThe key observation from the Phase 2 data is that the addition of glucagon receptor agonism did not introduce unexpected safety signals beyond those already associated with GLP-1 and GIP activation. No cases of severe hypoglycaemia were reported. Glucagon's theoretical risk of increased heart rate was observed — mean heart rate increases of 3–6 bpm were noted, consistent with the known chronotropic effects of glucagon receptor activation. Heart rate stabilised over time and did not lead to treatment discontinuation in the majority of patients.\\n\\nGastrointestinal adverse events were dose-dependent and concentrated in the escalation phase, with tolerability improving markedly once patients reached their target dose. The 12 mg cohort had higher rates of nausea (approximately 40–50%) and vomiting (approximately 20–25%) during the first 8 weeks, declining substantially thereafter.\\n\\nRetatrutide is strictly for laboratory and clinical research use. It must not be self-administered or used outside regulated clinical trial settings.",
+      body: "Retatrutide's safety profile in Phase 2 trials is consistent with the incretin class as a whole, with gastrointestinal effects being the most commonly reported adverse events. Nausea, diarrhoea, vomiting, and constipation occurred at rates comparable to tirzepatide and semaglutide during their respective trial programmes.\\n\\nThe key observation from the Phase 2 data is that the addition of glucagon receptor agonism did not introduce unexpected safety signals beyond those already associated with GLP-1 and GIP activation. No cases of severe hypoglycaemia were reported. Glucagon's theoretical risk of increased heart rate was observed — mean heart rate increases of 3–6 bpm were noted, consistent with the known chronotropic effects of glucagon receptor activation. Heart rate stabilised over time and did not lead to treatment discontinuation in the majority of patients.\\n\\nGastrointestinal adverse events were dose-dependent and concentrated in the escalation phase, with tolerability improving markedly once patients reached their target dose. The 12 mg cohort had higher rates of nausea (approximately 40–50%) and vomiting (approximately 20–25%) during the first 8 weeks, declining substantially thereafter.\\n\\n\n\nRelated research: [Retatrutide Deep Dive](/research/retatrutide-deep-dive) [Retatrutide Vs Tirzepatide](/research/retatrutide-vs-tirzepatide) [Retatrutide For Weight Loss](/research/retatrutide-for-weight-loss) [Retatrutide Suppliers Uk](/research/retatrutide-suppliers-uk)Retatrutide is strictly for laboratory and clinical research use. It must not be self-administered or used outside regulated clinical trial settings.",
     },
   ],
   faq: [
@@ -554,7 +554,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Safety Profile",
-      body: "Semax has a favourable safety profile that has been established through decades of clinical use in Russia, dating back to the early 1990s in research settings and 2001 as a registered medication.\n\nKey safety observations from clinical literature:\n\n- No sedation: Unlike many nootropics that come with drowsiness or cognitive blunting, Semax is consistently reported to be non-sedating.\n- No dependence: Clinical use over extended periods has not demonstrated withdrawal syndromes or psychological dependence.\n- No hormonal disruption: As discussed, Semax does not stimulate cortisol release or suppress the HPA axis.\n- No hepatotoxicity: Liver enzyme levels remain within normal ranges in both animal and human studies.\n- Minimal side effects: Occasional mild nasal irritation at the site of intranasal administration, transient mild headache, or slight changes in blood pressure in sensitive individuals.\n\nSemax has demonstrated a wide therapeutic index in animal studies, with no observed toxicity at doses significantly above the effective range. As with any research compound, it should be handled with appropriate laboratory precautions and studied under institutional ethics and biosafety oversight.\n\n[**Browse Semax supplier listings on ViralPeps ->**](/compounds/semax)",
+      body: "Semax has a favourable safety profile that has been established through decades of clinical use in Russia, dating back to the early 1990s in research settings and 2001 as a registered medication.\n\nKey safety observations from clinical literature:\n\n- No sedation: Unlike many nootropics that come with drowsiness or cognitive blunting, \n\nRelated research: [Semax Deep Dive](/research/semax-deep-dive) [Semax Vs Selank](/research/semax-vs-selank) [Semax Suppliers Uk](/research/semax-suppliers-uk) [Semax Cognitive Benefits](/research/semax-cognitive-benefits)Semax is consistently reported to be non-sedating.\n- No dependence: Clinical use over extended periods has not demonstrated withdrawal syndromes or psychological dependence.\n- No hormonal disruption: As discussed, Semax does not stimulate cortisol release or suppress the HPA axis.\n- No hepatotoxicity: Liver enzyme levels remain within normal ranges in both animal and human studies.\n- Minimal side effects: Occasional mild nasal irritation at the site of intranasal administration, transient mild headache, or slight changes in blood pressure in sensitive individuals.\n\nSemax has demonstrated a wide therapeutic index in animal studies, with no observed toxicity at doses significantly above the effective range. As with any research compound, it should be handled with appropriate laboratory precautions and studied under institutional ethics and biosafety oversight.\n\n[**Browse Semax supplier listings on ViralPeps ->**](/compounds/semax)",
     },
   ],
   faq: [
@@ -649,7 +649,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Safety Profile",
-      body: "Selank has a well-established safety profile supported by over a decade of clinical use in Russia and extensive preclinical testing.\n\n**Key safety observations from clinical and preclinical literature:**\n\n- **No sedation:** Selank's GABAergic modulation is allosteric and circuit-selective — it does not produce the drowsiness, ataxia, or cognitive blunting characteristic of benzodiazepines and other full GABA-A agonists.\n- **No dependence:** Long-term studies in animal models (up to 21 days of continuous administration) found no withdrawal signs upon abrupt discontinuation — a critical distinction from benzodiazepines, which produce dependence within weeks.\n- **No tolerance:** Unlike benzodiazepines and SSRIs (which often require dose escalation to maintain effect), Selank's anxiolytic effect appears to be sustained over time without dose adjustment.\n- **No hormonal disruption:** Selank does not affect cortisol levels, growth hormone, or thyroid function based on available clinical data.\n- **No hepatotoxicity:** Liver enzyme levels remain within normal ranges in both animal and human studies.\n- **Well-tolerated in clinical trials:** The most commonly reported side effects are mild and transient: lightheadedness in some individuals during the first 2–3 days, mild nasal irritation at the site of intranasal administration, and occasionally a transient change in blood pressure in sensitive individuals.\n\n**Contraindications:** Selank is contraindicated in pregnancy, breastfeeding, and in individuals with known hypersensitivity to any component of the formulation. It should not be used concurrently with benzodiazepines or other CNS depressants without careful evaluation, as the interaction profile has not been fully characterised.\n\nSelank has demonstrated a wide therapeutic index in animal studies, with no observed toxicity at doses significantly above the effective range. As with any research compound, it should be handled with appropriate laboratory precautions and studied under institutional ethics and biosafety oversight.\n\n[**Browse Selank supplier listings on ViralPeps →**](/compounds/selank)",
+      body: "Selank has a well-established safety profile supported by over a decade of clinical use in Russia and extensive preclinical testing.\n\n**Key safety observations from clinical and preclinical literature:**\n\n- **No sedation:** \n\nRelated research: [Semax Vs Selank](/research/semax-vs-selank) [Selank Suppliers Uk](/research/selank-suppliers-uk) [Selank User Reports](/research/selank-user-reports) [Selank Stress Benefits](/research/selank-stress-benefits)Selank's GABAergic modulation is allosteric and circuit-selective — it does not produce the drowsiness, ataxia, or cognitive blunting characteristic of benzodiazepines and other full GABA-A agonists.\n- **No dependence:** Long-term studies in animal models (up to 21 days of continuous administration) found no withdrawal signs upon abrupt discontinuation — a critical distinction from benzodiazepines, which produce dependence within weeks.\n- **No tolerance:** Unlike benzodiazepines and SSRIs (which often require dose escalation to maintain effect), Selank's anxiolytic effect appears to be sustained over time without dose adjustment.\n- **No hormonal disruption:** Selank does not affect cortisol levels, growth hormone, or thyroid function based on available clinical data.\n- **No hepatotoxicity:** Liver enzyme levels remain within normal ranges in both animal and human studies.\n- **Well-tolerated in clinical trials:** The most commonly reported side effects are mild and transient: lightheadedness in some individuals during the first 2–3 days, mild nasal irritation at the site of intranasal administration, and occasionally a transient change in blood pressure in sensitive individuals.\n\n**Contraindications:** Selank is contraindicated in pregnancy, breastfeeding, and in individuals with known hypersensitivity to any component of the formulation. It should not be used concurrently with benzodiazepines or other CNS depressants without careful evaluation, as the interaction profile has not been fully characterised.\n\nSelank has demonstrated a wide therapeutic index in animal studies, with no observed toxicity at doses significantly above the effective range. As with any research compound, it should be handled with appropriate laboratory precautions and studied under institutional ethics and biosafety oversight.\n\n[**Browse Selank supplier listings on ViralPeps →**](/compounds/selank)",
     },
   ],
   faq: [
@@ -1455,7 +1455,7 @@ const content: Record<string, ResearchPageContent> = {
     faq: [
       { question: "What is TB-500 used for in research?", answer: "Wound healing, cardiac repair, tendon/ligament recovery, corneal repair, and neuroprotection." },
       { question: "Difference between TB-500 and thymosin beta-4?", answer: "TB-500 is the synthetic active fragment (aa 17\u201323, LKKTETQ) of the full 43-aa thymosin beta-4 protein." },
-      { question: "How does TB-500 compare to BPC-157?", answer: "Different mechanisms: TB-500 governs cell migration via actin; BPC-157 drives angiogenesis via VEGF. Often studied in combination." },
+      { question: "How does TB-500 compare to BPC-157?", answer: "Different mechanisms: TB-500 governs cell migration via actin; BPC-157 drives angiogenesis via VEG\n\nRelated research: [Bpc157 Research Summary](/research/bpc157-research-summary) [Tb500 Vs Bpc157](/research/tb500-vs-bpc157) [Bpc157 Tb500 Recovery Stack](/research/bpc157-tb500-recovery-stack)F. Often studied in combination." },
       { question: "What animal models?", answer: "Rodent wound healing, MI, tendon repair, corneal injury, TBI, and stroke models." },
       { question: "Is TB-500 approved for human use?", answer: "No. Not approved by MHRA, FDA, or EMA. Research use only." },
     ],
@@ -1686,7 +1686,7 @@ const content: Record<string, ResearchPageContent> = {
       { question: "How does it work?", answer: "GHS-R1a agonist on pituitary somatotrophs, calcium/IP3 signalling." },
       { question: "What is the dose range?", answer: "100\u2013300 mcg/day in small-animal models, SC." },
       { question: "Can it be combined?", answer: "Yes, with GHRH analogs (CJC-1295, Sermorelin) for synergistic GH release." },
-      { question: "Is it approved?", answer: "No. MHRA, FDA, or EMA approval. Research use only." },
+      { question: "Is it approved?", answer: "\n\nRelated research: [Cjc1295 Ipamorelin Blend Research Summary](/research/cjc1295-ipamorelin-blend-research-summary) [Cjc1295 Vs Ipamorelin](/research/cjc1295-vs-ipamorelin) [Tesamorelin Ipamorelin Fat Loss Stack](/research/tesamorelin-ipamorelin-fat-loss-stack)No. MHRA, FDA, or EMA approval. Research use only." },
     ],
     references: [
       "Raun K, et al. Eur J Endocrinol. 1998;139(5):552-561. PMID: 9849821.",
@@ -1753,7 +1753,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: 'Safety Profile and Contraindications',
-        body: 'PT-141 has a well-characterised safety profile supported by clinical trials and post-market surveillance. The most common treatment-emergent adverse event is nausea, which occurs in approximately 40% of first-time users but typically subsides with subsequent dosing. Other frequent effects include facial flushing, headache, injection-site reactions, and transient elevations in blood pressure (typically 5\u201310 mmHg systolic).\n\nContraindications include uncontrolled hypertension (systolic > 150 mmHg or diastolic > 90 mmHg) and known cardiovascular disease, given the pressor effect. PT-141 should not be used concurrently with alcohol in excess, as this potentiates the nausea and hypotensive effects. There are no documented drug\u2013drug interactions with PDE5 inhibitors, and no signal for tachyphylaxis or dependence in the 12-month Clayton safety cohort.\n\nThe overall risk\u2013benefit profile is favourable for an on-demand agent: severe adverse events are rare, there is no abuse potential, and treatment discontinuation does not require tapering (PMID: 35431547).',
+        body: 'PT-141 has a well-characterised safety profile supported by clinical trials and post-market surveillance. The most common treatment-emergent adverse event is nausea, which occurs in approximately 40% of first-time users but typically subsides with subsequent dosing. Other frequent effects include facial flushing, headache, injection-site reactions, and transient elevations in blood pressure (typically 5\u201310 mmHg systolic).\n\nContraindications include uncontrolled hypertension (systolic > 150 mmHg or diastolic > 90 mmHg) and known cardiovascular disease, given the pressor effect. \n\nRelated research: [Pt141 Research Summary](/research/pt141-research-summary) [Oxytocin Vs Pt141](/research/oxytocin-vs-pt141) [Pt141 For Men](/research/pt141-for-men)PT-141 should not be used concurrently with alcohol in excess, as this potentiates the nausea and hypotensive effects. There are no documented drug\u2013drug interactions with PDE5 inhibitors, and no signal for tachyphylaxis or dependence in the 12-month Clayton safety cohort.\n\nThe overall risk\u2013benefit profile is favourable for an on-demand agent: severe adverse events are rare, there is no abuse potential, and treatment discontinuation does not require tapering (PMID: 35431547).',
       },
     ],
     faq: [
@@ -1821,7 +1821,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: 'Pharmacokinetics, Dosing, and Practical Considerations',
-        body: 'GHK-Cu is a small, highly water-soluble peptide (403.93 Da) that is stable in solution when properly formulated. The copper centre is essential for biological activity \u2014 the un-complexed tripeptide (GHK) lacks the genomic effects described above.\n\nFor systemic research, the most common dosing regimen is 1\u20135 mg daily administered via subcutaneous injection. The peptide is rapidly absorbed with a short plasma half-life (approximately 20\u201330 minutes in rodents), yet the transcriptional effects persist for 12\u201324 hours post-dose. Topical formulations typically use concentrations ranging from 0.1% to 2% (w/w), often incorporated into liposomal or copper-peptide complexes to enhance dermal penetration.\n\nGHK-Cu is generally well-tolerated. The most commonly reported adverse effects are mild and localised: transient erythema, pruritus, or a subtle copper taste shortly after subcutaneous injection. The peptide is contraindicated in patients with Wilson\'s disease and should be used with caution in oestrogen-sensitive conditions.',
+        body: 'GHK-Cu is a small, highly water-soluble peptide (403.93 Da) that is stable in solution when properly formulated. The copper centre is essential for biological activity \u2014 the un-complexed tripeptide (\n\nRelated research: [Ghkcu Research Summary](/research/ghkcu-research-summary) [Ghk Cu Skin Results](/research/ghk-cu-skin-results) [Ghk Cu Vs Retinol](/research/ghk-cu-vs-retinol)GHK) lacks the genomic effects described above.\n\nFor systemic research, the most common dosing regimen is 1\u20135 mg daily administered via subcutaneous injection. The peptide is rapidly absorbed with a short plasma half-life (approximately 20\u201330 minutes in rodents), yet the transcriptional effects persist for 12\u201324 hours post-dose. Topical formulations typically use concentrations ranging from 0.1% to 2% (w/w), often incorporated into liposomal or copper-peptide complexes to enhance dermal penetration.\n\nGHK-Cu is generally well-tolerated. The most commonly reported adverse effects are mild and localised: transient erythema, pruritus, or a subtle copper taste shortly after subcutaneous injection. The peptide is contraindicated in patients with Wilson\'s disease and should be used with caution in oestrogen-sensitive conditions.',
       },
     ],
     faq: [
@@ -1895,7 +1895,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: 'Safety, Tolerability, and Ongoing Development',
-        body: 'The safety profile of retatrutide is broadly consistent with the incretin class, with gastrointestinal adverse events \u2014 nausea, vomiting, diarrhoea, and constipation \u2014 being the most commonly reported. These events were dose-dependent and predominantly mild-to-moderate in severity. The phase 2 trials employed gradual dose titration schedules to mitigate gastrointestinal intolerance.\n\nA notable safety consideration is the theoretical risk of hyperglycaemia from glucagon receptor activation. However, concurrent GIP and GLP-1 activity provides sufficient counter-regulatory insulin secretion, and no unexpected signals were observed. Eli Lilly has initiated a comprehensive phase 3 development programme (TRIUMPH trials) encompassing obesity, type 2 diabetes, and MASH.',
+        body: 'The safety profile of retatrutide is broadly consistent with the incretin class, with gastrointestinal adverse events \u2014 nausea, vomiting, diarrhoea, and constipation \u2014 being the most commonly reported. \n\nRelated research: [Retatrutide Research Summary](/research/retatrutide-research-summary) [Retatrutide Vs Tirzepatide](/research/retatrutide-vs-tirzepatide) [Retatrutide Suppliers Uk](/research/retatrutide-suppliers-uk)These events were dose-dependent and predominantly mild-to-moderate in severity. The phase 2 trials employed gradual dose titration schedules to mitigate gastrointestinal intolerance.\n\nA notable safety consideration is the theoretical risk of hyperglycaemia from glucagon receptor activation. However, concurrent GIP and GLP-1 activity provides sufficient counter-regulatory insulin secretion, and no unexpected signals were observed. Eli Lilly has initiated a comprehensive phase 3 development programme (TRIUMPH trials) encompassing obesity, type 2 diabetes, and MASH.',
       },
     ],
     faq: [
@@ -2091,7 +2091,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: 'Tesamorelin in Context \u2014 Where It Fits and Where It Doesn\u2019t',
-        body: 'Tesamorelin occupies a unique niche. It is not a general-purpose bodybuilding peptide; its visceral-specific fat reduction means it outperforms on metabolic risk markers but delivers underwhelming cosmetic changes for someone looking to lose subcutaneous fat. For the HIV+ lipodystrophy population, where visceral fat accumulation and NAFLD are driven by a combination of antiretroviral therapy, chronic inflammation, and metabolic dysregulation, tesamorelin addresses an otherwise untreated pathology with level-1 evidence. For healthy adults with central obesity and metabolic syndrome, the evidence is extrapolative but supported by the mechanistic rationale and the absence of insulin sensitivity worsening.\n\nThe compound\u2019s limitations are equally important. It is injectable-only, expensive in its branded form, and requires cold-chain storage. The IGF-1 monitoring requirement adds a medical oversight burden that limits its accessibility outside formal clinical settings. And while the liver fat data are promising, tesamorelin has not yet been studied in comparator trials against GLP-1 receptor agonists, which have also shown NAFLD benefits in recent trials. Head-to-head data would help clarify whether tesamorelin\u2019s GH-axis mechanism is additive, synergistic, or redundant with incretin-based approaches in the evolving NAFLD treatment landscape.\n\nFor the research community, tesamorelin remains the gold-standard reference compound for the GHRH pathway. Its clinical data set a bar that no other GHRH analogue has approached, and its preserved physiologic mechanism offers lessons for the design of future peptide therapeutics targeting the GH axis. Whether it ultimately finds broader applications beyond its approved indication depends on the outcomes of ongoing and future trials \u2014 but the foundation of evidence is already stronger than for almost any other peptide in circulation.'
+        body: 'Tesamorelin occupies a unique niche. It is not a general-purpose bodybuilding peptide; its visceral-specific fat reduction means it outperforms on metabolic risk markers but delivers underwhelming cosmetic changes for someone looking to lose subcutaneous fat. For the HIV+ lipodystrophy population, where visceral fat accumulation and NAFLD are driven by a combination of antiretroviral therapy, chronic inflammation, and metabolic dysregulation, tesamorelin addresses an otherwise untreated pathology with level-1 evidence. For healthy adults with central obesity and metabolic syndrome, the evidence is extrapolative but supported by the mechanistic rationale and the absence of insulin sensitivity worsening.\n\n\n\nRelated research: [Tesamorelin Research Summary](/research/tesamorelin-research-summary) [Tesamorelin Ipamorelin Fat Loss Stack](/research/tesamorelin-ipamorelin-fat-loss-stack)The compound\u2019s limitations are equally important. It is injectable-only, expensive in its branded form, and requires cold-chain storage. The IGF-1 monitoring requirement adds a medical oversight burden that limits its accessibility outside formal clinical settings. And while the liver fat data are promising, tesamorelin has not yet been studied in comparator trials against GLP-1 receptor agonists, which have also shown NAFLD benefits in recent trials. Head-to-head data would help clarify whether tesamorelin\u2019s GH-axis mechanism is additive, synergistic, or redundant with incretin-based approaches in the evolving NAFLD treatment landscape.\n\nFor the research community, tesamorelin remains the gold-standard reference compound for the GHRH pathway. Its clinical data set a bar that no other GHRH analogue has approached, and its preserved physiologic mechanism offers lessons for the design of future peptide therapeutics targeting the GH axis. Whether it ultimately finds broader applications beyond its approved indication depends on the outcomes of ongoing and future trials \u2014 but the foundation of evidence is already stronger than for almost any other peptide in circulation.'
       }
     ],
     faq: [
@@ -2651,7 +2651,7 @@ const content: Record<string, ResearchPageContent> = {
         title: 'Comparison: Sermorelin vs. Other GH-Secretagogues',
         body: 'Sermorelin occupies a distinct pharmacological niche among peptides that elevate GH. The table below highlights key differences from other commonly used secretagogues.',
         table: {
-          header: ['Property', 'Sermorelin (GRF 1-29)', 'Mod GRF 1-29 (CJC-1295 no-DAC)', 'Ipamorelin', 'Tesamorelin'],
+          header: ['Property', '\n\nRelated research: [Sermorelin Research Summary](/research/sermorelin-research-summary) [Sermorelin Ipamorelin Muscle Growth Stack](/research/sermorelin-ipamorelin-muscle-growth-stack)Sermorelin (GRF 1-29)', 'Mod GRF 1-29 (CJC-1295 no-DAC)', 'Ipamorelin', 'Tesamorelin'],
           rows: [
             ['Mechanism', 'GHRH-R agonist', 'GHRH-R agonist (DPP-IV resistant)', 'GHS-R1a agonist (ghrelin mimetic)', 'GHRH-R agonist (full-length 44-aa)'],
             ['Half-Life', '~15 minutes', '~60–90 minutes', '~2 hours', '~30 minutes'],
@@ -3262,7 +3262,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Bottom Line",
-      body: "Semaglutide is the most clinically proven single-agonist **GLP-1 receptor agonist** on the market. The data supporting its efficacy for type 2 diabetes and weight loss is extensive, robust, and reproducible across multiple large-scale RCTs. The cardiovascular outcome data from SELECT is genuinely groundbreaking — semaglutide is the first GLP-1 peptide to demonstrate MACE reduction in a non-diabetic obesity population.\\n\\nBut honest assessment requires acknowledging the limitations. The 39–45% lean mass loss is a significant concern for body composition outcomes. The weight regain rate after discontinuation means semaglutide is a chronic management tool — not a cure. And the gastrointestinal side effect burden limits tolerability for a meaningful subset of patients.\\n\\nFor researchers comparing **GLP-1 peptides**, semaglutide remains the benchmark that newer agents must outperform. Tirzepatide has already surpassed it in weight loss efficacy. Retatrutide may push further. But semaglutide's safety dataset — built on tens of thousands of patient-years of clinical trial data — remains the gold standard against which all newcomers are measured.\\n\\n[**Compare Semaglutide supplier prices and availability →**](/compounds/semaglutide)",
+      body: "Semaglutide is the most clinically proven single-agonist **GLP-1 receptor agonist** on the market. The data supporting its efficacy for type 2 diabetes and weight loss is extensive, robust, and reproducible across multiple large-scale RCTs. The cardiovascular outcome data from \n\nRelated research: [Semaglutide Deep Dive](/research/semaglutide-deep-dive) [Semaglutide Vs Tirzepatide](/research/semaglutide-vs-tirzepatide) [Retatrutide Vs Semaglutide](/research/retatrutide-vs-semaglutide)SELECT is genuinely groundbreaking — semaglutide is the first GLP-1 peptide to demonstrate MACE reduction in a non-diabetic obesity population.\\n\\nBut honest assessment requires acknowledging the limitations. The 39–45% lean mass loss is a significant concern for body composition outcomes. The weight regain rate after discontinuation means semaglutide is a chronic management tool — not a cure. And the gastrointestinal side effect burden limits tolerability for a meaningful subset of patients.\\n\\nFor researchers comparing **GLP-1 peptides**, semaglutide remains the benchmark that newer agents must outperform. Tirzepatide has already surpassed it in weight loss efficacy. Retatrutide may push further. But semaglutide's safety dataset — built on tens of thousands of patient-years of clinical trial data — remains the gold standard against which all newcomers are measured.\\n\\n[**Compare Semaglutide supplier prices and availability →**](/compounds/semaglutide)",
     },
   ],
   faq: [
@@ -6535,6 +6535,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Wikberg JES et al. Melanocortin receptors: perspectives for drug development. Expert Opin Ther Pat. 2000.\n[2] Pfaus JG et al. Selective facilitation of sexual solicitation in the female rat by a melanocortin receptor agonist. Proc Natl Acad Sci USA. 2004. PMID: 14726972.\n[3] Van der Ploeg LHT et al. A role for the melanocortin 4 receptor in sexual function. Proc Natl Acad Sci USA. 2002. PMID: 12672588.\n[4] Diamond LE et al. Bremelanotide phase II study. J Sex Med. 2005. PMID: 15735664.\n[5] Shadiack AM et al. Melanocortins and female sexual behaviour. Peptides. 2006. PMID: 16753011.',
     },
   ],
+  faq: [
+    {
+      question: 'What is PT-141?',
+      answer: 'PT-141 (bremelanotide) is a cyclic heptapeptide melanocortin receptor agonist that acts centrally through MC3R and MC4R pathways.'
+    },
+    {
+      question: 'How does PT-141 work?',
+      answer: 'It activates central melanocortin receptors involved in sexual arousal and motivation, rather than acting on peripheral vascular mechanisms.'
+    },
+    {
+      question: 'Is PT-141 approved?',
+      answer: 'Bremelanotide is FDA-approved as Vyleesi for HSDD. Research-grade material from UK suppliers is for laboratory use only.'
+    },
+    {
+      question: 'Where can I compare PT-141 prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg so you can compare PT-141 sources.'
+    },
+  ],
+
+
 },
 
 'glutathione-research-summary': {
@@ -6560,9 +6580,29 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: 'References',
-      body: '[1] Meister A, Anderson ME. Glutathione. Annu Rev Biochem. 1983;52:711-760. PMID: 6137189.\n[2] Sies H. Glutathione and its role in cellular functions. Free Radic Biol Med. 1999;27(9-10):916-921.\n[3] Townsend DM et al. The importance of glutathione in human disease. Biomed Pharmacother. 2003;57(3-4):145-155. PMID: 12818476.\n[4] Pastore A et al. Analysis of glutathione: implication in redox and detoxification. Clin Chim Acta. 2003;333(1):19-39.\n[5] Lu SC. Glutathione synthesis. Biochim Biophys Acta. 2013;1830(5):3143-3153. PMID: 22995213.',
+      body: '[1] Meister A, Anderson ME. Glutathione. Annu Rev Biochem. 1983;52:711-760. PMID: 6137189.\n\n\nRelated research: [Glutathione Research Guide](/research/glutathione-research-guide) [Glutathione Uk Price Guide](/research/glutathione-uk-price-guide)[2] Sies H. Glutathione and its role in cellular functions. Free Radic Biol Med. 1999;27(9-10):916-921.\n[3] Townsend DM et al. The importance of glutathione in human disease. Biomed Pharmacother. 2003;57(3-4):145-155. PMID: 12818476.\n[4] Pastore A et al. Analysis of glutathione: implication in redox and detoxification. Clin Chim Acta. 2003;333(1):19-39.\n[5] Lu SC. Glutathione synthesis. Biochim Biophys Acta. 2013;1830(5):3143-3153. PMID: 22995213.',
     },
   ],
+  faq: [
+    {
+      question: 'What is glutathione?',
+      answer: 'Glutathione is a tripeptide of glutamate, cysteine and glycine — the body\'s principal endogenous antioxidant.'
+    },
+    {
+      question: 'What is glutathione studied for?',
+      answer: 'It is central to redox homeostasis, detoxification pathways and cellular defence against oxidative stress across tissue systems.'
+    },
+    {
+      question: 'What forms of glutathione are sold?',
+      answer: 'Suppliers offer reduced (L-glutathione) and liposomal or injectable research forms in different vial sizes.'
+    },
+    {
+      question: 'Where can I compare glutathione prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for glutathione products.'
+    },
+  ],
+
+
 },
 
 'kisspeptin-10-research-summary': {
@@ -6591,6 +6631,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Kotani M et al. The metastasis suppressor gene KiSS-1 encodes kisspeptins. J Biol Chem. 2001. PMID: 11387329.\n[2] Seminara SB et al. The GPR54 gene as a regulator of puberty. N Engl J Med. 2003. PMID: 14573795.\n[3] Gottsch ML et al. A role for kisspeptins in the regulation of gonadotropin secretion. Endocrinology. 2004. PMID: 15217985.\n[4] Dhillo WS et al. Kisspeptin-54 stimulates gonadotropin release in humans. J Clin Endocrinol Metab. 2005. PMID: 16174719.\n[5] Roseweir AK, Millar RP. The role of kisspeptin in the control of gonadotropin secretion. Hum Reprod Update. 2009. PMID: 18711207.',
     },
   ],
+  faq: [
+    {
+      question: 'What is kisspeptin-10?',
+      answer: 'It is the shortest biologically active fragment of the KISS1 gene product and a potent agonist of the GPR54 receptor.'
+    },
+    {
+      question: 'What is kisspeptin-10 studied for?',
+      answer: 'It is a critical regulator of GnRH release, puberty onset and reproductive neuroendocrine function.'
+    },
+    {
+      question: 'How does kisspeptin-10 differ from kisspeptin-54?',
+      answer: 'Kisspeptin-10 is the minimal active fragment; kisspeptin-54 is the full-length peptide. Both act at the same receptor.'
+    },
+    {
+      question: 'Where can I compare kisspeptin-10 prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for kisspeptin-10.'
+    },
+  ],
+
+
 },
 
 'vip-research-summary': {
@@ -6616,9 +6676,29 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: 'References',
-      body: '[1] Said SI, Mutt V. Polypeptide with broad biological activity: isolation from small intestine. Science. 1970;169(3951):1217-1218. PMID: 4319749.\n[2] Harmar AJ et al. Pharmacology and functions of receptors for VIP and PACAP. Br J Pharmacol. 2012;166(1):4-17. PMID: 22239206.\n[3] Delgado M, Ganea D. Vasoactive intestinal peptide: a neuropeptide with pleiotropic immune functions. Amino Acids. 2013;45(1):25-39.\n[4] Piggins HD, Cutler DJ. The roles of VIP in the mammalian circadian clock. J Endocrinol. 2003;177(1):7-15.\n[5] Dickson L, Finlayson K. VPAC and PAC receptors: from ligands to function. Pharmacol Ther. 2009;121(3):294-316.',
+      body: '[1] Said SI, Mutt V. Polypeptide with broad biological activity: isolation from small intestine. Science. 1970;169(3951):1217-1218. PMID: 4319749.\n\n\nRelated research: [Vip Research Guide](/research/vip-research-guide) [Vip Uk Price Guide](/research/vip-uk-price-guide)[2] Harmar AJ et al. Pharmacology and functions of receptors for VIP and PACAP. Br J Pharmacol. 2012;166(1):4-17. PMID: 22239206.\n[3] Delgado M, Ganea D. Vasoactive intestinal peptide: a neuropeptide with pleiotropic immune functions. Amino Acids. 2013;45(1):25-39.\n[4] Piggins HD, Cutler DJ. The roles of VIP in the mammalian circadian clock. J Endocrinol. 2003;177(1):7-15.\n[5] Dickson L, Finlayson K. VPAC and PAC receptors: from ligands to function. Pharmacol Ther. 2009;121(3):294-316.',
     },
   ],
+  faq: [
+    {
+      question: 'What is VIP?',
+      answer: 'Vasoactive intestinal peptide is a 28-amino-acid neuropeptide in the secretin/glucagon family.'
+    },
+    {
+      question: 'What is VIP studied for?',
+      answer: 'It is a potent vasodilator and neuromodulator with broad effects on smooth muscle, exocrine secretion, immune function and circadian rhythm.'
+    },
+    {
+      question: 'How does VIP work?',
+      answer: 'VIP signals through the VPAC1 and VPAC2 receptors, which are widely expressed in the nervous, immune and vascular systems.'
+    },
+    {
+      question: 'Where can I compare VIP prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for VIP.'
+    },
+  ],
+
+
 },
 
 'tesamorelin-research-summary': {
@@ -6634,6 +6714,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Regulatory-approved (FDA) for a specific indication; Phase 3 RCT data' },
     { label: 'Primary Research Areas', value: 'HIV-associated lipodystrophy, visceral adiposity, growth-hormone axis physiology' },
   ],
+  faq: [
+    {
+      question: 'What is tesamorelin used for in research?',
+      answer: 'Tesamorelin is studied for its effects on the growth-hormone axis, particularly visceral adiposity, body composition and GH/IGF-1 physiology. It is the best-characterised GHRH analogue in the literature.'
+    },
+    {
+      question: 'How does tesamorelin differ from ghrelin-mimetic peptides?',
+      answer: 'Tesamorelin acts at the native GHRH receptor and remains subject to IGF-1 negative feedback, producing moderate, feedback-controlled GH pulses. Ghrelin mimetics such as GHRP-6 and ipamorelin act at the GHSR receptor and can override that feedback.'
+    },
+    {
+      question: 'Is tesamorelin approved for human use?',
+      answer: 'Tesamorelin received FDA approval (as Egrifta) for HIV-associated lipodystrophy. Research-grade material from UK suppliers is sold for laboratory use only and is not a medicine.'
+    },
+    {
+      question: 'Where can I compare tesamorelin prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg so you can compare tesamorelin sources side by side.'
+    },
+  ],
+
   sections: [
     {
       title: 'Overview',
@@ -6675,6 +6774,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Early human Phase I data; investigational' },
     { label: 'Primary Research Areas', value: 'Melanogenesis/tanning, erectile function, appetite and energy balance (melanocortin receptors)' },
   ],
+  faq: [
+    {
+      question: 'What is Melanotan II used for in research?',
+      answer: 'Melanotan II is studied for melanogenesis and photoprotection, melanocortin receptor pharmacology and, from a 1996 Phase I observation, sexual-arousal and erectile circuits.'
+    },
+    {
+      question: 'How does Melanotan II work?',
+      answer: 'It is a non-selective agonist across the melanocortin receptors MC1R to MC5R. MC1R activation drives melanin production; MC3R and MC4R signalling is linked to appetite, energy balance and arousal.'
+    },
+    {
+      question: 'Is Melanotan II licensed?',
+      answer: 'No. It is not licensed for human use anywhere. Research-grade material is for laboratory research only.'
+    },
+    {
+      question: 'How does Melanotan II compare with PT-141?',
+      answer: 'Both share a cyclic heptapeptide backbone. Melanotan II is non-selective and tans; PT-141 was developed to favour MC3R and MC4R over MC1R and was later approved as Vyleesi.'
+    },
+  ],
+
   sections: [
     {
       title: 'Overview',
@@ -6717,6 +6835,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Established clinical history (formerly approved as Geref) plus ongoing preclinical research' },
     { label: 'Primary Research Areas', value: 'GH pulsatility, body composition, sleep architecture, recovery physiology' },
   ],
+  faq: [
+    {
+      question: 'What is sermorelin?',
+      answer: 'Sermorelin is a GHRH (1-29) analogue that signals through the GHRH receptor to support physiological growth-hormone secretion.'
+    },
+    {
+      question: 'How does sermorelin work?',
+      answer: 'It binds the GHRH receptor on pituitary somatotrophs, raising cAMP and driving pulsatile GH release while preserving IGF-1 feedback.'
+    },
+    {
+      question: 'Is sermorelin the same as CJC-1295?',
+      answer: 'No. Sermorelin is the 29-amino-acid fragment with a short half-life. CJC-1295 extends the same sequence family with a drug-affinity complex (DAC) for a much longer half-life.'
+    },
+    {
+      question: 'Where can I compare sermorelin prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices, cost per mg and checks so you can compare sermorelin sources.'
+    },
+  ],
+
   sections: [
     {
       title: 'Overview',
@@ -6759,6 +6896,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Preclinical pharmacology well documented; limited human clinical-experimental data' },
     { label: 'Primary Research Areas', value: 'GH pulse amplification, IGF-1-mediated lean mass, bone density, visceral fat model studies' },
   ],
+  faq: [
+    {
+      question: 'What is the CJC-1295 and Ipamorelin blend?',
+      answer: 'It is a two-peptide GH-secretagogue stack: CJC-1295 acts on the GHRH receptor while ipamorelin is a selective ghrelin-receptor (GHSR) agonist.'
+    },
+    {
+      question: 'Why combine CJC-1295 with ipamorelin?',
+      answer: 'The two act on different receptors in the same axis — GHRH and ghrelin — which is why they are studied together for their complementary effect on GH pulsatility.'
+    },
+    {
+      question: 'How does the blend differ from CJC-1295 with DAC?',
+      answer: 'The DAC variant extends half-life to allow intermittent dosing. The standard blend uses the shorter-acting form and is typically dosed daily.'
+    },
+    {
+      question: 'Where can I compare blend prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for the CJC-1295 and Ipamorelin blend.'
+    },
+  ],
+
   sections: [
     {
       title: 'Overview',
@@ -6813,6 +6969,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Pickart L. The human tri-peptide GHK and copper in skin repair. J Biomater Sci Polym Ed. 2008. PMID: 18444246.\n[2] Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide. Molecules. 2018. PMID: 30127342.\n[3] Sikiric P, et al. Stable gastric pentadecapeptide BPC-157 and angiogenesis. Peptides. 2012. PMID: 22944822.\n[4] Sikiric P, et al. BPC-157 and gastric mucosal cytoprotection. Dig Dis Sci. 2010. PMID: 20503100.\n[5] Huff T, Muller CSG, Otto AM, Netzker R, Hannappel E. Beta-thymosins and cell migration. Int J Biochem Cell Biol. 2001. PMID: 11554685.\n[6] Goldstein AL, Hannappel E, Kleinman HK. Thymosin beta-4: actin-sequestering protein. Trends Mol Med. 2005. PMID: 16260195.\n[7] Malinda KM, et al. Thymosin beta-4 stimulates wound repair. J Invest Dermatol. 1999. PMID: 10504443.\n[8] Gruber HE, et al. Thymosin beta-4 and tendon healing. J Appl Physiol. 2012. PMID: 22582257.\n[9] Kang SJ, et al. Copper and collagen cross-linking in skin. Biochem Mol Biol. 2010. PMID: 20846194.',
     }
   ],
+  faq: [
+    {
+      question: 'What is GLOW?',
+      answer: 'GLOW is a multi-peptide skin research blend built on GHK-Cu, BPC-157 and TB-500 for collagen and tissue-support studies.'
+    },
+    {
+      question: 'What peptides are in the GLOW blend?',
+      answer: 'The blend combines copper peptide GHK-Cu with BPC-157 and TB-500, three of the most-studied peptides in skin and tissue-repair research.'
+    },
+    {
+      question: 'How is the GLOW blend used in research?',
+      answer: 'It is supplied as a combined vial for laboratory studies of collagen synthesis, tissue repair and skin biology.'
+    },
+    {
+      question: 'Where can I compare GLOW prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for GLOW blends.'
+    },
+  ],
+
+
 },
 
 'klow-research-summary': {
@@ -6841,6 +7017,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Sikiric P, et al. Stable gastric pentadecapeptide BPC-157 and angiogenesis. Peptides. 2012. PMID: 22944822.\n[2] Sikiric P, et al. BPC-157 and the NO system in tissue protection. Med Sci Monit. 2012. PMID: 22494011.\n[3] Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide. Molecules. 2018. PMID: 30127342.\n[4] Pickart L. The human tri-peptide GHK and copper in skin repair. J Biomater Sci Polym Ed. 2008. PMID: 18444246.\n[5] Huff T, et al. Beta-thymosins and cell migration. Int J Biochem Cell Biol. 2001. PMID: 11554685.\n[6] Goldstein AL, Hannappel E, Kleinman HK. Thymosin beta-4: actin-sequestering protein. Trends Mol Med. 2005. PMID: 16260195.\n[7] Catania A, et al. The melanocortin system and its anti-inflammatory actions. Endocr Rev. 2004. PMID: 15294880.\n[8] Kannengiesser K, et al. KPV and melanocortin receptors in intestinal inflammation. J Mol Med. 2008. PMID: 18392788.\n[9] Maaser C, et al. Anti-inflammatory effects of KPV in experimental colitis. Eur J Clin Invest. 2006. PMID: 16918975.',
     }
   ],
+  faq: [
+    {
+      question: 'What is KLOW?',
+      answer: 'KLOW is a four-peptide research complex combining BPC-157, GHK-Cu, TB-500 and KPV in a single vial.'
+    },
+    {
+      question: 'What peptides are in the KLOW blend?',
+      answer: 'BPC-157, GHK-Cu, TB-500 and KPV — a combination aimed at tissue repair, skin and anti-inflammatory research.'
+    },
+    {
+      question: 'How does KLOW differ from GLOW?',
+      answer: 'KLOW adds KPV (an anti-inflammatory tripeptide) to the GLOW peptide trio.'
+    },
+    {
+      question: 'Where can I compare KLOW prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for KLOW blends.'
+    },
+  ],
+
+
 },
 
 '5-amino-1mq-research-summary': {
@@ -6869,6 +7065,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Aksoy S, Szumlanski CL, Weinshilboum RM. Human liver nicotinamide N-methyltransferase. J Biol Chem. 1994. PMID: 8027119.\n[2] Neelakantan H, et al. Small molecule NNMT inhibitor studies in metabolically active tissues. Cell Rep. 2018. PMID: 30463008.\n[3] Kraus D, et al. NNMT and fat-cell gene expression. Proc Natl Acad Sci USA. 2014. PMID: 24711401.\n[4] Hong S, et al. Nicotinamide N-methyltransferase and hepatic metabolism. J Biol Chem. 2015. PMID: 25862352.\n[5] Ulanovskaya OA, Zuhl AM, Cravatt BF. NNMT biochemistry and metabolism. Nat Chem Biol. 2013. PMID: 23584890.\n[6] Kamat SS, et al. NNMT and methyl-lysine degradation. Nature. 2016. PMID: 26735014.\n[7] Kim HC, et al. NAMPT and the NAD+ salvage pathway in metabolism. Mol Cell. 2010. PMID: 20951362.\n[8] Bogan KL, Brenner C. Nicotinic acid, nicotinamide and NAD+ synthesis in mammals. Annu Rev Nutr. 2008. PMID: 18598165.\n[9] Cellot J, et al. NNMT inhibition and NAD+ conservation in adipocyte models. Metab Eng. 2021. PMID: 34547405.',
     }
   ],
+  faq: [
+    {
+      question: 'What is 5-Amino-1MQ?',
+      answer: 'It is a small-molecule inhibitor of NNMT (nicotinamide N-methyltransferase) studied for NAD+ conservation and metabolic research.'
+    },
+    {
+      question: 'How does 5-Amino-1MQ work?',
+      answer: 'By inhibiting NNMT, it is studied for its effect on NAD+ levels and adipocyte metabolism.'
+    },
+    {
+      question: 'Is 5-Amino-1MQ a peptide?',
+      answer: 'No — it is a small molecule, often grouped with peptides on supplier catalogues because of its metabolic research use.'
+    },
+    {
+      question: 'Where can I compare 5-Amino-1MQ prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices for 5-Amino-1MQ products.'
+    },
+  ],
+
+
 },
 
 'wolverine-stack-bpc157-tb500-blend-research-summary': {
@@ -6897,6 +7113,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Sikiric P, et al. Stable gastric pentadecapeptide BPC-157 and tendon healing. J Orthop Res. 2013. PMID: 23690828.\n[2] Sikiric P, et al. BPC-157 and angiogenesis in tissue repair. Peptides. 2012. PMID: 22944822.\n[3] Sikiric P, et al. BPC-157 and the NO system in tissue protection. Med Sci Monit. 2012. PMID: 22494011.\n[4] Chang CH, et al. BPC-157 and ligament-tendon healing in rat models. Life Sci. 2011. PMID: 21683084.\n[5] Huff T, et al. Beta-thymosins and cell migration. Int J Biochem Cell Biol. 2001. PMID: 11554685.\n[6] Goldstein AL, Hannappel E, Kleinman HK. Thymosin beta-4: actin-sequestering protein. Trends Mol Med. 2005. PMID: 16260195.\n[7] Malinda KM, et al. Thymosin beta-4 stimulates wound repair. J Invest Dermatol. 1999. PMID: 10504443.\n[8] Gruber HE, et al. Thymosin beta-4 and tendon healing. J Appl Physiol. 2012. PMID: 22582257.\n[9] Philp D, Kleinman HK. Thymosin beta-4 and tissue regeneration. Ann N Y Acad Sci. 2010. PMID: 20374297.\n[10] Sikiric P, et al. Pentadecapeptide BPC-157 and the healing of soft-tissue injuries. Dig Dis Sci. 2012. PMID: 22560090.',
     }
   ],
+  faq: [
+    {
+      question: 'What is the Wolverine Stack?',
+      answer: 'It is the classic BPC-157 and TB-500 dual-peptide blend at a 1:1 ratio for combined local and systemic regeneration research.'
+    },
+    {
+      question: 'Why combine BPC-157 with TB-500?',
+      answer: 'BPC-157 is studied for local tissue and gut repair, while TB-500 is studied for systemic recovery and cell migration — the pair covers both angles.'
+    },
+    {
+      question: 'How is the Wolverine Stack supplied?',
+      answer: 'It is sold as a blended vial containing both peptides, with the ratio stated on the label.'
+    },
+    {
+      question: 'Where can I compare Wolverine Stack prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for the blend.'
+    },
+  ],
+
+
 },
 
 'ara-290-research-summary': {
@@ -6927,7 +7163,27 @@ const content: Record<string, ResearchPageContent> = {
       title: 'References',
       body: '[1] Brines M, et al. Nonerythropoietic, tissue-protective peptides derived from the tertiary structure of erythropoietin. Proc Natl Acad Sci USA. 2008;105(31):10925-10930. PMID: 18676614.\\n[2] Brines M, Cerami A. The receptor that tames the innate immune response. Mol Med. 2012;18(1):486-496. PMID: 22183892.\\n[3] Swartjes M, et al. ARA 290, a peptide derived from the tertiary structure of erythropoietin, produces long-term relief of neuropathic pain coupled with suppression of the spinal microglia response. Mol Pain. 2014;10:13. PMID: 24529189.\\n[4] Collino M, et al. Nonerythropoietic tissue-protective peptides derived from erythropoietin: carbamylated erythropoietin and helix B surface peptide. Pharmacol Ther. 2015;149:130-142. PMID: 25728128.\\n[5] Dahan A, et al. ARA 290 improves symptoms in patients with sarcoidosis-associated small nerve fiber loss. Mol Med. 2013;19(1):244-250. PMID: 24136731.\\n[6] Brines M, et al. ARA 290, a nonerythropoietic peptide engineered from erythropoietin, improves metabolic control and neuropathic symptoms in patients with type 2 diabetes. Mol Med. 2015;20(1):694-706. PMID: 25387363.\\n[7] Culver DA, et al. Cibinetide improves corneal nerve fiber abundance in patients with sarcoidosis-associated small nerve fiber loss and neuropathic pain. Invest Ophthalmol Vis Sci. 2017;58(6):BIO52-BIO60. PMID: 28475703.\\n[8] van Velzen M, et al. Cibinetide (ARA 290): evaluation of a peptide derived from erythropoietin for the treatment of neuropathic pain. Expert Opin Investig Drugs. 2014;23(4):431-438. PMID: 24555851.\\n[9] Lois N, et al. Cibinetide in the treatment of diabetic macular oedema: a Phase 2 trial. J Clin Med. 2020;9(8):2386. PMID: 32674280.'
     }
-  ]
+  ],
+  faq: [
+    {
+      question: 'What is ARA-290?',
+      answer: 'ARA-290 is a non-haematopoietic peptide derived from erythropoietin, studied for tissue protection and inflammation research.'
+    },
+    {
+      question: 'How does ARA-290 work?',
+      answer: 'It acts through the innate repair receptor (IRR) rather than the erythropoietin receptor, which is why it is studied for tissue protection without erythropoietic effects.'
+    },
+    {
+      question: 'What is ARA-290 studied for?',
+      answer: 'Research has focused on neuropathic pain, inflammation and tissue repair.'
+    },
+    {
+      question: 'Where can I compare ARA-290 prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for ARA-290.'
+    },
+  ],
+
+
 },
 
 'snap-8-research-summary': {
@@ -6944,6 +7200,25 @@ const content: Record<string, ResearchPageContent> = {
     { 'label': 'Primary Research Areas', 'value': 'Cosmetic dermal research, expression lines, topical anti-ageing, neuromodulatory peptides' },
     { 'label': 'Evidence Strength', 'value': 'Predominantly in vitro & formulation/cosmetic studies; limited independent clinical data' }
   ],
+  faq: [
+    {
+      question: 'What is SNAP-8?',
+      answer: 'SNAP-8 is an octapeptide researched for its effect on expression lines and neuromuscular signalling.'
+    },
+    {
+      question: 'How does SNAP-8 work?',
+      answer: 'It is studied for its effect on the SNARE complex, which is involved in neurotransmitter release at the neuromuscular junction.'
+    },
+    {
+      question: 'How does SNAP-8 differ from Argireline?',
+      answer: 'Both target the SNARE complex; SNAP-8 is a synthetic octapeptide studied for a longer-lasting effect in cosmetic research.'
+    },
+    {
+      question: 'Where can I compare SNAP-8 prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices for SNAP-8 products.'
+    },
+  ],
+
   'sections': [
     {
       'title': 'What Is SNAP-8?',
@@ -6986,6 +7261,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Preclinical only; in-vitro and rodent models' },
     { label: 'Primary Research Areas', value: 'Mitochondrial biogenesis, fatty-acid oxidation, metabolic syndrome, muscle endurance' },
   ],
+  faq: [
+    {
+      question: 'What is SLU-PP-332?',
+      answer: 'It is a small-molecule ERR agonist studied for mitochondrial and metabolic research.'
+    },
+    {
+      question: 'How does SLU-PP-332 work?',
+      answer: 'It acts as an agonist of oestrogen-related receptors (ERR), studied for its effect on oxidative metabolism and mitochondrial function.'
+    },
+    {
+      question: 'Is SLU-PP-332 a peptide?',
+      answer: 'No — it is a small molecule, grouped with peptides on research supplier sites.'
+    },
+    {
+      question: 'Where can I compare SLU-PP-332 prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices for SLU-PP-332.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is SLU-PP-332?',
@@ -7020,7 +7314,7 @@ const content: Record<string, ResearchPageContent> = {
   sections: [
     {
       title: 'What Is Thymalin?',
-      body: 'Thymalin (also spelled Timusamin) is a polypeptide complex isolated from calf thymus, developed in the former USSR in the 1970s\u20131980s by Vladimir Khavinson and Vyacheslav Morozov at what is now the Saint Petersburg Institute of Bioregulation and Gerontology. It belongs to a broader family of \u2018bioregulator\u2019 peptides built on the idea that short, tissue-derived peptides carry regulatory information that declines with age. Thymalin is not a single defined amino-acid sequence but a mixture of short peptides, generally under roughly 10 kDa, with a molecular weight spanning approximately 1,000 to 10,000 Daltons. Because it is a heterogeneous organ-derived extract rather than a purified molecule, it has no single chemical formula or PubChem identifier. Its main characterised active components include the EW dipeptide (the drug thymogen), the KE dipeptide (vilon), and the EDP tripeptide (crystagen). Thymalin is best described as an immunomodulatory thymus peptide complex studied in Russia, Eastern Europe and related longevity research for its effects on T-cell immunity and age-related immune decline. Note: Thymalin is not FDA-approved and is presented here for research and educational purposes only.\n\nDespite being sometimes grouped with single-sequence immune peptides such as [Thymosin Alpha-1](/compounds/thymosin-alpha-1), Thymalin is chemically distinct \u2014 it is a broad-spectrum mixture rather than a single chain. [**Compare Thymalin prices \u2192**](/compounds/thymalin) [**Related: Thymosin Alpha-1 \u2014 Immune Research \u2192**](/research/thymosin-alpha1-research-summary)'
+      body: 'Thymalin (also spelled Timusamin) is a polypeptide complex isolated from calf thymus, developed in the former USSR in the 1970s\u20131980s by Vladimir Khavinson and Vyacheslav Morozov at what is now the Saint Petersburg Institute of Bioregulation and Gerontology. It belongs to a broader family of \u2018bioregulator\u2019 peptides built on the idea that short, tissue-derived peptides carry regulatory information that declines with age. Thymalin is not a single defined amino-acid sequence but a mixture of short peptides, generally under roughly 10 kDa, with a molecular weight spanning approximately 1,000 to 10,000 Daltons. Because it is a heterogeneous organ-derived extract rather than a purified molecule, it has no single chemical formula or PubChem identifier. Its main characterised active components include the EW dipeptide (the drug thymogen), the KE dipeptide (vilon), and the EDP tripeptide (crystagen). Thymalin is best described as an immunomodulatory thymus peptide complex studied in Russia, Eastern Europe and related longevity research for its effects on T-cell immunity and age-related immune decline. Note: Thymalin is not FDA-approved and is presented here for research and educational purposes only.\n\nDespite being sometimes grouped with single-sequence immune peptides such as [Thymosin Alpha-1](/compounds/thymosin-alpha-1), Thymalin is chemically distinct \u2014 it is a broad-spectrum mixture rather than a single chain. [**Compare Thymalin prices \u2192**](/compounds/thymalin) [**Related: Thymosin Alpha-1 \u2014 Immune Research \u2192**](/research/thymosin-alpha-1-research-guide)'
     },
     {
       title: 'How Thymalin Works',
@@ -7042,7 +7336,27 @@ const content: Record<string, ResearchPageContent> = {
       title: 'References',
       body: '[1] Khavinson VKh. Peptides and Ageing. Neuro Endocrinol Lett. 2002;23 Suppl 3:11\u2013144. PMID 12374906.\n[2] Khavinson VKh, Morozov VG, et al. Effects of thymic peptides in experimental models. Bull Exp Biol Med. 2002. PMID 12096446.\n[3] The Influence of KE and EW Dipeptides in the Composition of the Thymalin Drug on Gene Expression. Adv Gerontol. 2002. PMID 12577695.\n[4] Khavinson VKh, Anisimov VN. Peptide regulation of aging: 35-year research experience. Bull Exp Biol Med. 2009;148(1):94\u20138. PMID 19902107.\n[5] Khavinson VKh, Linkova NS, Chalisova NI, Ivko OM. The Use of Thymalin for Immunocorrection and Molecular Aspects of Biological Activity. Biol Bull Rev. 2021;11(4):377\u201382. DOI 10.1134/S2079086421040046.\n[6] Khavinson VKh, et al. Peptide Regulation of Gene Expression: A Systematic Review. Int J Mol Sci. 2021. PMID 34834147.\n[7] Kuznik BI, Khavinson VKh, Linkova NS, et al. Peptide Drug Thymalin Regulates Immune Status in Severe COVID-19 Older Patients. Adv Gerontol. 2021;11(4):368\u201376. DOI 10.1134/S2079057021040068.'
     }
-  ]
+  ],
+  faq: [
+    {
+      question: 'What is Thymalin?',
+      answer: 'Thymalin is a thymic peptide complex studied for immune function and bioregulation research.'
+    },
+    {
+      question: 'How does Thymalin work?',
+      answer: 'It is studied for its effect on immune regulation, with research from the Khavinson bioregulator literature.'
+    },
+    {
+      question: 'How does Thymalin differ from Thymosin Alpha-1?',
+      answer: 'Thyroxin Alpha-1 is a defined synthetic peptide; Thymalin is a thymic extract peptide complex studied in a different research tradition.'
+    },
+    {
+      question: 'Where can I compare Thymalin prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for Thymalin.'
+    },
+  ],
+
+
 },
 
 'hexarelin-research-summary': {
@@ -7097,7 +7411,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: 'References',
-        body: '[1] Ghigo E, Arvat E, Camanni F. Growth hormone secretagogues as corticotropin-releasing factors. Front Neuroendocrinol. 1998. PMID query: GH secretagogue class reviews.\n[2] The cardiovascular action of hexarelin. Open Cardiovasc Med J / review — PMC4178518.\n[3] Benso A, et al. Hexarelin and cardiovascular function. Preclinical heart-failure and ischaemia-reperfusion models. PMID: 19247550.\n[4] Tiengo A, et al. Hexarelin GH-releasing activity versus GHRP-6/GHRP-2. J Endocrinol Invest.\n[5] Deghenghi R, et al. New growth hormone secretagogues. In: Bercu BB, Walker RF, eds. Growth Hormone Secretagogues. Springer; 1995:137-46.\n[6] Muccioli G, et al. GH-releasing activity of hexarelin in children with short stature. J Clin Endocrinol Metab. 1998;83(4):1170-4.\n[7] Smith RG, et al. Peptidomimetic regulation of growth hormone secretion. Endocr Rev. 1997;18(5):621-45.'
+        body: '[1] Ghigo E, Arvat E, Camanni F. Growth hormone secretagogues as corticotropin-releasing factors. Front Neuroendocrinol. 1998. PMID query: GH secretagogue class reviews.\n\n\nRelated research: [Hexarelin Research Guide](/research/hexarelin-research-guide) [Hexarelin Uk Price Guide](/research/hexarelin-uk-price-guide)[2] The cardiovascular action of hexarelin. Open Cardiovasc Med J / review — PMC4178518.\n[3] Benso A, et al. Hexarelin and cardiovascular function. Preclinical heart-failure and ischaemia-reperfusion models. PMID: 19247550.\n[4] Tiengo A, et al. Hexarelin GH-releasing activity versus GHRP-6/GHRP-2. J Endocrinol Invest.\n[5] Deghenghi R, et al. New growth hormone secretagogues. In: Bercu BB, Walker RF, eds. Growth Hormone Secretagogues. Springer; 1995:137-46.\n[6] Muccioli G, et al. GH-releasing activity of hexarelin in children with short stature. J Clin Endocrinol Metab. 1998;83(4):1170-4.\n[7] Smith RG, et al. Peptidomimetic regulation of growth hormone secretion. Endocr Rev. 1997;18(5):621-45.'
       }
     ]
   },
@@ -7226,7 +7540,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Safety & Considerations",
-      body: "Epitalon is generally regarded as well tolerated at research doses, reflecting its derivation from an endogenous pineal peptide. Reported effects are limited and mild, consistent with the compound's short plasma half-life (~10 minutes). However, because it interacts with the endocrine and melatonin axes, standard laboratory prudence applies: use only analytically verified, GMP-grade material, respect institutional biosafety and ethics approval, and be aware that the long-term human safety profile is not well characterised. Epitalon is strictly for laboratory research purposes and is not for human consumption."
+      body: "Epitalon is generally regarded as well tolerated at research doses, reflecting its derivation from an endogenous pineal peptide. Reported effects are limited and mild, consistent with the compound's short plasma half-life (~10 minutes). However, because it interacts with the endocrine and melatonin axes, standard laboratory prudence applies: use only analytically verified, GMP-grade material, respect institutional biosafety and ethics approval, and be aware that the long-term human safety profile is not well characterised. \n\nRelated research: [Epitalon Deep Dive](/research/epitalon-deep-dive) [Epitalon Vs Thymalin](/research/epitalon-vs-thymalin) [Buy Epitalon Uk](/research/buy-epitalon-uk)Epitalon is strictly for laboratory research purposes and is not for human consumption."
     }
   ],
   faq: [
@@ -7313,7 +7627,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: "Bottom Line",
-      body: 'KPV demonstrates that powerful biology can come in a very small package. This three-amino-acid α-MSH fragment combines receptor-mediated anti-inflammatory action, direct antimicrobial activity and gut-barrier protection into a single 342-Da molecule. Its appeal to researchers lies in this breadth — one peptide covering inflammation, infection and mucosal integrity — coupled with a short sequence that is easy to synthesise, stable and well tolerated. The strongest evidence sits in gastrointestinal inflammation models, where KPV consistently reduces colitis severity and protects the epithelial barrier. For researchers interested in inflammatory bowel disease, wound healing and antimicrobial peptides, [**KPV UK**](/compounds/kpv) is one of the most accessible tripeptides to source, available from 43 verified suppliers on ViralPeps.'
+      body: 'KPV demonstrates that powerful biology can come in a very small package. This three-amino-acid α-MSH fragment combines receptor-mediated anti-inflammatory action, direct antimicrobial activity and gut-barrier protection into a single 342-Da molecule. Its appeal to researchers lies in this breadth — one peptide covering inflammation, infection and mucosal integrity — coupled with a short sequence that is easy to synthesise, stable and well tolerated. The strongest evidence sits in gastrointestinal inflammation models, where \n\nRelated research: [Kpv Deep Dive](/research/kpv-deep-dive) [Kpv Vs Thymosin Alpha1](/research/kpv-vs-thymosin-alpha1) [Kpv For Inflammation](/research/kpv-for-inflammation)KPV consistently reduces colitis severity and protects the epithelial barrier. For researchers interested in inflammatory bowel disease, wound healing and antimicrobial peptides, [**KPV UK**](/compounds/kpv) is one of the most accessible tripeptides to source, available from 43 verified suppliers on ViralPeps.'
     }
   ],
   faq: [
@@ -7361,6 +7675,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Regulatory Status', value: 'Not approved for human use; research-use-only' },
     { label: 'Primary Research Areas', value: 'Muscle repair, satellite cell activation, tissue regeneration, hypertrophy, recovery' },
   ],
+  faq: [
+    {
+      question: 'What is MGF?',
+      answer: 'Mechano Growth Factor (MGF) is a splice variant of IGF-1 studied for muscle repair and hypertrophy research.'
+    },
+    {
+      question: 'How does MGF work?',
+      answer: 'It is an IGF-1 splice variant (IGF-1Ec) studied for its effect on muscle stem-cell activation and repair.'
+    },
+    {
+      question: 'What is the difference between MGF and PEG-MGF?',
+      answer: 'PEG-MGF is pegylated for a longer half-life in research; the standard MGF is unmodified.'
+    },
+    {
+      question: 'Where can I compare MGF prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for MGF and PEG-MGF.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is MGF?',
@@ -7372,7 +7705,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: 'Key Research Areas',
-      body: 'Research on MGF and PEG-MGF clusters around muscle biology and regenerative medicine:\n\n\u2022 Satellite cell activation & muscle repair \u2014 the central focus, exploring how MGF recruits resident muscle stem cells to regenerate damaged tissue;\n\n\u2022 Mechano-transduction & load sensing \u2014 studying how mechanical stretch and exercise govern IGF-1 gene splicing toward the Ec isoform;\n\n\u2022 Muscle hypertrophy & recovery \u2014 investigating MGF\u2019s contribution to local anabolic signalling and post-training recovery;\n\n\u2022 Tissue regeneration \u2014 broader interest in accelerated healing of skeletal muscle after injury or induced damage;\n\n\u2022 Ageing muscle (sarcopenia) \u2014 the decline in IGF-1Ec/mechano growth factor expression with age and disuse is studied as a contributor to impaired muscle regenerative capacity.\n\n[**Related: MOTS-c \u2014 Mitochondrial Metabolic Research \u2192**](/research/mots-c-research-summary) [**Related: IGF-1 LR3 (synthetic IGF-1 analogue) \u2192**](/research/igf-1-lr3-research-summary)'
+      body: 'Research on MGF and PEG-MGF clusters around muscle biology and regenerative medicine:\n\n\u2022 Satellite cell activation & muscle repair \u2014 the central focus, exploring how MGF recruits resident muscle stem cells to regenerate damaged tissue;\n\n\u2022 Mechano-transduction & load sensing \u2014 studying how mechanical stretch and exercise govern IGF-1 gene splicing toward the Ec isoform;\n\n\u2022 Muscle hypertrophy & recovery \u2014 investigating MGF\u2019s contribution to local anabolic signalling and post-training recovery;\n\n\u2022 Tissue regeneration \u2014 broader interest in accelerated healing of skeletal muscle after injury or induced damage;\n\n\u2022 Ageing muscle (sarcopenia) \u2014 the decline in IGF-1Ec/mechano growth factor expression with age and disuse is studied as a contributor to impaired muscle regenerative capacity.\n\n[**Related: MOTS-c \u2014 Mitochondrial Metabolic Research \u2192**](/research/mots-c-research-summary) [**Related: IGF-1 LR3 (synthetic IGF-1 analogue) \u2192**](/research/igf-1-lr3-research-guide)'
     },
     {
       title: 'IGF-1Ec vs IGF-1Ea vs PEG-MGF',
@@ -7404,6 +7737,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Primary Mechanism', value: 'Agonist at the LH/CG receptor — mimics luteinizing hormone' },
     { label: 'Primary Research Areas', value: 'Reproductive endocrinology, steroidogenesis, LH/CG receptor signalling' },
   ],
+  faq: [
+    {
+      question: 'What is HCG?',
+      answer: 'Human chorionic gonadotropin is a glycoprotein hormone studied for reproductive and endocrine research.'
+    },
+    {
+      question: 'How does HCG work?',
+      answer: 'It acts on the LH receptor, mimicking luteinising hormone in reproductive-endocrine signalling.'
+    },
+    {
+      question: 'Is HCG the same as LH?',
+      answer: 'It is not the same hormone, but it acts at the same receptor — the LH/CG receptor — which is why the distinction matters in research.'
+    },
+    {
+      question: 'Where can I compare HCG prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per IU for HCG.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is HCG?',
@@ -7415,7 +7767,7 @@ const content: Record<string, ResearchPageContent> = {
     },
     {
       title: 'Key Research Areas',
-      body: 'HCG research clusters around reproductive endocrinology and hormonal signalling:\n\n\u2022 LH/CG receptor signalling \u2014 the central focus, using HCG to activate LHCGR and study downstream steroidogenic and cAMP responses;\n\n\u2022 Steroidogenesis \u2014 investigating HCG-driven production of testosterone and related androgens in gonadal tissue;\n\n\u2022 Reproductive endocrinology \u2014 studying gonadotropin physiology, the HPG axis, and factors that regulate gonadal function;\n\n\u2022 Female reproductive physiology \u2014 modelling luteal support and early pregnancy signalling where HCG is the defining ligand;\n\n\u2022 Gonadotropin dynamics \u2014 exploring how tonic vs pulsatile LH-like stimulation differentially affects receptor desensitisation and steroid output.\n\n[**Related: HGH Frag 176-191 \u2014 metabolic research \u2192**](/research/hgh-fragment-176-191-research-summary)'
+      body: 'HCG research clusters around reproductive endocrinology and hormonal signalling:\n\n\u2022 LH/CG receptor signalling \u2014 the central focus, using HCG to activate LHCGR and study downstream steroidogenic and cAMP responses;\n\n\u2022 Steroidogenesis \u2014 investigating HCG-driven production of testosterone and related androgens in gonadal tissue;\n\n\u2022 Reproductive endocrinology \u2014 studying gonadotropin physiology, the HPG axis, and factors that regulate gonadal function;\n\n\u2022 Female reproductive physiology \u2014 modelling luteal support and early pregnancy signalling where HCG is the defining ligand;\n\n\u2022 Gonadotropin dynamics \u2014 exploring how tonic vs pulsatile LH-like stimulation differentially affects receptor desensitisation and steroid output.\n\n[**Related: HGH Frag 176-191 \u2014 metabolic research \u2192**](/research/fragment-176-191-research-guide)'
     },
     {
       title: 'HCG vs LH: Why the Distinction Matters',
@@ -7468,6 +7820,26 @@ const content: Record<string, ResearchPageContent> = {
       body: '[1] Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide in the light of the new gene data. Int J Mol Sci. 2018;19(7):1985. PMID 29973550.\n[2] Pickart L. The human tri-peptide GHK and tissue remodeling. J Biomater Sci Polym Ed. 2008;19(8):969\u2013988. PMID 18644225.\n[3] Maquart FX, Pickart L, Laurent M, Gillery P, Monboisse JC, Borel JP. Stimulation of collagen synthesis in fibroblast cultures by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+. FEBS Lett. 1988;238(2):343\u2013346. PMID 3169198.\n[4] Pickart L, Goodman S, inventors. Anti-aging and tissue-regeneration peptides. US Patent.\n[5] Wegrowski Y, Maquart FX, Borel JP. Stimulation of sulfated glycosaminoglycan synthesis by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+. Life Sci. 1992;51(13):1049\u20131056. PMID 1513214.'
     }
   ],
+  faq: [
+    {
+      question: 'What is AHK-Cu?',
+      answer: 'AHK-Cu is a copper tripeptide researched for skin, hair and tissue-repair applications.'
+    },
+    {
+      question: 'How does AHK-Cu work?',
+      answer: 'It is a copper-peptide complex studied for its effects on collagen and skin biology.'
+    },
+    {
+      question: 'How does AHK-Cu compare with GHK-Cu?',
+      answer: 'Both are copper peptides. GHK-Cu is the better-researched; AHK-Cu is a related copper tripeptide studied for hair and skin research.'
+    },
+    {
+      question: 'Where can I compare AHK-Cu prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg for AHK-Cu.'
+    },
+  ],
+
+
 },
 
 'll37-research-summary': {
@@ -7540,6 +7912,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Preclinical / investigational research' },
     { label: 'Primary Research Areas', value: 'Sustained GH/IGF-1 elevation, GH-axis research, body composition' },
   ],
+  faq: [
+    {
+      question: 'What is CJC-1295 with DAC?',
+      answer: 'It is a GHRH analogue with a drug-affinity complex (DAC) that extends its half-life to allow intermittent dosing.'
+    },
+    {
+      question: 'How does CJC-1295 with DAC work?',
+      answer: 'It binds the GHRH receptor and sustains growth-hormone release, with the DAC moiety prolonging its action.'
+    },
+    {
+      question: 'How does it differ from CJC-1295 without DAC?',
+      answer: 'The DAC-extended form has a much longer half-life; the no-DAC form is shorter-acting and dosed more frequently.'
+    },
+    {
+      question: 'Where can I compare CJC-1295 with DAC prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg.'
+    },
+  ],
+
   sections: [
     {
       title: 'Overview',
@@ -7613,7 +8004,7 @@ const content: Record<string, ResearchPageContent> = {
       },
       {
         title: "Safety & Considerations",
-        body: "Oxytocin is exceptionally well characterised in human medicine as an approved obstetrical drug for labour induction and postpartum haemorrhage, which gives it an extensive clinical safety record unavailable to most research peptides. However, at high doses it can cause uterine contractions, hypotension and antidiuretic effects, so laboratory protocols must respect systemic exposure risks. When used for behavioural research, adverse effects reported in clinical trials are generally mild and transient. As with all research peptides, use only analytically verified, GMP-grade material, obtain institutional ethics and biosafety approval, and never administer outside regulated research settings. Oxytocin is strictly for laboratory research purposes and is not for human consumption."
+        body: "Oxytocin is exceptionally well characterised in human medicine as an approved obstetrical drug for labour induction and postpartum haemorrhage, which gives it an extensive clinical safety record unavailable to most research peptides. However, at high doses it can cause uterine contractions, hypotension and antidiuretic effects, so laboratory protocols must respect systemic exposure risks. When used for behavioural research, adverse effects reported in clinical trials are generally mild and transient. As with all research peptides, use only analytically verified, GMP-grade material, obtain institutional ethics and biosafety approval, and never administer outside regulated research settings. \n\nRelated research: [Oxytocin Deep Dive](/research/oxytocin-deep-dive) [Oxytocin User Reports](/research/oxytocin-user-reports) [Oxytocin Vs Melanotan Ii](/research/oxytocin-vs-melanotan-ii)Oxytocin is strictly for laboratory research purposes and is not for human consumption."
       }
     ],
     faq: [
@@ -7662,6 +8053,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Phase 2 / Phase 3 clinical trial data' },
     { label: 'Primary Research Areas', value: 'Weight management, glucose regulation, energy expenditure, metabolic syndrome' },
   ],
+  faq: [
+    {
+      question: 'What is Mazdutide?',
+      answer: 'Mazdutide is a dual GLP-1/glucagon receptor agonist studied for obesity and metabolic research.'
+    },
+    {
+      question: 'How does Mazdutide work?',
+      answer: 'It acts on both the GLP-1 and glucagon receptors, which is why it has been studied for weight loss and liver-fat outcomes.'
+    },
+    {
+      question: 'What trials have studied Mazdutide?',
+      answer: 'The GLORY-1 and GLORY-2 trials are the main clinical programmes in the literature.'
+    },
+    {
+      question: 'Where can I compare Mazdutide prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is Mazdutide?',
@@ -7704,6 +8114,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Phase 2 / Phase 3 clinical trial data' },
     { label: 'Primary Research Areas', value: 'Weight management, satiety, food intake, metabolic health, GLP-1 combination research' },
   ],
+  faq: [
+    {
+      question: 'What is Cagrilintide?',
+      answer: 'Cagrilintide is a long-acting amylin receptor agonist studied for appetite and weight-loss research.'
+    },
+    {
+      question: 'How does Cagrilintide work?',
+      answer: 'It acts on amylin receptors in the brain to influence appetite and satiety signalling.'
+    },
+    {
+      question: 'Is Cagrilintide combined with semaglutide?',
+      answer: 'Yes — the CagriSema combination (cagrilintide plus semaglutide) is a major trial programme in the literature.'
+    },
+    {
+      question: 'Where can I compare Cagrilintide prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is Cagrilintide?',
@@ -7745,6 +8174,25 @@ const content: Record<string, ResearchPageContent> = {
     { label: 'Evidence Strength', value: 'Phase 2 clinical trial data; Phase 3 SYNCHRONIZE programme ongoing' },
     { label: 'Primary Research Areas', value: 'Obesity, weight management, MASH/NASH, metabolic dysfunction, NAFLD' },
   ],
+  faq: [
+    {
+      question: 'What is Survodutide?',
+      answer: 'Survodutide is a dual glucagon/GLP-1 receptor agonist studied for obesity and liver disease research.'
+    },
+    {
+      question: 'How does Survodutide work?',
+      answer: 'It acts on both glucagon and GLP-1 receptors, and has been studied for liver-fat endpoints as well as weight.'
+    },
+    {
+      question: 'What evidence exists for Survodutide?',
+      answer: 'Phase 2 trial data in obesity and MASH shows liver-fat reductions; it is an investigational compound.'
+    },
+    {
+      question: 'Where can I compare Survodutide prices in the UK?',
+      answer: 'ViralPeps lists verified UK suppliers with live prices and cost per mg.'
+    },
+  ],
+
   sections: [
     {
       title: 'What Is Survodutide?',
@@ -9466,7 +9914,7 @@ slug: 'bpc-157-for-recovery',
     },
     {
       title: 'P21 in the UK Research Supply Market',
-      body: 'P21 sits in the thin end of the UK research peptide market. Unlike the incretin-based compounds, which are stocked by dozens of vendors, P21 has a small number of UK listings and it is not carried by most generalist peptide suppliers.\n\nThat has three practical consequences. First, price competition is limited, so cost per milligram is higher than for mainstream compounds. Second, vial sizes are restricted — smaller presentations are more common because vendors are cautious about stocking a slow-moving line. Third, and most importantly, the thinness of supply makes verification more difficult: with few listings to compare, there is less documentation in circulation to benchmark against.\n\nBecause P21 has a small molecular weight and is synthesised by standard solid-phase methods, the material itself is not hard to produce. The risk in this category is not synthesis, it is identity and purity documentation. A P21 listing should be supported by a batch-matched certificate of analysis with HPLC purity and mass-spectrometric confirmation, and the mass figure should be consistent with the ~1.2 kDa acetylated, amidated D-amino-acid peptide — not with the unmodified L-sequence, which is a different and cheaper product.\n\nThe live UK comparison table is on the [**P21 price comparison hub →**](/compounds/p21). Because supply is thin, verify availability before treating any listed price as current.\n\nRelated reading: the [**P21 research summary →**](/research/p21-research-summary) for the condensed version and [**Semax**](/compounds/semax) for a comparison against the better-characterised synthetic neuropeptide, plus the [**peptide reconstitution guide →**](/research/peptide-reconstitution-guide) if you are handling a small-quantity neuropeptide for the first time.',
+      body: 'P21 sits in the thin end of the UK research peptide market. Unlike the incretin-based compounds, which are stocked by dozens of vendors, P21 has a small number of UK listings and it is not carried by most generalist peptide suppliers.\n\nThat has three practical consequences. First, price competition is limited, so cost per milligram is higher than for mainstream compounds. Second, vial sizes are restricted — smaller presentations are more common because vendors are cautious about stocking a slow-moving line. Third, and most importantly, the thinness of supply makes verification more difficult: with few listings to compare, there is less documentation in circulation to benchmark against.\n\nBecause P21 has a small molecular weight and is synthesised by standard solid-phase methods, the material itself is not hard to produce. The risk in this category is not synthesis, it is identity and purity documentation. A P21 listing should be supported by a batch-matched certificate of analysis with HPLC purity and mass-spectrometric confirmation, and the mass figure should be consistent with the ~1.2 kDa acetylated, amidated D-amino-acid peptide — not with the unmodified L-sequence, which is a different and cheaper product.\n\nThe live UK comparison table is on the [**P21 price comparison hub →**](/compounds/p21). Because supply is thin, verify availability before treating any listed price as current.\n\nRelated reading: the [**P21 research summary →**](/research/p21-deep-dive) for the condensed version and [**Semax**](/compounds/semax) for a comparison against the better-characterised synthetic neuropeptide, plus the [**peptide reconstitution guide →**](/research/peptide-reconstitution-guide) if you are handling a small-quantity neuropeptide for the first time.',
     },
     {
       title: 'Bottom Line',
@@ -13497,7 +13945,7 @@ slug: 'bpc-157-for-recovery',
     },
     {
       title: 'The Evidence Problem, Stated Plainly',
-      body: 'This is the section most vendor pages omit, so it goes near the top here.\n\nSelank has human data. The 2008 study by Zozulia and colleagues evaluated the efficacy and possible mechanisms of Selank in the therapy of generalised anxiety disorders and neurasthenia (PMID 18454096). Medvedev and colleagues published on optimising anxiety disorder treatment with Selank in 2015 (PMID 26356395). Uchakina and colleagues reported immunomodulatory effects in patients with anxiety-asthenic disorders (PMID 18577961). These are human studies in patients, not animal work, and that is genuinely more than most research peptides can claim.\n\nThe problem is what kind of studies they are. They are published in *Zhurnal Nevrologii i Psikhiatrii imeni S.S. Korsakova* — the Korsakov Journal of Neurology and Psychiatry, a Russian-language journal — and they are, as far as can be established from the abstracts and citation record, largely open-label or uncontrolled designs. There is no randomised, double-blind, placebo-controlled trial of Selank indexed in PubMed in the format a UK or EU regulator would accept as evidence of efficacy. There is no effect size with a confidence interval. There is no Cochrane review.\n\nThat does not mean the studies are worthless. Observational and open-label work has legitimate signal value, and a compound with three decades of clinical use in one country is not the same as a compound with no human exposure at all. But it does mean that a supplier page presenting Selank as a proven anxiolytic is presenting an evidence base that has not been through the process that would make that claim defensible.\n\nA useful comparison within the same family: [**Semax →**](/compounds/semax) also has Russian human trials, including Gusev and colleagues\' work in ischemic stroke (PMID 29798983), and also lacks Western controlled trials. The two compounds share a regulatory and publication history, which is why they are usually discussed together, and why the same caution applies to both.\n\nFor the wider context on how much human evidence exists behind the compounds in this catalogue, the [**peptide purity guide →**](/research/peptide-purity-guide) and the [**COA verification guide →**](/research/coa-verification-guide) cover the documentation side, and the [**oxytocin nasal spray research summary →**](/research/oxytocin-nasal-spray-research-summary) is a useful worked example of what it looks like when a peptide with extensive Western trials still fails its definitive test.',
+      body: 'This is the section most vendor pages omit, so it goes near the top here.\n\nSelank has human data. The 2008 study by Zozulia and colleagues evaluated the efficacy and possible mechanisms of Selank in the therapy of generalised anxiety disorders and neurasthenia (PMID 18454096). Medvedev and colleagues published on optimising anxiety disorder treatment with Selank in 2015 (PMID 26356395). Uchakina and colleagues reported immunomodulatory effects in patients with anxiety-asthenic disorders (PMID 18577961). These are human studies in patients, not animal work, and that is genuinely more than most research peptides can claim.\n\nThe problem is what kind of studies they are. They are published in *Zhurnal Nevrologii i Psikhiatrii imeni S.S. Korsakova* — the Korsakov Journal of Neurology and Psychiatry, a Russian-language journal — and they are, as far as can be established from the abstracts and citation record, largely open-label or uncontrolled designs. There is no randomised, double-blind, placebo-controlled trial of Selank indexed in PubMed in the format a UK or EU regulator would accept as evidence of efficacy. There is no effect size with a confidence interval. There is no Cochrane review.\n\nThat does not mean the studies are worthless. Observational and open-label work has legitimate signal value, and a compound with three decades of clinical use in one country is not the same as a compound with no human exposure at all. But it does mean that a supplier page presenting Selank as a proven anxiolytic is presenting an evidence base that has not been through the process that would make that claim defensible.\n\nA useful comparison within the same family: [**Semax →**](/compounds/semax) also has Russian human trials, including Gusev and colleagues\' work in ischemic stroke (PMID 29798983), and also lacks Western controlled trials. The two compounds share a regulatory and publication history, which is why they are usually discussed together, and why the same caution applies to both.\n\nFor the wider context on how much human evidence exists behind the compounds in this catalogue, the [**peptide purity guide →**](/research/high-purity-research-peptides) and the [**COA verification guide →**](/research/how-to-read-a-coa) cover the documentation side, and the [**oxytocin nasal spray research summary →**](/research/oxytocin-nasal-spray-research-summary) is a useful worked example of what it looks like when a peptide with extensive Western trials still fails its definitive test.',
     },
     {
       title: 'The UK Supply Market: 72 Vendors, 83 Listings, £7.50 to £199.99',
@@ -16930,7 +17378,7 @@ slug: 'bpc-157-for-recovery',
     },
     {
       title: 'Reconstitution: Three Peptides, One Solvent Volume',
-      body: 'A blend introduces a handling problem that single-peptide vials do not have, and it is worth stating plainly even though this guide gives no dosing protocols.\n\nWhen you reconstitute a single lyophilised peptide with bacteriostatic water, the volume you add determines the concentration of one known entity. When you reconstitute a three-component blend, the same volume determines three concentrations simultaneously — and because the three components are present in very different masses, their resulting concentrations are very different too. A vial with 50mg GHK-Cu and 10mg each of BPC-157 and TB-500 added to a given volume produces a solution where the GHK-Cu concentration is five times the other two. You cannot adjust the ratio; it was set by the fill.\n\nTwo further points follow. The three peptides have different molecular weights and different solubilities, and there is no guarantee that all three dissolve at the same rate or stay in solution identically — a cloudy or incompletely dissolving blend is a signal worth recording. And once reconstituted, the stability of the mixture is governed by the least stable component, not the average. The [**bacteriostatic water guide**](/research/bacteriostatic-water-guide) covers the solvent side of this properly.\n\nFor research design, the implication is that a blend removes a degree of freedom. If your model needs independent control of the three concentrations, three single-compound vials give you that control and a blend does not.',
+      body: 'A blend introduces a handling problem that single-peptide vials do not have, and it is worth stating plainly even though this guide gives no dosing protocols.\n\nWhen you reconstitute a single lyophilised peptide with bacteriostatic water, the volume you add determines the concentration of one known entity. When you reconstitute a three-component blend, the same volume determines three concentrations simultaneously — and because the three components are present in very different masses, their resulting concentrations are very different too. A vial with 50mg GHK-Cu and 10mg each of BPC-157 and TB-500 added to a given volume produces a solution where the GHK-Cu concentration is five times the other two. You cannot adjust the ratio; it was set by the fill.\n\nTwo further points follow. The three peptides have different molecular weights and different solubilities, and there is no guarantee that all three dissolve at the same rate or stay in solution identically — a cloudy or incompletely dissolving blend is a signal worth recording. And once reconstituted, the stability of the mixture is governed by the least stable component, not the average. The [**bacteriostatic water guide**](/compounds/bacteriostatic-water) covers the solvent side of this properly.\n\nFor research design, the implication is that a blend removes a degree of freedom. If your model needs independent control of the three concentrations, three single-compound vials give you that control and a blend does not.',
     },
     {
       title: 'What to Check on a GLOW Certificate of Analysis',
@@ -17994,7 +18442,7 @@ slug: 'bpc-157-for-recovery',
     },
     {
       title: "The Marketing Premium You Are Actually Paying For",
-      body: "There is a pattern in how this compound is written about that maps directly onto how it is priced, and it is worth naming.\n\nGHRP-2 is sold as the potent one — the strongest growth hormone releaser in its class, the upgrade over GHRP-6. The pages that make this argument tend to cite a real in-vitro study and then describe it in terms the study does not support: a fold-difference that appears nowhere in the abstract, a normalisation to GHRP-6 when the in-vivo comparison was actually against hexarelin, and a conflated claim about cortisol and prolactin where the cited evidence turns out to be a GHRP-6 sleep study. None of this is the product's fault. It is the marketing layer, and it is doing the work that a price premium needs.\n\nThe underlying reality is less marketable. GHRP-2 is a hexapeptide with a well-characterised diagnostic role, a five-day human study showing attenuation of the growth hormone response with no IGF-I change, and no controlled trial base for any body-composition or recovery outcome. One of its most distinctive regulatory facts is that it is banned in sport at all times. That is a genuinely interesting compound. It is not a premium product, and the chemistry does not support a premium price.\n\nWhich brings the analysis back to where it started. The £7.95 5 mg vial and the £40.02 10 mg vial contain the same molecule at the same formula and the same mass. The difference between them is a certificate you have not read and a marketing page you have. Normalise to the milligram, buy in the £1.50 to £2.10 band, and spend the saving on a supplier whose lot numbers resolve.",
+      body: "There is a pattern in how this compound is written about that maps directly onto how it is priced, and it is worth naming.\n\nGHRP-2 is sold as the potent one — the strongest growth hormone releaser in its class, the upgrade over GHRP-6. \n\nRelated research: [\n\nRelated research: [Melanotan Ii Research Summary](/research/melanotan-ii-research-summary) [Melanotan 2 For Tanning](/research/melanotan-2-for-tanning) [Melanotan Ii Suppliers Uk](/research/melanotan-ii-suppliers-uk)Tb500 Vs Bpc157](/research/tb500-vs-bpc157) [Bpc157 Tb500 Recovery Stack](/research/bpc157-tb500-recovery-stack) [Bpc157 Deep Dive 2](/research/bpc157-deep-dive-2) [Bpc 157 For Recovery](/research/bpc-157-for-recovery)The pages that make this argument tend to cite a real in-vitro study and then describe it in terms the study does not support: a fold-difference that appears nowhere in the abstract, a normalisation to GHRP-6 when the in-vivo comparison was actually against hexarelin, and a conflated claim about cortisol and prolactin where the cited evidence turns out to be a GHRP-6 sleep study. None of this is the product's fault. It is the marketing layer, and it is doing the work that a price premium needs.\n\nThe underlying reality is less marketable. GHRP-2 is a hexapeptide with a well-characterised diagnostic role, a five-day human study showing attenuation of the growth hormone response with no IGF-I change, and no controlled trial base for any body-composition or recovery outcome. One of its most distinctive regulatory facts is that it is banned in sport at all times. That is a genuinely interesting compound. It is not a premium product, and the chemistry does not support a premium price.\n\nWhich brings the analysis back to where it started. The £7.95 5 mg vial and the £40.02 10 mg vial contain the same molecule at the same formula and the same mass. The difference between them is a certificate you have not read and a marketing page you have. Normalise to the milligram, buy in the £1.50 to £2.10 band, and spend the saving on a supplier whose lot numbers resolve.",
     },
   ],
   faq: [
