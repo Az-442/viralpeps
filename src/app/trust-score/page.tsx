@@ -1,6 +1,7 @@
 import HeaderNav from "@/components/HeaderNav";
 import Footer from "@/components/Footer";
 import TrustScoreIcon from "@/components/TrustScoreIcon";
+import { JsonLd, SITE_URL, SITE_NAME } from "@/components/JsonLd";
 
 export const metadata = {
   title: "TrustScore — How ViralPeps Rates Every UK Supplier",
@@ -39,8 +40,63 @@ const caps = [
 ];
 
 export default function TrustScorePage() {
+  const pageUrl = `${SITE_URL}/trust-score`;
+
+  const faq = {
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What is TrustScore?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "TrustScore is ViralPeps' method-backed rating from 0 to 100 of how transparent and verifiable a UK peptide supplier is. It is built from automated site checks, a domain signal and the audited business identity.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can a supplier pay to change their TrustScore?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "No. The method is not for sale — listing is free and partnerships or paid packs cannot change an independent score.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What does TrustScore measure?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "TrustScore measures transparency and verifiability only. It is not a measure of product safety, purity or legality.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What caps a TrustScore?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "No verifiable business identity behind the store, marketing research chemicals for human or medical use, or no verifiable domain ownership.",
+        },
+      },
+    ],
+  };
+
+  const webPage = {
+    "@type": "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: "TrustScore — How ViralPeps Rates Every UK Supplier",
+    description:
+      "TrustScore is ViralPeps' method-backed rating (0-100) of how transparent and verifiable every UK peptide supplier is. Never for sale.",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@type": "Thing", name: "Peptide supplier trust ratings" },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    inLanguage: "en-GB",
+  };
+
   return (
     <div className="min-h-screen bg-white">
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [webPage, faq] }} />
       <HeaderNav />
 
       <section className="bg-gradient-to-br from-[#0b1a2e] via-[#1a2d4a] to-[#0b1a2e] py-16">

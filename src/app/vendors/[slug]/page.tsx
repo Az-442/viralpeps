@@ -181,6 +181,53 @@ export default async function VendorPage({ params }: { params: Promise<{ slug: s
       {/* Vendor Organization (AggregateRating omitted — no real reviewCount in data) */}
       <JsonLd data={vendorOrganization({ name: vendor.name, slug: vendor.slug, website: vendor.website, description: vendor.description })} />
 
+      {/* Review — ViralPeps' TrustScore assessment of this supplier.
+          Only emitted where a TrustScore exists. No aggregateRating / reviewCount:
+          there is a single reviewer and no user-submitted reviews, so a star
+          rating would not be honest. */}
+      {trust.score > 0 && (
+        <JsonLd
+          data={{
+            "@type": "Review",
+            itemReviewed: {
+              "@type": "Organization",
+              name: vendor.name,
+              url: `https://www.viralpeps.co.uk/vendors/${vendor.slug}`,
+              ...(vendor.website ? { sameAs: [vendor.website] } : {}),
+            },
+            author: {
+              "@type": "Person",
+              name: "ViralPeps",
+              url: "https://www.viralpeps.co.uk/trust-score",
+            },
+            publisher: {
+              "@type": "Organization",
+              name: "ViralPeps",
+              url: "https://www.viralpeps.co.uk",
+            },
+            reviewRating: {
+              "@type": "Rating",
+              ratingValue: trust.score,
+              bestRating: 100,
+              worstRating: 0,
+            },
+            reviewBody: `${vendor.name} scores ${trust.score}/100 on the ViralPeps TrustScore — a method-backed rating of how transparent and verifiable the supplier is, built from automated site checks, domain verification and audited business identity. TrustScore is not for sale.`,
+            positiveNotes: {
+              "@type": "ItemList",
+              itemListElement: trust.ticks.map((t, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: t,
+              })),
+            },
+            url: `https://www.viralpeps.co.uk/vendors/${vendor.slug}`,
+            datePublished: (vendor as { _autoChecks?: { checkedAt?: string } })._autoChecks?.checkedAt
+              ? (vendor as { _autoChecks?: { checkedAt?: string } })._autoChecks!.checkedAt!.slice(0, 10)
+              : "2026-12-01",
+          }}
+        />
+      )}
+
       {/* BREADCRUMB — data-driven via config map */}
       <BreadcrumbList items={getBreadcrumbs("vendors", vendor.name)} />
 
