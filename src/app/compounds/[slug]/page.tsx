@@ -261,7 +261,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   ];
   const descMid = ` prices from ${sourceCount} verified UK suppliers${
     minPrice > 0 ? `, from £${minPrice.toFixed(2)} per vial` : ""
-  }.${purityLabel ? ` Purity ${purityLabel}.` : ""}`;
+  }.${purityLabel ? ` Purity ${purityLabel}.` : ""} `;
   let fallbackDesc = "";
   for (const nm of [compound.name, `${compound.name} UK`]) {
     for (const t of DESC_TAILS) {
