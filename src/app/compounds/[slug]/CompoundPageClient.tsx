@@ -580,6 +580,12 @@ export default function CompoundPageClient({
       overview: (
         <div id="profile-overview" className="scroll-mt-24">
           <div className="space-y-6">
+            {compound.aliases && compound.aliases.length > 0 && (
+              <p className="text-sm text-gray-500">
+                <span className="font-semibold text-gray-700">Also known as:</span>{" "}
+                {compound.aliases.join(", ")}
+              </p>
+            )}
             <div>
               <h3 className="text-base font-bold text-gray-900 mb-3">What is {compoundName}?</h3>
               <p className="text-base text-gray-600 leading-relaxed">{data.overview.whatIs}</p>

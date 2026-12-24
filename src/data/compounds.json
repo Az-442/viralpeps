@@ -29966,7 +29966,11 @@
     "id": "adipotide-ftpp-5mg",
     "name": "Adipotide (FTPP) 5mg",
     "slug": "adipotide-ftpp-5mg",
-    "aliases": [],
+    "aliases": [
+      "Adipotide",
+      "FTPP",
+      "Prohibitin Targeting Peptide"
+    ],
     "category": "glp-1-agonists",
     "description": "Adipotide (FTPP) 5mg — research grade material supplied for laboratory research use only.",
     "mechanism": "Under research. See product page for details.",
@@ -32235,7 +32239,9 @@
     "id": "tp2-10mg",
     "name": "TP2 10mg",
     "slug": "tp2-10mg",
-    "aliases": [],
+    "aliases": [
+      "TP2"
+    ],
     "category": "anti-aging",
     "description": "TP2 10mg — research grade material supplied for laboratory research use only.",
     "mechanism": "Under research. See product page for details.",
@@ -32334,7 +32340,10 @@
     "id": "vilon-20mg",
     "name": "Vilon 20mg",
     "slug": "vilon-20mg",
-    "aliases": [],
+    "aliases": [
+      "Vilon",
+      "Lys-Glu"
+    ],
     "category": "immunity-peptides",
     "description": "Vilon 20mg — research grade material supplied for laboratory research use only.",
     "mechanism": "Under research. See product page for details.",
@@ -32390,7 +32399,10 @@
     "id": "cardiogen-research-peptide",
     "name": "Cardiogen",
     "slug": "cardiogen-research-peptide",
-    "aliases": [],
+    "aliases": [
+      "Cardiogen",
+      "Cardiogen Peptide"
+    ],
     "category": "anti-aging",
     "description": "Cardiogen — research peptide for laboratory use only.",
     "mechanism": "Under research.",
@@ -32486,7 +32498,10 @@
     "id": "cortagen-research-peptide",
     "name": "Cortagen",
     "slug": "cortagen-research-peptide",
-    "aliases": [],
+    "aliases": [
+      "Cortagen",
+      "Cortagen Peptide"
+    ],
     "category": "anti-aging",
     "description": "Cortagen — research peptide for laboratory use only.",
     "mechanism": "Under research.",
@@ -36829,7 +36844,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Tesofensine",
+      "Tesofensine Citrate",
+      "NS2330"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -36996,7 +37015,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Tesofensine",
+      "Tesofensine Citrate",
+      "NS2330"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -37118,7 +37141,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Follistatin 344",
+      "FS-344",
+      "FST-344"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -37243,7 +37270,12 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Ibutamoren",
+      "Nutrobal",
+      "MK-677",
+      "Ibutamoren Mesylate"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -37447,7 +37479,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Gagrilintide",
+      "Cagrilintide",
+      "AMG 133"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -37555,7 +37591,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "IGF-1 (1-3)",
+      "IGF-1 LR3",
+      "Long R3 IGF-1"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -37657,7 +37697,11 @@
       }
     ],
     "faq": [],
-    "aliases": [],
+    "aliases": [
+      "Myostatin",
+      "GDF-8",
+      "Myostatin Inhibitor"
+    ],
     "cas": "",
     "molarMass": "",
     "sequence": "",
@@ -40387,7 +40431,10 @@
     "id": "b7-33",
     "name": "B7-33",
     "slug": "b7-33",
-    "aliases": [],
+    "aliases": [
+      "B7-33",
+      "B7 33"
+    ],
     "category": "research-compounds",
     "description": "B7-33 is a research peptide derived from relaxin, studied for its potential in fibrosis, cancer, and cardiovascular research through RXFP1 receptor modulation.",
     "mechanism": "RXFP1 receptor modulation with antifibrotic and vasodilatory properties.",
@@ -40686,6 +40733,12 @@
         "inStock": true,
         "image": "/images/products/novaryn-labs/epithalon.webp"
       }
+    ],
+    "aliases": [
+      "Epitalon",
+      "Epithalamin",
+      "Ala-Glu-Asp-Gly",
+      "AEDG"
     ]
   },
   {
@@ -40701,6 +40754,11 @@
         "inStock": false,
         "image": "/images/products/alphamino/mt2.webp"
       }
+    ],
+    "aliases": [
+      "Melanotan II",
+      "MT-II",
+      "Melanotan 2"
     ]
   },
   {
@@ -41365,6 +41423,12 @@
         "question": "How should the blend be stored once reconstituted?",
         "answer": "Lyophilised material is normally kept refrigerated at 2–8 °C, protected from light and with desiccant. Reconstituted solutions are less stable and are typically refrigerated and used within a short window. Because two peptides share one solution, degradation of either shifts the effective ratio, so use reconstituted material promptly and avoid freeze-thaw cycling. Follow the supplier's stated conditions."
       }
+    ],
+    "aliases": [
+      "CJC-1295 / Ipamorelin",
+      "CJC Ipamorelin blend",
+      "Ipamorelin + CJC-1295",
+      "CJC-1295 Ipamorelin Stack"
     ]
   },
   {
@@ -41437,6 +41501,13 @@
         "image": "/images/products/hipeptides/cjc-1295-dac.webp",
         "dosage": "https://api.hipeptides.co.uk/static/cjc-1295-dac-1-hp1.webp"
       }
+    ],
+    "aliases": [
+      "CJC-1295 DAC",
+      "CJC-1295 with DAC",
+      "DAC GRF",
+      "Modified GRF 1-29 with DAC",
+      "Tetrasubstituted GRF(1-29)"
     ]
   },
   {
@@ -41628,7 +41699,13 @@
         "dosage": "10mg"
       }
     ],
-    "faq": []
+    "faq": [],
+    "aliases": [
+      "MT-I",
+      "MT1",
+      "Melanotan 1",
+      "Afamelanotide"
+    ]
   },
   {
     "id": "bpc-157-tb-500",
@@ -41875,7 +41952,9 @@
     "id": "eloralintide",
     "name": "Eloralintide",
     "slug": "eloralintide",
-    "aliases": [],
+    "aliases": [
+      "Eloralintide acetate"
+    ],
     "category": "glp-1-agonists",
     "description": "Eloralintide is a research-grade peptide belonging to the amylin receptor agonist class. It is under investigation for metabolic research applications including appetite regulation and energy homeostasis.",
     "mechanism": "Amylin receptor agonist. Eloralintide activates amylin receptors which are involved in the regulation of gastric emptying, glucagon secretion, and satiety signalling.",
@@ -42399,6 +42478,11 @@
         "image": "/images/products/corex-vitality/pt-141.webp",
         "dosage": "10mg"
       }
+    ],
+    "aliases": [
+      "Bremelanotide",
+      "PT141",
+      "Vyleesi"
     ]
   },
   {
