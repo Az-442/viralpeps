@@ -6609,5 +6609,27 @@
     },
     "referralParam": "ref",
     "referralCode": "ELH3N9S8"
+  },
+  {
+    "id": "cobalt-peptides-2",
+    "name": "Cobalt Peptides",
+    "slug": "cobalt-peptides-2",
+    "website": "https://cobaltpeptides.co.uk",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Cobalt Peptides is a UK supplier of research peptides for laboratory use. All stock is held in the UK and dispatched from the UK, with published certificates of analysis and a batch verification tool on our site. Our catalogue covers 61 products across tissue repair, metabolic, growth factor, cognitive, circadian, immunological, longevity and dermal research, plus peptide blends and laboratory supplies such as bacteriostatic water. Support is available by email, phone (0113 345 7200) and Telegram, Monday to Friday, 9am to 5pm UK time. All products are sold strictly for in-vitro research use only.",
+    "highlights": [
+      "GLP-1 Agonists",
+      "GHRPs",
+      "Cognitive",
+      "GH Releasing",
+      "Other"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "info@cobaltpeptides.co.uk"
   }
 ]
