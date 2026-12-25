@@ -2136,3 +2136,12 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Hub tiles wired in /compounds/[slug] (bg-indigo-50) + stats/rows/siblings in /compound-guides/[slug]. CompoundKey union + COMPOUND_NAMES extended with "follistatin-344".
 - Demand note: `cheapest/price-comparison/supplier` modifiers returned 0 UK autocomplete for the long compounds wording; substituted the `follistatin 344` short form (matches the existing silo slug pattern used by AOD-9604). All 6 spokes carry ≥1 UK autocomplete hit.
 - **Next in queue: `thymosin-alpha-1`** (Tier 2 — next unregistered after follistatin-344).
+
+## ✅ DONE — GHRP-6 silo (25 Dec 2026)
+- commit `0fae5336b` · deploy `dpl_F5Dfz62GgpZxaaotJGLUpNQGNboF`
+- 6 spokes, build passed, all 6 prerendered. Word counts 1227–1468. Descriptions 155–158, titles <70.
+- where-to-buy-ghrp-6-uk · cheapest-ghrp-6-uk · ghrp-6-price-comparison-uk · buy-ghrp-6-online-uk · ghrp-6-uk-supplier · best-ghrp-6-peptide
+- Data: src/data/ghrp-6-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (hexapeptide, GHS-R1a agonist) framing, 42 source entries, per-mg comparable.
+- Queue note: `cjc-1295-ipamorelin` SKIPPED — the already-registered `cjc-1295-ipamorelin-blend` silo owns the identical 6 keyword slugs and is live 200. `hmg-75iu` SKIPPED — `hmg` silo already registered.
+- Demand: `ghrp 6` (un-hyphenated) head returns UK suggestions; `ghrp 6 buy uk`, `ghrp 6 uk peptides` confirmed. `where to buy ghrp-6 uk` returns `buy ghrp 6 uk` — kept as-is.
+- **Next in queue: `gonadorelin`** (Tier 2 — next unregistered).
