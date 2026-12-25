@@ -55,6 +55,7 @@ import { HMG_SPOKES, getHmgStats, type HmgStats } from "@/data/hmg-silo";
 import { MT2_SPOKES, getMt2Stats, type Mt2Stats } from "@/data/melanotan-ii-silo";
 import { GLOW_SPOKES, getGlowStats, type GlowStats } from "@/data/glow-silo";
 import { GHRP2_SPOKES, getGhrp2Stats, type Ghrp2Stats } from "@/data/ghrp-2-silo";
+import { GHRP6_SPOKES, getGhrp6Stats, type Ghrp6Stats } from "@/data/ghrp-6-silo";
 import { DSIP_SPOKES, getDsipStats } from "@/data/dsip-silo";
 import { HEX_SPOKES, getHexStats, type HexStats } from "@/data/hexarelin-silo";
 import { AICAR_SPOKES, getAicarStats } from "@/data/aicar-silo";
@@ -345,6 +346,14 @@ export const SILOS: Silo[] = [
       "GHRP-2 (pralmorelin) buying guides — verified UK suppliers of the hexapeptide GHS-R1a research agonist, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
     spokes: GHRP2_SPOKES as unknown as SiloSpoke[],
     getStats: () => getGhrp2Stats() as unknown as SiloStats,
+  },
+  {
+    compoundSlug: "ghrp-6",
+    name: "GHRP-6",
+    blurb:
+      "GHRP-6 (growth hormone releasing peptide-6) buying guides — verified UK suppliers of the hexapeptide ghrelin-receptor (GHS-R1a) research agonist, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
+    spokes: GHRP6_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getGhrp6Stats() as unknown as SiloStats,
   },
   {
     compoundSlug: "dsip",
