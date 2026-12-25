@@ -2138,7 +2138,7 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - **Next in queue: `thymosin-alpha-1`** (Tier 2 — next unregistered after follistatin-344).
 
 ## ✅ DONE — GHRP-6 silo (25 Dec 2026)
-- commit `0fae5336b` · deploy `dpl_F5Dfz62GgpZxaaotJGLUpNQGNboF`
+- commit `872dc65de` (wiring) + `0fae5336b` · deploy `dpl_7bA1sVNtTk9jtyeKZTyB8ZKTN3Gh`
 - 6 spokes, build passed, all 6 prerendered. Word counts 1227–1468. Descriptions 155–158, titles <70.
 - where-to-buy-ghrp-6-uk · cheapest-ghrp-6-uk · ghrp-6-price-comparison-uk · buy-ghrp-6-online-uk · ghrp-6-uk-supplier · best-ghrp-6-peptide
 - Data: src/data/ghrp-6-{silo,spokes,spokes-a/b/c,spokes-types}.ts. Single-peptide (hexapeptide, GHS-R1a agonist) framing, 42 source entries, per-mg comparable.
