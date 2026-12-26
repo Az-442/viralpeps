@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import compounds from "@/data/compounds.json";
 import vendors from "@/data/vendors.json";
 import { guides } from "@/data/research";
+import { comparisons } from "@/data/compare";
+import { isReleased } from "@/data/compare-rollout";
 import { allSpokeSlugs, SILOS } from "@/data/silos";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -56,6 +58,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  // Released /compare/<pair> pages (progressive rollout — see compare-rollout.ts)
+  const comparePairPages = comparisons
+    .filter((c) => isReleased(c.slug))
+    .map((c) => ({
+      url: `${baseUrl}/compare/${c.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    }));
+
   // Compound silo spokes (compound-guides) — weekly price content.
   // Driven by the SILOS registry so every live silo is listed automatically.
   const compoundGuidePages = allSpokeSlugs().map((slug) => ({
@@ -82,6 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...compoundPages,
     ...vendorPages,
     ...researchPages,
+    ...comparePairPages,
     ...compoundGuideHub,
     ...compoundGuidePages,
   ];

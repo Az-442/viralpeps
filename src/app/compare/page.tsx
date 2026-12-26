@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbList from "@/components/BreadcrumbList";
 import { JsonLd, SITE_URL, SITE_NAME } from "@/components/JsonLd";
 import { comparisons, comparisonCount } from "@/data/compare";
+import { isReleased } from "@/data/compare-rollout";
 
 export const dynamic = "force-static";
 
@@ -102,7 +103,7 @@ export default function CompareIndex() {
               {group.items.map((c) => (
                 <li key={c.slug}>
                   <Link
-                    href={c.href}
+                    href={isReleased(c.slug) ? `/compare/${c.slug}` : c.href}
                     className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-400 hover:shadow-sm transition"
                   >
                     <h3 className="text-[15px] font-semibold text-gray-900 leading-snug mb-2">
