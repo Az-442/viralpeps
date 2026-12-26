@@ -16,6 +16,7 @@ export default function HeaderNav({ current }: { current?: string }) {
 
   const researchLinks = [
     { href: "/research", label: "Research Library" },
+    { href: "/compare", label: "Compare Peptides" },
     { href: "/guide", label: "Beginner's Guide" },
   ];
 
