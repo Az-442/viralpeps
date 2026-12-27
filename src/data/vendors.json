@@ -6632,5 +6632,25 @@
     "labTested": null,
     "founded": null,
     "email": "support@omegapeptidesaustralia.com"
+  },
+  {
+    "id": "vanera-biolabs",
+    "name": "Vanera Biolabs",
+    "slug": "vanera-biolabs",
+    "website": "https://vanerabiolabs.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Vanera Biolabs is a UK-based supplier of research peptide pen kits and laboratory materials, including Synedica and Alluvi presentations. Every product is supplied for in vitro laboratory research use only. Batch documentation is available on request, and current batches of Alluvi Retatrutide 40mg, Tirzepatide 40mg and NAD+ 1000mg carry independent Janoshik Analytical test reports. UK dispatch, same-day for enquiries placed before 12pm.",
+    "highlights": [
+      "GLP-1 Agonists",
+      "BPC/TB-500",
+      "Repair & Recovery"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "support@vanerabiolabs.com"
   }
 ]
