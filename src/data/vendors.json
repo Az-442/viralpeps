@@ -6610,5 +6610,27 @@
     },
     "referralParam": "ref",
     "referralCode": "ELH3N9S8"
+  },
+  {
+    "id": "omega-peptides-australia",
+    "name": "Omega Peptides Australia",
+    "slug": "omega-peptides-australia",
+    "website": "https://omegapeptidesaustralia.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Omega Peptides Australia is a Sydney-based supplier of high-purity research peptides, now shipping to UK researchers. Every compound is independently tested by Janoshik Analytical in the Czech Republic, and each product has its own Certificate of Analysis you can check on our website. All peptides ship as lyophilised powder, so they handle long-distance transit without cold packaging. We also supply our own tested bacteriostatic water, made stronger for sensitive compounds. Our range covers GLP-1 research compounds including Retatrutide and Eloralintide, healing and recovery peptides such as BPC-157, TB-500, GHK-Cu and the KLOW blend, GH secretagogues like CJC-1295, Ipamorelin and Tesamorelin, plus mitochondrial and longevity compounds including MOTS-C, SS-31 and NAD+. We offer card, Apple Pay and Google Pay checkout, quantity discounts from 2 vials, and 25% off mixed boxes of 10+ vials. For laboratory research use only.",
+    "highlights": [
+      "GLP-1 Agonists",
+      "Growth Factors",
+      "Melanotans",
+      "AOD/Fragments",
+      "GHRPs"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "support@omegapeptidesaustralia.com"
   }
 ]
