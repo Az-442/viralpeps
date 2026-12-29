@@ -22,6 +22,16 @@ export const released: string[] = [
  "aod9604-vs-tesamorelin",
  "semaglutide-vs-tirzepatide",
  "retatrutide-vs-semaglutide",
+ "oxytocin-vs-pt141",
+ "ghkcu-vs-retinol",
+ "cjc1295-vs-tesamorelin",
+ "selank-vs-semax-adhd",
+ "cjc1295-vs-sermorelin",
+ "retatrutide-vs-survodutide",
+ "tb-500-vs-ghk-cu",
+ "mots-c-vs-5-amino-1mq",
+ "epitalon-vs-thymalin",
+ "tirzepatide-vs-survodutide",
 ];
 
 export function isReleased(slug: string): boolean {
