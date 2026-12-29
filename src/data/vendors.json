@@ -6652,5 +6652,23 @@
     "labTested": null,
     "founded": null,
     "email": "support@vanerabiolabs.com"
+  },
+  {
+    "id": "ryse-peptides",
+    "name": "Ryse Peptides",
+    "slug": "ryse-peptides",
+    "website": "https://rysepeptides.com",
+    "rating": null,
+    "verified": false,
+    "country": "USA",
+    "description": "Ryse Peptides supplies research peptides, bioregulators, peptide capsules and peptide strips for laboratory research use only. Made in the USA. Guaranteed 99% purity. COAs are available to approved accounts. Research ID RYSE10 gives 10% off. Affiliate program (15% commission): https://rysepeptides.com/affiliates/",
+    "highlights": [
+      "Other"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "info@rysepeptides.com"
   }
 ]
