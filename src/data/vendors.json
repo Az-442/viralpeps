@@ -16,7 +16,7 @@
       "Wide catalog"
     ],
     "shipping": [
-      "UK (free over £50)",
+      "UK (free over \u00a350)",
       "International"
     ],
     "payment": [
@@ -61,7 +61,7 @@
       "UK-based"
     ],
     "shipping": [
-      "UK (free over £25)",
+      "UK (free over \u00a325)",
       "International"
     ],
     "payment": [
@@ -143,7 +143,7 @@
       "Independent COAs"
     ],
     "shipping": [
-      "UK tracked (free over £40)",
+      "UK tracked (free over \u00a340)",
       "International"
     ],
     "payment": [
@@ -188,7 +188,7 @@
       "Fast UK delivery"
     ],
     "shipping": [
-      "UK (free over £99)",
+      "UK (free over \u00a399)",
       "Great Britain only"
     ],
     "payment": [
@@ -224,7 +224,7 @@
     "verified": true,
     "founded": 2023,
     "country": "UK",
-    "description": "UK research peptide supplier with UKAS-verified HPLC testing, Type 1 glass vials, and -20°C cold chain storage. Same-day dispatch on orders before 4pm.",
+    "description": "UK research peptide supplier with UKAS-verified HPLC testing, Type 1 glass vials, and -20\u00b0C cold chain storage. Same-day dispatch on orders before 4pm.",
     "highlights": [
       "UKAS-verified testing",
       "Cold chain storage",
@@ -232,7 +232,7 @@
       "Same-day dispatch"
     ],
     "shipping": [
-      "UK (free over £50)",
+      "UK (free over \u00a350)",
       "International"
     ],
     "payment": [
@@ -275,7 +275,7 @@
       "UK manufactured"
     ],
     "shipping": [
-      "UK next-day (free over £100)",
+      "UK next-day (free over \u00a3100)",
       "International"
     ],
     "payment": [
@@ -313,7 +313,7 @@
       "Previously Dr Peptides"
     ],
     "shipping": [
-      "UK free over £25",
+      "UK free over \u00a325",
       "International"
     ],
     "payment": [
@@ -357,7 +357,7 @@
       "Premium selection"
     ],
     "shipping": [
-      "UK (£9.99 tracked, free over £100)"
+      "UK (\u00a39.99 tracked, free over \u00a3100)"
     ],
     "payment": [
       "Bank transfer",
@@ -400,7 +400,7 @@
       "Established 2016"
     ],
     "shipping": [
-      "UK (free over £100)",
+      "UK (free over \u00a3100)",
       "International"
     ],
     "payment": [
@@ -444,10 +444,10 @@
       "95+ products",
       "Fast UK delivery",
       "Discreet packaging",
-      "Free over £100"
+      "Free over \u00a3100"
     ],
     "shipping": [
-      "UK free over £100",
+      "UK free over \u00a3100",
       "Royal Mail Tracked 24",
       "International tracked"
     ],
@@ -459,21 +459,22 @@
     "lastTested": "2026-06-29",
     "labTested": true,
     "_autoChecks": {
-      "live": false,
+      "live": true,
       "coa": false,
       "ruo": false,
       "reviews": false,
       "shipping": false,
-      "contact": false,
+      "contact": true,
       "productPageFetched": false,
       "evidence": {
         "coa": null,
         "ruo": null,
         "reviews": null,
         "shipping": null,
-        "contact": null
+        "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:37:03.968Z"
+      "checkedAt": "2026-12-29T00:00:00.000Z",
+      "checkedVia": "browser"
     },
     "entityType": "ltd",
     "paymentMethod": "bank"
@@ -537,7 +538,7 @@
     "country": "UK",
     "description": "One of the UK's largest research peptide suppliers with 98+ lab-tested products. All batches independently third-party tested via Optima Labs (ISO/IEC 17025). Cold-chain storage, auto-apply volume discounts, and free UK delivery on all orders.",
     "highlights": [
-      "98+ products — largest UK catalog",
+      "98+ products \u2014 largest UK catalog",
       "Third-party tested (Optima Labs ISO/IEC 17025)",
       "Free UK delivery",
       "Auto volume discounts (up to 20% off)",
@@ -577,13 +578,13 @@
     "verified": true,
     "founded": 2023,
     "country": "UK",
-    "description": "Premium UK research peptide supplier with a 4.9★ rating across 103 reviews. All products third-party lab tested via Janoshik with public COAs. Free next-day UK delivery, bulk discounts up to 25% off, and exceptional customer support.",
+    "description": "Premium UK research peptide supplier with a 4.9\u2605 rating across 103 reviews. All products third-party lab tested via Janoshik with public COAs. Free next-day UK delivery, bulk discounts up to 25% off, and exceptional customer support.",
     "highlights": [
-      "4.9/5 rating — 103 reviews",
+      "4.9/5 rating \u2014 103 reviews",
       "Lab tested (Janoshik)",
       "Free next-day UK delivery",
       "Bulk discounts up to 25% off",
-      "Free gift over £100",
+      "Free gift over \u00a3100",
       "98% of reviewers recommend"
     ],
     "shipping": [
@@ -627,7 +628,7 @@
       "Pen delivery systems",
       "Same-day dispatch (before 4:30pm)",
       "HPLC lab tested with COAs",
-      "UK-based — Canary Wharf, London"
+      "UK-based \u2014 Canary Wharf, London"
     ],
     "shipping": [
       "UK next-day (order before 4:30pm Mon-Fri)"
@@ -713,14 +714,14 @@
       "HPLC tested 99.1%+ purity",
       "Third-party tested (Axonis Analytics)",
       "Same-day dispatch",
-      "Free shipping over £100",
+      "Free shipping over \u00a3100",
       "Cold-chain storage"
     ],
     "shipping": [
-      "UK RM Tracked 24 (free over £100, from £4.99)",
-      "UK Special Delivery Guaranteed (£7.50)",
-      "European Express (£9.99)",
-      "Worldwide Tracked (£12.95)"
+      "UK RM Tracked 24 (free over \u00a3100, from \u00a34.99)",
+      "UK Special Delivery Guaranteed (\u00a37.50)",
+      "European Express (\u00a39.99)",
+      "Worldwide Tracked (\u00a312.95)"
     ],
     "payment": [
       "Bank transfer (Fena)",
@@ -757,17 +758,17 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "London-based research peptide supplier offering HPLC-tested compounds at ≥98% purity with batch-specific documentation. Brand of Anglo-Peptides Ltd (Company No. 16423217), a registered UK chemical wholesale company. Free UK shipping over £100.",
+    "description": "London-based research peptide supplier offering HPLC-tested compounds at \u226598% purity with batch-specific documentation. Brand of Anglo-Peptides Ltd (Company No. 16423217), a registered UK chemical wholesale company. Free UK shipping over \u00a3100.",
     "highlights": [
       "UK registered company (Anglo-Peptides Ltd)",
-      "HPLC tested ≥98% purity",
+      "HPLC tested \u226598% purity",
       "Batch-numbered products",
       "London-based",
-      "Free shipping over £100",
+      "Free shipping over \u00a3100",
       "Mix & Match savings"
     ],
     "shipping": [
-      "UK RM Tracked 24 (free over £100)",
+      "UK RM Tracked 24 (free over \u00a3100)",
       "International tracked (5-10 business days)"
     ],
     "payment": [
@@ -848,10 +849,10 @@
     "verified": true,
     "founded": 2024,
     "country": "UK",
-    "description": "London-based UK research peptide supplier with 62 products and a 5★ Trustpilot rating across 250+ reviews. All products cGMP-manufactured and HPLC-tested with purity exceeding 99%. Registered UK company (No. 16557437) with fast Royal Mail Tracked 24 delivery.",
+    "description": "London-based UK research peptide supplier with 62 products and a 5\u2605 Trustpilot rating across 250+ reviews. All products cGMP-manufactured and HPLC-tested with purity exceeding 99%. Registered UK company (No. 16557437) with fast Royal Mail Tracked 24 delivery.",
     "highlights": [
-      "5★ Trustpilot — 250+ reviews",
-      "HPLC tested — 99%+ purity",
+      "5\u2605 Trustpilot \u2014 250+ reviews",
+      "HPLC tested \u2014 99%+ purity",
       "cGMP-compliant manufacturing",
       "Royal Mail Tracked 24 delivery",
       "62 products in catalog",
@@ -904,8 +905,8 @@
     ],
     "shipping": [
       "UK free (Royal Mail)",
-      "Europe (£15 flat rate)",
-      "Rest of World (£25 flat rate)"
+      "Europe (\u00a315 flat rate)",
+      "Rest of World (\u00a325 flat rate)"
     ],
     "payment": [
       "Cards (Visa/MasterCard)",
@@ -941,17 +942,17 @@
     "verified": false,
     "founded": 2024,
     "country": "UK",
-    "description": "UK-based premium research peptide supplier with 40+ products, all in-house tested to 99%+ purity. Operated by KADIYSKI LIMITED. Offers free UK delivery over £50, next working day dispatch, and pre-filled cartridge formats. Bulk discounts up to 12% off and welcome discount code WELCOME10 for 10% off first orders.",
+    "description": "UK-based premium research peptide supplier with 40+ products, all in-house tested to 99%+ purity. Operated by KADIYSKI LIMITED. Offers free UK delivery over \u00a350, next working day dispatch, and pre-filled cartridge formats. Bulk discounts up to 12% off and welcome discount code WELCOME10 for 10% off first orders.",
     "highlights": [
       "99% minimum purity",
       "5000+ satisfied researchers",
-      "Free UK delivery over £50",
+      "Free UK delivery over \u00a350",
       "Bulk discounts up to 12%",
       "Pre-filled cartridge options",
       "Welcome discount 10% off"
     ],
     "shipping": [
-      "UK free over £50 (next working day dispatch)",
+      "UK free over \u00a350 (next working day dispatch)",
       "International (40+ countries)"
     ],
     "payment": [
@@ -987,10 +988,10 @@
       "cGMP & ISO9001 certified",
       "HPLC & MS-UPLC tested",
       "Wide catalog of 30+ peptides",
-      "Free UK delivery over £75"
+      "Free UK delivery over \u00a375"
     ],
     "shipping": [
-      "UK (free over £75)",
+      "UK (free over \u00a375)",
       "International worldwide"
     ],
     "payment": [
@@ -1080,7 +1081,7 @@
       "Fast UK delivery"
     ],
     "shipping": [
-      "UK (free over £350)",
+      "UK (free over \u00a3350)",
       "International"
     ],
     "payment": [
@@ -1160,7 +1161,7 @@
     "country": "UK",
     "description": "British research laboratory supplier offering premium research-use-only peptides. All products independently purity tested by Brown Institute of Biomolecular Research, batch documented, with same-day dispatch before 14:00 for tracked next-day UK delivery. Rated 4.9/5 from 140+ verified UK customers.",
     "highlights": [
-      "4.9/5 rating — 140+ verified reviews",
+      "4.9/5 rating \u2014 140+ verified reviews",
       "Independently purity tested",
       "Same-day dispatch (before 14:00)",
       "Next-day UK delivery",
@@ -1203,17 +1204,17 @@
     "verified": true,
     "founded": 2024,
     "country": "UK",
-    "description": "UK research peptide supplier offering 99%+ HPLC-verified peptides with same-day dispatch and free UK delivery over £75. All products ship with third-party certificates of analysis. Known for preloaded pen delivery systems including Retatrutide, GHK-Cu Glow Stack, and BPC-157/TB-500 Wolverine Stack.",
+    "description": "UK research peptide supplier offering 99%+ HPLC-verified peptides with same-day dispatch and free UK delivery over \u00a375. All products ship with third-party certificates of analysis. Known for preloaded pen delivery systems including Retatrutide, GHK-Cu Glow Stack, and BPC-157/TB-500 Wolverine Stack.",
     "highlights": [
       "99%+ HPLC-verified purity",
       "Same-day dispatch (before 14:00)",
-      "Free UK delivery over £75",
+      "Free UK delivery over \u00a375",
       "CoA with every order",
       "Preloaded pen options",
       "UK stock"
     ],
     "shipping": [
-      "UK next-day (free over £75)"
+      "UK next-day (free over \u00a375)"
     ],
     "payment": [
       "Cards",
@@ -1248,17 +1249,17 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier with all batches HPLC + mass-spec tested. ≥99% purity, published per-batch Certificates of Analysis. Trustpilot 4.6★ with 60+ reviews. Free UK shipping over £100, dispatched within 24 hours.",
+    "description": "UK-based research peptide supplier with all batches HPLC + mass-spec tested. \u226599% purity, published per-batch Certificates of Analysis. Trustpilot 4.6\u2605 with 60+ reviews. Free UK shipping over \u00a3100, dispatched within 24 hours.",
     "highlights": [
       "HPLC + MS verified, every batch",
-      "≥99% purity — independently verified",
-      "Free UK shipping over £100",
-      "Trustpilot 4.6★ · 60+ reviews",
+      "\u226599% purity \u2014 independently verified",
+      "Free UK shipping over \u00a3100",
+      "Trustpilot 4.6\u2605 \u00b7 60+ reviews",
       "Published COAs per batch",
       "Registered UK company (No. 17107501)"
     ],
     "shipping": [
-      "UK free over £100",
+      "UK free over \u00a3100",
       "24-hour dispatch"
     ],
     "payment": [
@@ -1382,17 +1383,17 @@
     "verified": false,
     "founded": 2025,
     "country": "UK",
-    "description": "London-based UK research peptide supplier with 27 HPLC-tested research compounds manufactured to pharmaceutical-grade standards. Third-party lab tested with batch-specific reports. Registered UK company (No. 16661755) based in London with free UK delivery over £50.",
+    "description": "London-based UK research peptide supplier with 27 HPLC-tested research compounds manufactured to pharmaceutical-grade standards. Third-party lab tested with batch-specific reports. Registered UK company (No. 16661755) based in London with free UK delivery over \u00a350.",
     "highlights": [
       "27 products in catalog",
       "HPLC & Mass Spectrometry tested",
       "Pharmaceutical-grade manufacturing",
-      "Free UK delivery over £50",
+      "Free UK delivery over \u00a350",
       "Bulk discounts up to 25% off",
       "Registered UK company"
     ],
     "shipping": [
-      "UK free over £50",
+      "UK free over \u00a350",
       "EU (import duties paid at checkout)"
     ],
     "payment": [
@@ -1428,17 +1429,17 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "London-based research peptide supplier with all batches independently HPLC-tested by Janoshik Analytical. Registered UK company with batch-specific COAs, same-day dispatch before 1pm, and free delivery over £40. 200+ orders shipped.",
+    "description": "London-based research peptide supplier with all batches independently HPLC-tested by Janoshik Analytical. Registered UK company with batch-specific COAs, same-day dispatch before 1pm, and free delivery over \u00a340. 200+ orders shipped.",
     "highlights": [
       "Janoshik independent testing",
       "99%+ HPLC purity",
       "Batch-specific COAs",
       "Same-day dispatch (before 1pm)",
-      "Free UK delivery over £40",
+      "Free UK delivery over \u00a340",
       "Registered UK company (PEPTIFY LIMITED #17021295)"
     ],
     "shipping": [
-      "UK free over £40 (Royal Mail Tracked 24/48, same-day dispatch before 1pm Mon-Fri)"
+      "UK free over \u00a340 (Royal Mail Tracked 24/48, same-day dispatch before 1pm Mon-Fri)"
     ],
     "payment": [
       "Bank transfer (open banking)",
@@ -1516,7 +1517,7 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "Premium UK research peptide supplier (Precision Peptides Ltd #17005607) offering 39 high-purity research compounds. All products independently lab-tested with batch-specific documentation available upon request. Free UK delivery over £100, quantity discounts up to 15% off.",
+    "description": "Premium UK research peptide supplier (Precision Peptides Ltd #17005607) offering 39 high-purity research compounds. All products independently lab-tested with batch-specific documentation available upon request. Free UK delivery over \u00a3100, quantity discounts up to 15% off.",
     "highlights": [
       "39 products in catalog",
       "Independently lab tested",
@@ -1525,7 +1526,7 @@
       "London-based"
     ],
     "shipping": [
-      "UK free over £100",
+      "UK free over \u00a3100",
       "Next-day dispatch available"
     ],
     "payment": [
@@ -1563,12 +1564,12 @@
     "description": "UK-based research peptide supplier (Astra Scientific Ltd) offering premium-grade research compounds with Janoshik third-party testing. Known for competitive pricing on GLP-1 agonists, peptide blends, and unique compounds including SS-31. All batches supplied with COA verification.",
     "highlights": [
       "Janoshik lab tested",
-      "Free UK delivery over £100",
+      "Free UK delivery over \u00a3100",
       "Competitive pricing on GLP-1s",
       "Discreet packaging"
     ],
     "shipping": [
-      "UK (free over £100)"
+      "UK (free over \u00a3100)"
     ],
     "payment": [
       "Cards",
@@ -1603,17 +1604,17 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier offering ≥98% HPLC-verified purity across all products. Rated Excellent on Trustpilot. All batches independently tested with COAs available. Same or next working day dispatch from UK facility, free UK shipping over £50, and discreet plain packaging.",
+    "description": "UK-based research peptide supplier offering \u226598% HPLC-verified purity across all products. Rated Excellent on Trustpilot. All batches independently tested with COAs available. Same or next working day dispatch from UK facility, free UK shipping over \u00a350, and discreet plain packaging.",
     "highlights": [
       "Rated Excellent on Trustpilot",
-      "≥98% HPLC-verified purity",
+      "\u226598% HPLC-verified purity",
       "Independent batch testing with COAs",
-      "Free UK shipping over £50",
+      "Free UK shipping over \u00a350",
       "Same/next working day dispatch",
       "Discreet plain packaging"
     ],
     "shipping": [
-      "UK (free over £50, same-day dispatch before 1pm Mon-Fri)"
+      "UK (free over \u00a350, same-day dispatch before 1pm Mon-Fri)"
     ],
     "payment": [
       "Cards (Visa/Mastercard/Amex)",
@@ -1650,17 +1651,17 @@
     "verified": false,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier with 35 high-purity compounds supplied for laboratory research. All products manufactured to strict quality specifications with purity levels verified through analytical testing. Certificates of Analysis (COAs) available to support transparency. Free UK delivery on orders over £100 with next-day guaranteed dispatch before 12pm.",
+    "description": "UK-based research peptide supplier with 35 high-purity compounds supplied for laboratory research. All products manufactured to strict quality specifications with purity levels verified through analytical testing. Certificates of Analysis (COAs) available to support transparency. Free UK delivery on orders over \u00a3100 with next-day guaranteed dispatch before 12pm.",
     "highlights": [
       "35 products in catalog",
       "Third-party tested with COAs",
-      "Free UK delivery over £100",
+      "Free UK delivery over \u00a3100",
       "Next-day dispatch (order before 12pm)",
       "Research-focused supply",
       "UK-based"
     ],
     "shipping": [
-      "UK free over £100 (next-day guaranteed, order before 12pm Mon-Fri)"
+      "UK free over \u00a3100 (next-day guaranteed, order before 12pm Mon-Fri)"
     ],
     "payment": [
       "Cards (Visa/Mastercard)",
@@ -1695,18 +1696,18 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "Premium UK research peptide supplier (DEB Ventures Ltd #16714689) with all compounds HPLC-tested to ≥99% purity via Janoshik Analytical. 5.0★ rating from 300+ verified reviews. Based in London with same-day dispatch before 1pm, free UK delivery over £100, and a 30-day money-back guarantee. All batches supplied with Certificates of Analysis.",
+    "description": "Premium UK research peptide supplier (DEB Ventures Ltd #16714689) with all compounds HPLC-tested to \u226599% purity via Janoshik Analytical. 5.0\u2605 rating from 300+ verified reviews. Based in London with same-day dispatch before 1pm, free UK delivery over \u00a3100, and a 30-day money-back guarantee. All batches supplied with Certificates of Analysis.",
     "highlights": [
-      "5.0/5 rating — 300+ verified reviews",
+      "5.0/5 rating \u2014 300+ verified reviews",
       "Lab tested (Janoshik Analytical)",
-      "≥99% HPLC purity",
-      "Free UK shipping over £100",
+      "\u226599% HPLC purity",
+      "Free UK shipping over \u00a3100",
       "Same-day dispatch (before 1pm)",
       "30-day money-back guarantee",
       "Registered UK company (DEB Ventures Ltd #16714689)"
     ],
     "shipping": [
-      "UK free over £100 (Royal Mail Tracked 24)",
+      "UK free over \u00a3100 (Royal Mail Tracked 24)",
       "Same-day dispatch before 1pm Mon-Fri"
     ],
     "payment": [
@@ -1745,7 +1746,7 @@
     "country": "UK",
     "description": "UK-based research peptide supplier offering 65+ premium-grade research compounds with independent third-party batch testing. Every product ships with a Certificate of Analysis, tracked UK-only dispatch before 2pm for same-day shipping, and 99%+ purity. Known for a broad catalog across peptides, bioregulators, bundles, and accessories.",
     "highlights": [
-      "Third-party tested — COA per batch",
+      "Third-party tested \u2014 COA per batch",
       "65+ products across peptides & bioregulators",
       "Same-day dispatch (before 2pm)",
       "99%+ purity",
@@ -1838,7 +1839,7 @@
     "highlights": [
       "Independent HPLC testing",
       "Published lab reports",
-      "4.7/5 Google rating — 42 reviews",
+      "4.7/5 Google rating \u2014 42 reviews",
       "UK stock & fast dispatch",
       "WhatsApp & Telegram support",
       "25% discount for Bitcoin/crypto payments"
@@ -1855,15 +1856,22 @@
     "lastTested": "2026-07-19",
     "labTested": true,
     "_autoChecks": {
-      "live": false,
-      "coa": false,
-      "ruo": false,
-      "reviews": false,
-      "shipping": false,
-      "contact": false,
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": true,
+      "shipping": true,
+      "contact": true,
       "productPageFetched": false,
-      "evidence": {},
-      "checkedAt": "2026-11-16T17:38:16.380Z"
+      "evidence": {
+        "coa": "hplc",
+        "ruo": "research use only",
+        "reviews": "google reviews",
+        "shipping": "tracking",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-29T00:00:00.000Z",
+      "checkedVia": "browser"
     }
   },
   {
@@ -1875,23 +1883,23 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "Lab77 Peptides is a UK research-peptide supplier whose every batch carries an own-name Janoshik Analytical HPLC certificate — the report names Lab77 as the client, so researchers can verify it directly on Janoshik's own site with the printed key. 44 compounds are stocked as lyophilised vials or pre-filled research pens, dispatched same-day from the UK on weekday orders before 2pm via Royal Mail Tracked 24. Orders ship in plain unbranded packaging with needles and alcohol wipes included. All material is supplied strictly for in-vitro laboratory research use only.",
+    "description": "Lab77 Peptides is a UK research-peptide supplier whose every batch carries an own-name Janoshik Analytical HPLC certificate \u2014 the report names Lab77 as the client, so researchers can verify it directly on Janoshik's own site with the printed key. 44 compounds are stocked as lyophilised vials or pre-filled research pens, dispatched same-day from the UK on weekday orders before 2pm via Royal Mail Tracked 24. Orders ship in plain unbranded packaging with needles and alcohol wipes included. All material is supplied strictly for in-vitro laboratory research use only.",
     "highlights": [
       "Own-name Janoshik HPLC certificate on every batch",
-      "Verification key on every COA — check it on Janoshik's own site",
+      "Verification key on every COA \u2014 check it on Janoshik's own site",
       "44 compounds, vial or pre-filled research pen",
       "Same-day UK dispatch on weekday orders before 2pm",
       "Royal Mail Tracked 24, plain unbranded packaging",
       "Needles and alcohol wipes included free with every order",
       "Direct human support by email or WhatsApp",
-      "Research-use-only — no human or animal dosing guidance given"
+      "Research-use-only \u2014 no human or animal dosing guidance given"
     ],
     "shipping": [
-      "UK — Royal Mail Tracked 24 £5 flat on every order, regardless of value",
-      "Special Delivery before 11am — £10",
+      "UK \u2014 Royal Mail Tracked 24 \u00a35 flat on every order, regardless of value",
+      "Special Delivery before 11am \u2014 \u00a310",
       "Same-day dispatch on weekday orders before 2pm Mon-Fri",
       "Saturday-morning orders dispatched same day; after 2pm Saturday and all Sunday dispatched Monday",
-      "Mainland Europe available from £60 — arranged via WhatsApp",
+      "Mainland Europe available from \u00a360 \u2014 arranged via WhatsApp",
       "Needles, needle heads and alcohol wipes included free with every order",
       "Tracking number sent by WhatsApp after dispatch; plain unbranded packaging"
     ],
@@ -1919,7 +1927,7 @@
       "checkedAt": "2026-11-16T17:38:16.436Z"
     },
     "email": "info@lab77peptides.uk",
-    "delivery": "Royal Mail Tracked 24 £5 flat (every order, any value) - Special Delivery before 11am £10 - same-day UK dispatch on weekday orders before 2pm Mon-Fri - plain unbranded packaging - needles + alcohol wipes included free - tracking sent via WhatsApp"
+    "delivery": "Royal Mail Tracked 24 \u00a35 flat (every order, any value) - Special Delivery before 11am \u00a310 - same-day UK dispatch on weekday orders before 2pm Mon-Fri - plain unbranded packaging - needles + alcohol wipes included free - tracking sent via WhatsApp"
   },
   {
     "id": "bio-pulse-peptides",
@@ -1970,7 +1978,7 @@
     "country": "UK",
     "description": "UK-based factory-direct research peptide supplier offering 143+ compounds at wholesale pricing. By connecting researchers directly to vetted manufacturers, PeptX eliminates middlemen markups. Products shipped from UK stock with 24h dispatch or factory-direct worldwide shipping. Multi-source supplier vetting through independent lab testing (Janoshik, Uzorak) and community feedback.",
     "highlights": [
-      "Factory-direct pricing — up to 8X cheaper",
+      "Factory-direct pricing \u2014 up to 8X cheaper",
       "143+ compounds in catalog",
       "Multi-source supplier vetting",
       "UK stock with 24h dispatch",
@@ -1978,8 +1986,8 @@
       "Volume discounts (3+ 10%, 5+ 15%, 10+ 20%)"
     ],
     "shipping": [
-      "UK Express (single vials) — 24-hour UK dispatch, free UK delivery over £100",
-      "Factory Direct (bulk) — 10-vial MOQ, ships from outside the UK; delivery times shown at checkout",
+      "UK Express (single vials) \u2014 24-hour UK dispatch, free UK delivery over \u00a3100",
+      "Factory Direct (bulk) \u2014 10-vial MOQ, ships from outside the UK; delivery times shown at checkout",
       "International worldwide (48h factory dispatch)"
     ],
     "payment": [
@@ -2006,7 +2014,7 @@
       "checkedAt": "2026-11-16T17:38:16.927Z"
     },
     "email": "Dave@peptx.co.uk",
-    "delivery": "UK Express single vials: 24-hour UK dispatch, free UK delivery over £100 · Factory Direct: ships from outside the UK, 10-vial MOQ, times at checkout · international available"
+    "delivery": "UK Express single vials: 24-hour UK dispatch, free UK delivery over \u00a3100 \u00b7 Factory Direct: ships from outside the UK, 10-vial MOQ, times at checkout \u00b7 international available"
   },
   {
     "id": "prime-peptides",
@@ -2062,17 +2070,17 @@
     "verified": false,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier offering 98%+ HPLC-verified peptides with third-party testing by Janoshik, Krause, and Chromate Analytics. Every batch independently tested with published Certificates of Analysis. Same-day UK dispatch before 2pm GMT via Royal Mail Tracked 24, free shipping over £45. Cold-chain storage, discreet packaging, and secure Open Banking checkout.",
+    "description": "UK-based research peptide supplier offering 98%+ HPLC-verified peptides with third-party testing by Janoshik, Krause, and Chromate Analytics. Every batch independently tested with published Certificates of Analysis. Same-day UK dispatch before 2pm GMT via Royal Mail Tracked 24, free shipping over \u00a345. Cold-chain storage, discreet packaging, and secure Open Banking checkout.",
     "highlights": [
-      "Third-party tested (Janoshik · Krause · Chromate)",
+      "Third-party tested (Janoshik \u00b7 Krause \u00b7 Chromate)",
       "Same-day dispatch (before 2pm GMT)",
-      "Free UK delivery over £45",
+      "Free UK delivery over \u00a345",
       "Published COAs on every product page",
       "Cold-chain storage",
       "Discreet packaging"
     ],
     "shipping": [
-      "UK free over £45 (Royal Mail Tracked 24, same-day dispatch before 2pm GMT)",
+      "UK free over \u00a345 (Royal Mail Tracked 24, same-day dispatch before 2pm GMT)",
       "UK shipping only"
     ],
     "payment": [
@@ -2116,11 +2124,11 @@
       "Batch-specific COAs",
       "Cold-chain storage",
       "Same-day dispatch (before 3pm)",
-      "Free UK delivery over £200",
+      "Free UK delivery over \u00a3200",
       "Registered UK company"
     ],
     "shipping": [
-      "UK free over £200 (tracked)",
+      "UK free over \u00a3200 (tracked)",
       "Same-day dispatch before 3pm Mon-Fri"
     ],
     "payment": [
@@ -2157,9 +2165,9 @@
     "verified": false,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier offering a curated range of peptides across five fields of study, verified to ≥98% HPLC purity and dispatched from the UK. All products ship with Certificates of Analysis (COA). Same-week UK dispatch with bank transfer and cryptocurrency payment options.",
+    "description": "UK-based research peptide supplier offering a curated range of peptides across five fields of study, verified to \u226598% HPLC purity and dispatched from the UK. All products ship with Certificates of Analysis (COA). Same-week UK dispatch with bank transfer and cryptocurrency payment options.",
     "highlights": [
-      "≥98% HPLC purity",
+      "\u226598% HPLC purity",
       "COA per batch",
       "UK dispatch",
       "Preloaded pen options",
@@ -2167,7 +2175,7 @@
     ],
     "shipping": [
       "UK (same-week dispatch, 2-5 working days)",
-      "Free shipping over £150"
+      "Free shipping over \u00a3150"
     ],
     "payment": [
       "Bank transfer",
@@ -2245,10 +2253,10 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier claiming to be the UK's number one supplier. All batches HPLC and MS tested with ≥99% purity guaranteed. Batch-specific Certificates of Analysis available with QR codes on every bottle. Same-day dispatch before 2pm for next working day UK delivery. UK registered company with responsive customer support.",
+    "description": "UK-based research peptide supplier claiming to be the UK's number one supplier. All batches HPLC and MS tested with \u226599% purity guaranteed. Batch-specific Certificates of Analysis available with QR codes on every bottle. Same-day dispatch before 2pm for next working day UK delivery. UK registered company with responsive customer support.",
     "highlights": [
       "HPLC & MS tested per batch",
-      "≥99% purity guaranteed",
+      "\u226599% purity guaranteed",
       "Batch-specific COA with QR code",
       "Same-day dispatch (before 2pm)",
       "Next-day UK delivery",
@@ -2332,7 +2340,7 @@
     "verified": true,
     "founded": 2023,
     "country": "UK",
-    "description": "UK-based research peptide supplier (PGNA LTD, Company No. 15134727, Weybridge, Surrey) with 20 compounds independently verified to ≥98% purity via HPLC and mass spectrometry. Batch-specific COAs published on every product page, same-day dispatch via Royal Mail Tracked 48, and next-day UK delivery. Price match guarantee and loyalty rewards.",
+    "description": "UK-based research peptide supplier (PGNA LTD, Company No. 15134727, Weybridge, Surrey) with 20 compounds independently verified to \u226598% purity via HPLC and mass spectrometry. Batch-specific COAs published on every product page, same-day dispatch via Royal Mail Tracked 48, and next-day UK delivery. Price match guarantee and loyalty rewards.",
     "highlights": [
       "Third-party HPLC + MS tested",
       "Batch COA on every product",
@@ -2342,7 +2350,7 @@
       "Registered UK company"
     ],
     "shipping": [
-      "UK Tracked 48 (free over £50, same-day dispatch before 4pm Mon-Fri)"
+      "UK Tracked 48 (free over \u00a350, same-day dispatch before 4pm Mon-Fri)"
     ],
     "payment": [
       "Cards",
@@ -2378,17 +2386,17 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-based research peptide supplier (Trutide Research Ltd, Company No. 17148085) based in Mildenhall, Suffolk. Every batch is third-party HPLC tested to verify identity, composition and purity, with COA available on request. Deliberately curated catalogue of single-compound research peptides and blends, supplied lyophilised in sealed vials. Free Royal Mail Tracked 24 over £25 with same-day dispatch before 2pm.",
+    "description": "UK-based research peptide supplier (Trutide Research Ltd, Company No. 17148085) based in Mildenhall, Suffolk. Every batch is third-party HPLC tested to verify identity, composition and purity, with COA available on request. Deliberately curated catalogue of single-compound research peptides and blends, supplied lyophilised in sealed vials. Free Royal Mail Tracked 24 over \u00a325 with same-day dispatch before 2pm.",
     "highlights": [
       "Third-party HPLC tested - COA on request",
       "UK registered company (Trutide Research Ltd)",
       "Curated catalogue - quality over quantity",
-      "Free Royal Mail Tracked 24 over £25",
+      "Free Royal Mail Tracked 24 over \u00a325",
       "Same-day dispatch (order before 2pm)",
       "Extremely competitive pricing"
     ],
     "shipping": [
-      "UK free (Royal Mail Tracked 24, over £25)",
+      "UK free (Royal Mail Tracked 24, over \u00a325)",
       "Same-day dispatch before 2pm Mon-Fri"
     ],
     "payment": [
@@ -2437,7 +2445,7 @@
     ],
     "shipping": [
       "UK next-day (order before 3:30pm Mon-Fri)",
-      "Free UK delivery over £100"
+      "Free UK delivery over \u00a3100"
     ],
     "payment": [
       "Cards",
@@ -2520,20 +2528,20 @@
     "verified": true,
     "founded": 2014,
     "country": "UK",
-    "description": "UK research peptide supplier operating since 2014 with a 25-product catalog. Every lot is HPLC-tested by an accredited third-party lab and published online in a searchable COA library before listing. Same-day Royal Mail 24 dispatch from a UK warehouse (order before midday), free tracked UK delivery over £50, cold-chain packaging, and wholesale/lab accounts. For laboratory research use only.",
+    "description": "UK research peptide supplier operating since 2014 with a 25-product catalog. Every lot is HPLC-tested by an accredited third-party lab and published online in a searchable COA library before listing. Same-day Royal Mail 24 dispatch from a UK warehouse (order before midday), free tracked UK delivery over \u00a350, cold-chain packaging, and wholesale/lab accounts. For laboratory research use only.",
     "highlights": [
-      "Established 2014 — 10+ years in operation",
+      "Established 2014 \u2014 10+ years in operation",
       "Third-party HPLC tested, every batch",
       "Searchable public COA library",
       "99%+ HPLC purity",
       "Same-day UK dispatch (before midday)",
-      "Free tracked UK delivery over £50",
+      "Free tracked UK delivery over \u00a350",
       "Cold-chain packaging",
       "Wholesale / lab accounts"
     ],
     "shipping": [
       "UK same-day dispatch (Royal Mail 24, order before midday Mon-Fri)",
-      "Free UK tracked delivery over £50",
+      "Free UK tracked delivery over \u00a350",
       "Cold-chain packaging available"
     ],
     "payment": [
@@ -2570,18 +2578,18 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier (PeptidesX Ltd, registered UK company) offering 21 high-purity compounds. Every product is independently tested at an ISO 17025 accredited UK laboratory using HPLC and LC-MS, with 99%+ purity and a batch-specific Certificate of Analysis (CoA) included with every order. Same-day dispatch on orders before 3PM with discreet, cold-chain packaging and free UK tracked shipping over £75.",
+    "description": "UK-based research peptide supplier (PeptidesX Ltd, registered UK company) offering 21 high-purity compounds. Every product is independently tested at an ISO 17025 accredited UK laboratory using HPLC and LC-MS, with 99%+ purity and a batch-specific Certificate of Analysis (CoA) included with every order. Same-day dispatch on orders before 3PM with discreet, cold-chain packaging and free UK tracked shipping over \u00a375.",
     "highlights": [
       "ISO 17025 accredited lab testing",
-      "HPLC + LC-MS verified — 99%+ purity",
+      "HPLC + LC-MS verified \u2014 99%+ purity",
       "Batch-specific CoA with every order",
       "Same-day dispatch (before 3PM)",
-      "Free UK tracked shipping over £75",
+      "Free UK tracked shipping over \u00a375",
       "Registered UK company (PeptidesX Ltd)"
     ],
     "shipping": [
-      "UK £3.95 (2-3 days, free over £75)",
-      "Europe £7.95 (3-5 days)"
+      "UK \u00a33.95 (2-3 days, free over \u00a375)",
+      "Europe \u00a37.95 (3-5 days)"
     ],
     "payment": [
       "Credit/Debit card",
@@ -2621,7 +2629,7 @@
     "highlights": [
       "Independently lab-tested every batch",
       "99% purity guaranteed",
-      "UK-based — Colchester, Essex",
+      "UK-based \u2014 Colchester, Essex",
       "Royal Mail Tracked 24 delivery",
       "Volume & bundle discounts (10-20% off)",
       "Trustpilot-verified reviews"
@@ -2663,18 +2671,18 @@
     "verified": true,
     "founded": 2023,
     "country": "UK",
-    "description": "UK-based research peptide supplier offering 22 lab-tested compounds for laboratory and scientific use only. Every batch is third-party HPLC tested with ≥99% purity guarantee and per-batch Certificate of Analysis documentation. Free UK shipping over £150, same-day dispatch, discreet laboratory-grade packaging and a full CoA library.",
+    "description": "UK-based research peptide supplier offering 22 lab-tested compounds for laboratory and scientific use only. Every batch is third-party HPLC tested with \u226599% purity guarantee and per-batch Certificate of Analysis documentation. Free UK shipping over \u00a3150, same-day dispatch, discreet laboratory-grade packaging and a full CoA library.",
     "highlights": [
       "Third-party lab tested (HPLC)",
-      "≥99% purity guaranteed",
+      "\u226599% purity guaranteed",
       "Per-batch COA documentation",
       "22-compound catalog",
-      "Free UK shipping over £150",
+      "Free UK shipping over \u00a3150",
       "Research use only",
       "CoA library"
     ],
     "shipping": [
-      "UK 2-5 business days (free over £150)",
+      "UK 2-5 business days (free over \u00a3150)",
       "International 5-10 business days"
     ],
     "payment": [
@@ -2711,14 +2719,14 @@
     "verified": true,
     "founded": 2024,
     "country": "UK",
-    "description": "UK-based research peptide supplier specialising in GLP-1 metabolic compounds — Retatrutide, Tirzepatide and Semaglutide supplied as ready-to-use pens. Lab-tested with independent verification, TrustScore-verified business with confirmed domain ownership.",
+    "description": "UK-based research peptide supplier specialising in GLP-1 metabolic compounds \u2014 Retatrutide, Tirzepatide and Semaglutide supplied as ready-to-use pens. Lab-tested with independent verification, TrustScore-verified business with confirmed domain ownership.",
     "highlights": [
       "UK-based",
       "Lab-tested",
       "Competitive pricing"
     ],
     "shipping": [
-      "UK (free over £50)"
+      "UK (free over \u00a350)"
     ],
     "payment": [
       "Bank transfer",
@@ -2762,17 +2770,17 @@
     "verified": true,
     "founded": 2023,
     "country": "UK",
-    "description": "London-based research peptide supplier offering a catalog of lyophilized, HPLC-verified compounds at ≥99% purity. Every batch is batch-tested for identity and purity with per-batch COA documentation, cold-chain handling and smooth Stripe checkout. 4.8/5 from verified reviews.",
+    "description": "London-based research peptide supplier offering a catalog of lyophilized, HPLC-verified compounds at \u226599% purity. Every batch is batch-tested for identity and purity with per-batch COA documentation, cold-chain handling and smooth Stripe checkout. 4.8/5 from verified reviews.",
     "highlights": [
       "London-based",
-      "HPLC batch tested (≥99% purity)",
+      "HPLC batch tested (\u226599% purity)",
       "Per-batch COA documentation",
       "Cold-chain storage & handling",
       "Tracked UK delivery",
       "Verified 4.8/5 reviews"
     ],
     "shipping": [
-      "UK tracked (free over £250)",
+      "UK tracked (free over \u00a3250)",
       "Cold-chain handling"
     ],
     "payment": [
@@ -2820,9 +2828,9 @@
       "UK-based research supplier"
     ],
     "shipping": [
-      "UK £6.99 Evri Tracked (1-2 days)",
-      "Europe/USA/Canada £24.99 DHL Express tracked",
-      "International £29.99 DHL Express tracked",
+      "UK \u00a36.99 Evri Tracked (1-2 days)",
+      "Europe/USA/Canada \u00a324.99 DHL Express tracked",
+      "International \u00a329.99 DHL Express tracked",
       "Cold-chain / temperature-controlled packaging"
     ],
     "payment": [
@@ -2860,17 +2868,17 @@
     "verified": true,
     "founded": 2014,
     "country": "UK",
-    "description": "Premium UK research supplier (formerly Oxford Peptides) running a 14-point COA panel on every batch — amino-acid sequencing, HPLC purity, ESI-MS mass-spec ID, water content (Karl Fischer), residual solvents (GC), endotoxins (LAL) and bioburden. Independently verified 4.76/5 from 2,903 reviews via cusrev.com, with 90,000+ customers worldwide. Direct-from-lab supply, price-match promise, and bespoke peptide compounding services.",
+    "description": "Premium UK research supplier (formerly Oxford Peptides) running a 14-point COA panel on every batch \u2014 amino-acid sequencing, HPLC purity, ESI-MS mass-spec ID, water content (Karl Fischer), residual solvents (GC), endotoxins (LAL) and bioburden. Independently verified 4.76/5 from 2,903 reviews via cusrev.com, with 90,000+ customers worldwide. Direct-from-lab supply, price-match promise, and bespoke peptide compounding services.",
     "highlights": [
       "14-point COA panel on every batch",
       "4.76/5 from 2,903 verified reviews",
       "90,000+ customers worldwide",
       "Price-match guarantee",
       "Direct-from-lab supply",
-      "Free next-day UK delivery over £20"
+      "Free next-day UK delivery over \u00a320"
     ],
     "shipping": [
-      "Free next-day UK delivery over £20 (before 16:00)",
+      "Free next-day UK delivery over \u00a320 (before 16:00)",
       "International shipping with free re-shipping insurance"
     ],
     "payment": [
@@ -2917,8 +2925,8 @@
       "Same-day dispatch before 3pm (Mon-Fri)"
     ],
     "shipping": [
-      "UK free over £100",
-      "UK standard £4.49 / next-day £7.49",
+      "UK free over \u00a3100",
+      "UK standard \u00a34.49 / next-day \u00a37.49",
       "International (EU/USA/RoW)"
     ],
     "payment": [
@@ -2955,18 +2963,18 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "Newcastle Upon Tyne based research peptide supplier (APEX Biolabs Limited, formerly APEX Peptides UK). Every batch is independently third-party HPLC tested to 98-99% purity, stored in temperature-controlled monitored fridges, and shipped with free 3ml bac water with every vial. Free UK next-day delivery over £100 with same-day dispatch.",
+    "description": "Newcastle Upon Tyne based research peptide supplier (APEX Biolabs Limited, formerly APEX Peptides UK). Every batch is independently third-party HPLC tested to 98-99% purity, stored in temperature-controlled monitored fridges, and shipped with free 3ml bac water with every vial. Free UK next-day delivery over \u00a3100 with same-day dispatch.",
     "highlights": [
       "Third-party HPLC tested (98-99% purity)",
       "UK registered company (APEX Biolabs Ltd, formerly APEX Peptides UK)",
       "Free 3ml bac water with every vial",
       "Temperature-controlled storage",
-      "Free UK next-day delivery over £100",
+      "Free UK next-day delivery over \u00a3100",
       "5/5 verified customer reviews"
     ],
     "shipping": [
-      "UK next-day (free over £100)",
-      "Free worldwide over £200",
+      "UK next-day (free over \u00a3100)",
+      "Free worldwide over \u00a3200",
       "Same-day dispatch"
     ],
     "payment": [
@@ -3002,18 +3010,18 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "UK-warehoused research peptide supplier built on independent lab testing. Every batch is third-party HPLC-tested — 18 compounds verified ≥99% purity with COAs published openly via Janoshik Analytical. Same-day dispatch from a UK warehouse with 24hr tracked delivery (free over £100), 2,000+ orders shipped, and 1-hour reply UK support via WhatsApp. For in-vitro laboratory research use only.",
+    "description": "UK-warehoused research peptide supplier built on independent lab testing. Every batch is third-party HPLC-tested \u2014 18 compounds verified \u226599% purity with COAs published openly via Janoshik Analytical. Same-day dispatch from a UK warehouse with 24hr tracked delivery (free over \u00a3100), 2,000+ orders shipped, and 1-hour reply UK support via WhatsApp. For in-vitro laboratory research use only.",
     "highlights": [
       "Independently tested by Janoshik Analytical",
-      "≥99% HPLC verified purity",
+      "\u226599% HPLC verified purity",
       "Openly published COAs (verifiable on Janoshik)",
       "Same-day dispatch from UK warehouse",
-      "24hr tracked UK delivery (free over £100)",
+      "24hr tracked UK delivery (free over \u00a3100)",
       "1-hour reply UK support via WhatsApp",
       "2,000+ orders shipped"
     ],
     "shipping": [
-      "UK same-day dispatch, 24hr tracked (free over £100)",
+      "UK same-day dispatch, 24hr tracked (free over \u00a3100)",
       "Europe (max 4 vials per package)"
     ],
     "payment": [
@@ -3051,7 +3059,7 @@
     "country": "UK",
     "description": "United Kingdom-based research peptide supplier (PeptideLabUK LTD) providing laboratory-grade compounds in lyophilised powder and liquid formats, plus pre-calibrated research device pens (Alluvi and Retava lines). Every batch tied to internal analytical reference documentation with clear research-use-only labelling and batch traceability. Supplies strictly for research and development purposes to UK and approved EU territories.",
     "highlights": [
-      "UK-based — PeptideLabUK LTD",
+      "UK-based \u2014 PeptideLabUK LTD",
       "Lyophilised powder & liquid formats",
       "Research-use-only labelled with batch traceability",
       "Alluvi & Retava pre-calibrated research pens",
@@ -3097,18 +3105,18 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier built on publicly verifiable evidence. Every tested compound carries an own-name Janoshik Analytical HPLC certificate — issued to Grey Matter as the client, so you can authenticate it yourself on Janoshik’s independent portal. Same-day UK dispatch before 2pm via tracked Royal Mail, discreet packaging, and real human support on WhatsApp and email.",
+    "description": "UK-based research peptide supplier built on publicly verifiable evidence. Every tested compound carries an own-name Janoshik Analytical HPLC certificate \u2014 issued to Grey Matter as the client, so you can authenticate it yourself on Janoshik\u2019s independent portal. Same-day UK dispatch before 2pm via tracked Royal Mail, discreet packaging, and real human support on WhatsApp and email.",
     "highlights": [
       "Own-name Janoshik HPLC COA (verifiable on janoshik.com)",
-      "≥99% purity by HPLC or replacement",
+      "\u226599% purity by HPLC or replacement",
       "Same-day UK dispatch (before 2pm)",
-      "Free UK shipping over £150",
+      "Free UK shipping over \u00a3150",
       "Discreet, unbranded packaging",
       "Real human support (WhatsApp & email)"
     ],
     "shipping": [
       "UK same-day dispatch (Royal Mail Tracked, before 2pm cutoff)",
-      "Free UK shipping over £150",
+      "Free UK shipping over \u00a3150",
       "UK delivery only"
     ],
     "payment": [
@@ -3194,7 +3202,7 @@
     ],
     "shipping": [
       "Free UK delivery on all peptides orders",
-      "Europe delivery at £20 fee",
+      "Europe delivery at \u00a320 fee",
       "Stocked & dispatched from the UK"
     ],
     "payment": [
@@ -3286,13 +3294,13 @@
       "Every vial and pen labelled with strength and batch number",
       "Supplier batch summary cards on the Quality page",
       "Same-day dispatch on weekday orders before 2pm",
-      "Royal Mail Tracked — free UK delivery over £75",
+      "Royal Mail Tracked \u2014 free UK delivery over \u00a375",
       "Pay by Bank (Fena) and bank transfer"
     ],
     "shipping": [
       "Same-day dispatch on weekday orders placed before 2pm",
       "Royal Mail Tracked",
-      "Free UK delivery over £75"
+      "Free UK delivery over \u00a375"
     ],
     "payment": [
       "Pay by Bank (Fena)",
@@ -3333,12 +3341,12 @@
     "highlights": [
       "EU-manufactured vials",
       "Batch quality checks",
-      "1–3 day UK dispatch",
+      "1\u20133 day UK dispatch",
       "Discreet Royal Mail packaging",
       "Telegram & email support"
     ],
     "shipping": [
-      "UK (Royal Mail / DHL, 1–3 working days, discreet standard packaging)"
+      "UK (Royal Mail / DHL, 1\u20133 working days, discreet standard packaging)"
     ],
     "payment": [
       "Bank transfer (GBP)",
@@ -3432,8 +3440,8 @@
     ],
     "shipping": [
       "UK addresses only (England, Scotland, Wales, Northern Ireland)",
-      "Free Royal Mail Tracked 24 on every order (1–3 business days)",
-      "Same-day dispatch before 2pm Mon–Fri on cleared orders"
+      "Free Royal Mail Tracked 24 on every order (1\u20133 business days)",
+      "Same-day dispatch before 2pm Mon\u2013Fri on cleared orders"
     ],
     "payment": [
       "Bank transfer",
@@ -3513,25 +3521,25 @@
     "verified": false,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier built around independent, third-party batch testing. Every batch is analysed by HPLC at an independent laboratory and issued a batch-specific Certificate of Analysis that is downloadable from the relevant product page, with a batch number on each vial mapping to its COA (no reused or historical test results). Catalogue spans 21+ research compounds across metabolic/weight-management, anti-aging and performance categories, including Retatrutide, Tirzepatide, Semaglutide, Cagrilintide, BPC-157, TB-500, GHK-Cu, GLOW, MOTS-c, IGF-1 LR3, NAD+ and the SNAP-8/Matrixyl/Argireline skincare peptides. Orders dispatch from within the UK in 1–2 working days via Royal Mail or DHL Express in discreet, protective packaging, and all products are sold strictly for laboratory and in-vitro research only (18+ research-gated).",
+    "description": "UK-based research peptide supplier built around independent, third-party batch testing. Every batch is analysed by HPLC at an independent laboratory and issued a batch-specific Certificate of Analysis that is downloadable from the relevant product page, with a batch number on each vial mapping to its COA (no reused or historical test results). Catalogue spans 21+ research compounds across metabolic/weight-management, anti-aging and performance categories, including Retatrutide, Tirzepatide, Semaglutide, Cagrilintide, BPC-157, TB-500, GHK-Cu, GLOW, MOTS-c, IGF-1 LR3, NAD+ and the SNAP-8/Matrixyl/Argireline skincare peptides. Orders dispatch from within the UK in 1\u20132 working days via Royal Mail or DHL Express in discreet, protective packaging, and all products are sold strictly for laboratory and in-vitro research only (18+ research-gated).",
     "highlights": [
       "Every batch independently HPLC-tested with a batch-specific downloadable COA",
       "Vial batch numbers traceable to the exact COA per batch",
       "21+ research compounds across metabolic, anti-aging and performance categories",
-      "UK-based facility — dispatch within 1–2 working days (Royal Mail / DHL Express)",
+      "UK-based facility \u2014 dispatch within 1\u20132 working days (Royal Mail / DHL Express)",
       "Strictly research-use-only, 18+ gated, no dosing guidance given",
       "Discreet, temperature-aware packaging"
     ],
     "shipping": [
       "UK addresses only (dispatched from a UK facility)",
-      "Dispatch within 1–2 working days; tracking emailed on dispatch",
-      "Free UK delivery on qualifying orders (banner: over £200)",
+      "Dispatch within 1\u20132 working days; tracking emailed on dispatch",
+      "Free UK delivery on qualifying orders (banner: over \u00a3200)",
       "Royal Mail or DHL Express, discreet protective packaging"
     ],
     "payment": [
       "Bank transfer",
       "Revolut",
-      "PayPal (orders £300+)"
+      "PayPal (orders \u00a3300+)"
     ],
     "lastTested": "",
     "labTested": true,
@@ -3562,23 +3570,23 @@
     "verified": false,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier operating a research-gated (18+) storefront with a full research-use-only policy. Every compound is stated as independently tested to 99%+ purity by accredited third-party laboratories, verified by HPLC and mass spectrometry on every batch rather than self-reported, with batch documentation included in each shipment. The catalogue covers 14 research compounds — BPC-157 + TB-500, CJC-1295 + Ipamorelin, GHK-Cu, GLOW, KLOW, MOTS-c, NAD+, Tesamorelin, Selank, Semax, MT1, MT2, Glutathione and Bacteriostatic Water. Orders dispatch from within the UK in 1–2 business days (same/next business day for orders placed before 2pm), sent tracked and insured in plain, unbranded outer packaging with no reference to contents. Compounds are supplied as lyophilised powder in sealed sterile vials and are sold strictly for laboratory and in-vitro research only — not for human consumption, medical use or self-administration. A free reconstitution calculator and an independent research/studies library are also provided.",
+    "description": "UK-based research peptide supplier operating a research-gated (18+) storefront with a full research-use-only policy. Every compound is stated as independently tested to 99%+ purity by accredited third-party laboratories, verified by HPLC and mass spectrometry on every batch rather than self-reported, with batch documentation included in each shipment. The catalogue covers 14 research compounds \u2014 BPC-157 + TB-500, CJC-1295 + Ipamorelin, GHK-Cu, GLOW, KLOW, MOTS-c, NAD+, Tesamorelin, Selank, Semax, MT1, MT2, Glutathione and Bacteriostatic Water. Orders dispatch from within the UK in 1\u20132 business days (same/next business day for orders placed before 2pm), sent tracked and insured in plain, unbranded outer packaging with no reference to contents. Compounds are supplied as lyophilised powder in sealed sterile vials and are sold strictly for laboratory and in-vitro research only \u2014 not for human consumption, medical use or self-administration. A free reconstitution calculator and an independent research/studies library are also provided.",
     "highlights": [
       "Every batch independently third-party tested to 99%+ purity (HPLC & mass spectrometry)",
       "Research-gated storefront (18+) with a strict research-use-only policy",
       "14 research compounds including BPC-157 + TB-500, CJC-1295 + Ipamorelin, GHK-Cu and GLOW",
-      "UK-based dispatch within 1–2 business days (before 2pm typically same/next day)",
+      "UK-based dispatch within 1\u20132 business days (before 2pm typically same/next day)",
       "Tracked and insured UK delivery in plain, unbranded outer packaging",
       "Free peptide reconstitution calculator and peer-reviewed research library",
       "1 business day support response from a compound-literate team"
     ],
     "shipping": [
       "UK addresses (dispatched from within the UK)",
-      "Dispatch within 1–2 business days; orders before 2pm UK time typically same/next business day",
-      "Tracked UK delivery, typically 1–3 business days after dispatch",
+      "Dispatch within 1\u20132 business days; orders before 2pm UK time typically same/next business day",
+      "Tracked UK delivery, typically 1\u20133 business days after dispatch",
       "All parcels tracked and insured in transit; tracking emailed on dispatch",
       "Plain, unbranded outer packaging with no reference to contents",
-      "Selected international destinations available (tracked, 5–14 business days)"
+      "Selected international destinations available (tracked, 5\u201314 business days)"
     ],
     "payment": [
       "Card (Visa / Mastercard via secure checkout)",
@@ -3613,9 +3621,9 @@
     "verified": false,
     "founded": 2026,
     "country": "UK",
-    "description": "UK-based research peptide supplier operating a research-gated (18+) storefront with a strict research-use-only policy. The catalogue spans 34 in-stock research compounds across lyophilised vials, prepared research cartridges (pen format), atomiser formulations and research bundles — including BPC-157, TB-500, BPC-157 + TB-500, CJC-1295 + Ipamorelin, GHK-Cu, GLOW and KLOW blends, KPV, SS-31, MOTS-c, NAD+, Tesamorelin, Ipamorelin, Semax, Selank, Dihexa, Kisspeptin, PT-141, Melanotan II, SLU-PP-322, 5-Amino-1MQ and GLP-3. Certificates of Analysis are provided where available, and the site runs a product verification tool so a vial's batch can be checked against its documentation. Orders are processed and dispatched from within the UK, with free UK delivery and next-day dispatch on orders placed before 12pm. Sold strictly for laboratory and research use only — not for human consumption. Trading name of B.T.NORMAN GROUP LTD (Company No. 16142816).",
+    "description": "UK-based research peptide supplier operating a research-gated (18+) storefront with a strict research-use-only policy. The catalogue spans 34 in-stock research compounds across lyophilised vials, prepared research cartridges (pen format), atomiser formulations and research bundles \u2014 including BPC-157, TB-500, BPC-157 + TB-500, CJC-1295 + Ipamorelin, GHK-Cu, GLOW and KLOW blends, KPV, SS-31, MOTS-c, NAD+, Tesamorelin, Ipamorelin, Semax, Selank, Dihexa, Kisspeptin, PT-141, Melanotan II, SLU-PP-322, 5-Amino-1MQ and GLP-3. Certificates of Analysis are provided where available, and the site runs a product verification tool so a vial's batch can be checked against its documentation. Orders are processed and dispatched from within the UK, with free UK delivery and next-day dispatch on orders placed before 12pm. Sold strictly for laboratory and research use only \u2014 not for human consumption. Trading name of B.T.NORMAN GROUP LTD (Company No. 16142816).",
     "highlights": [
-      "34 in-stock research compounds — vials, prepared cartridges (pens), atomisers and bundles",
+      "34 in-stock research compounds \u2014 vials, prepared cartridges (pens), atomisers and bundles",
       "Certificates of Analysis provided where available, plus an on-site product verification tool",
       "Free UK delivery with next-day dispatch on orders placed before 12pm",
       "Research-gated storefront (18+) with an explicit research-use-only policy",
@@ -3665,13 +3673,13 @@
     "description": "UK supplier of research peptides for laboratory use. UK stock, same-day tracked dispatch before 2pm, and a batch number on every vial. Pioneer Peptides Ltd, company no. 17392936. For laboratory research use only, 18+.",
     "highlights": [
       "Same-day UK dispatch before 2pm",
-      "Free UK delivery over £100",
+      "Free UK delivery over \u00a3100",
       "Batch number on every vial",
       "3% crypto discount",
       "UK stock"
     ],
     "shipping": [
-      "UK Royal Mail Tracked 24, free over £100",
+      "UK Royal Mail Tracked 24, free over \u00a3100",
       "Same-day dispatch on orders paid before 2pm",
       "EU (excluding Ireland) and rest of world available"
     ],
@@ -3709,19 +3717,19 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "UK research peptide supplier operated by Evolve Peptides UK Ltd (registered in England & Wales, company no. 17104740). The catalogue covers growth-hormone secretagogues, repair peptides, cosmetic peptides, GLP-adjacent compounds and laboratory consumables, all supplied strictly as research-use-only material from an 18+ gated storefront. Orders are dispatched from the UK via Royal Mail Tracked 24 with same-day dispatch before 3pm and free shipping over £50. Payment is taken by bank transfer through Wallid (\"Pay by Bank\"), so no card details are stored.",
+    "description": "UK research peptide supplier operated by Evolve Peptides UK Ltd (registered in England & Wales, company no. 17104740). The catalogue covers growth-hormone secretagogues, repair peptides, cosmetic peptides, GLP-adjacent compounds and laboratory consumables, all supplied strictly as research-use-only material from an 18+ gated storefront. Orders are dispatched from the UK via Royal Mail Tracked 24 with same-day dispatch before 3pm and free shipping over \u00a350. Payment is taken by bank transfer through Wallid (\"Pay by Bank\"), so no card details are stored.",
     "highlights": [
-      "UK company — Evolve Peptides UK Ltd (No. 17104740)",
+      "UK company \u2014 Evolve Peptides UK Ltd (No. 17104740)",
       "Research-use-only, 18+ gated storefront",
       "Royal Mail Tracked 24 with tracking provided",
       "Same-day dispatch before 3pm (working days)",
-      "Free UK shipping on orders over £50",
-      "Pay by Bank via Wallid — no card details required"
+      "Free UK shipping on orders over \u00a350",
+      "Pay by Bank via Wallid \u2014 no card details required"
     ],
     "shipping": [
       "UK addresses only",
-      "Royal Mail Tracked 24 — next working day aim",
-      "£4.99 standard, free on orders over £50",
+      "Royal Mail Tracked 24 \u2014 next working day aim",
+      "\u00a34.99 standard, free on orders over \u00a350",
       "Same-day dispatch for orders placed before 3pm (working days)",
       "Tracking details provided once dispatched",
       "18+ age verification on entry"
@@ -3759,19 +3767,19 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "PS Labs is the storefront of PS Research Labs Ltd, a UK research supplier carrying research peptides, research blends and laboratory consumables. The range spans GLP-1/GIP/glucagon receptor analogues (TZ GLP1, RT GLP3, Cag, Eloralintide), growth-hormone secretagogues, mitochondrial, cosmetic and longevity peptides, plus bacteriostatic water — supplied towards the vial and in prepared research-pen format. Each listing carries a research overview and specification section and states that material is supplied exclusively for laboratory research purposes. Orders are processed in 1–2 business days, with 1–3 business-day UK delivery and tracking where available; international shipping is offered with import compliance left to the customer. A research library, toolkit section and affiliate programme run alongside the shop.",
+    "description": "PS Labs is the storefront of PS Research Labs Ltd, a UK research supplier carrying research peptides, research blends and laboratory consumables. The range spans GLP-1/GIP/glucagon receptor analogues (TZ GLP1, RT GLP3, Cag, Eloralintide), growth-hormone secretagogues, mitochondrial, cosmetic and longevity peptides, plus bacteriostatic water \u2014 supplied towards the vial and in prepared research-pen format. Each listing carries a research overview and specification section and states that material is supplied exclusively for laboratory research purposes. Orders are processed in 1\u20132 business days, with 1\u20133 business-day UK delivery and tracking where available; international shipping is offered with import compliance left to the customer. A research library, toolkit section and affiliate programme run alongside the shop.",
     "highlights": [
       "Research peptides, blends and laboratory supplies",
       "Vial and prepared research-pen formats",
-      "Metabolic range — TZ GLP1, RT GLP3, Cag, Eloralintide",
+      "Metabolic range \u2014 TZ GLP1, RT GLP3, Cag, Eloralintide",
       "Per-product research overview and specification sections",
-      "UK 1–3 business-day delivery, tracking where available",
+      "UK 1\u20133 business-day delivery, tracking where available",
       "Research library, toolkit and affiliate programme"
     ],
     "shipping": [
-      "UK delivery 1–3 business days",
+      "UK delivery 1\u20133 business days",
       "International (customer responsible for import compliance)",
-      "Orders processed within 1–2 business days",
+      "Orders processed within 1\u20132 business days",
       "Tracking provided where available",
       "Lost/damaged parcel support via support@pslabs.uk"
     ],
@@ -3808,20 +3816,20 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "Fat Pig Peptides is a UK research peptide supplier (a trading name of Power Gainz Nutrition Ltd) built on a documented \"Fat Pig Standard™\" — every batch is independently analysed before release, with HPLC purity testing, LC-MS identity confirmation, LAL endotoxin testing and ICP-MS heavy-metal screening, and each product carries a batch-specific Certificate of Analysis. The catalogue covers GLP-3/retatrutide vials and research pens, growth-hormone secretagogues, repair and cosmetic peptides, blends (Wolverine, GLOW, KLOW, Trinity) and laboratory solvents such as acetic acid water. UK-only dispatch on Royal Mail Tracked 24 with a £5 flat rate, same-day dispatch before 11am and plain unbranded packaging. Customer reviews are collected on Trustpilot.",
+    "description": "Fat Pig Peptides is a UK research peptide supplier (a trading name of Power Gainz Nutrition Ltd) built on a documented \"Fat Pig Standard\u2122\" \u2014 every batch is independently analysed before release, with HPLC purity testing, LC-MS identity confirmation, LAL endotoxin testing and ICP-MS heavy-metal screening, and each product carries a batch-specific Certificate of Analysis. The catalogue covers GLP-3/retatrutide vials and research pens, growth-hormone secretagogues, repair and cosmetic peptides, blends (Wolverine, GLOW, KLOW, Trinity) and laboratory solvents such as acetic acid water. UK-only dispatch on Royal Mail Tracked 24 with a \u00a35 flat rate, same-day dispatch before 11am and plain unbranded packaging. Customer reviews are collected on Trustpilot.",
     "highlights": [
-      "Independently lab-tested every batch — HPLC, LC-MS, LAL, ICP-MS",
+      "Independently lab-tested every batch \u2014 HPLC, LC-MS, LAL, ICP-MS",
       "Batch-specific Certificate of Analysis per product",
       "GLP-3 / retatrutide vials and prepared research pens",
-      "Royal Mail Tracked 24, £5 flat rate, UK only",
-      "Same-day dispatch before 11am (Mon–Sat)",
-      "Discreet plain unbranded packaging · Trustpilot reviews"
+      "Royal Mail Tracked 24, \u00a35 flat rate, UK only",
+      "Same-day dispatch before 11am (Mon\u2013Sat)",
+      "Discreet plain unbranded packaging \u00b7 Trustpilot reviews"
     ],
     "shipping": [
       "UK addresses only",
-      "Royal Mail Tracked 24 — next working day aim",
-      "£5.00 flat-rate shipping on all UK orders",
-      "Same-day dispatch for orders before 11am (Mon–Sat)",
+      "Royal Mail Tracked 24 \u2014 next working day aim",
+      "\u00a35.00 flat-rate shipping on all UK orders",
+      "Same-day dispatch for orders before 11am (Mon\u2013Sat)",
       "Tracking email sent on dispatch",
       "Discreet, plain unbranded packaging"
     ],
@@ -3858,19 +3866,19 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "Claripep is a UK research-grade peptide supplier (Claripep Ltd, registered in England & Wales, founded 2026) built around batch-specific independent verification. Every batch is tested before listing by the third-party laboratory Janoshik — HPLC for purity plus mass-spectrometry identity confirmation, with heavy-metal and endotoxin screening where relevant — and the Certificate of Analysis is published openly on the product page carrying a batch number that matches the vial label. Vials are filled and labelled in-house by verified peptide content with no bulking agents. Orders placed before 2pm are dispatched the same day via Royal Mail Tracked 24. All material is supplied strictly for in-vitro laboratory research.",
+    "description": "Claripep is a UK research-grade peptide supplier (Claripep Ltd, registered in England & Wales, founded 2026) built around batch-specific independent verification. Every batch is tested before listing by the third-party laboratory Janoshik \u2014 HPLC for purity plus mass-spectrometry identity confirmation, with heavy-metal and endotoxin screening where relevant \u2014 and the Certificate of Analysis is published openly on the product page carrying a batch number that matches the vial label. Vials are filled and labelled in-house by verified peptide content with no bulking agents. Orders placed before 2pm are dispatched the same day via Royal Mail Tracked 24. All material is supplied strictly for in-vitro laboratory research.",
     "highlights": [
       "Every batch independently tested by Janoshik before listing",
       "Batch-specific COA published openly on each product page",
       "HPLC purity + mass-spec identity confirmation",
-      "Vials filled/labelled in-house by verified peptide content — no bulking agents",
-      "Royal Mail Tracked 24 — same-day dispatch before 2pm",
-      "Research-use-only — no dosing or clinical guidance given"
+      "Vials filled/labelled in-house by verified peptide content \u2014 no bulking agents",
+      "Royal Mail Tracked 24 \u2014 same-day dispatch before 2pm",
+      "Research-use-only \u2014 no dosing or clinical guidance given"
     ],
     "shipping": [
-      "UK — Royal Mail Tracked 24 (next-working-day aim)",
+      "UK \u2014 Royal Mail Tracked 24 (next-working-day aim)",
       "Same-day dispatch on orders placed before 2pm; weekends/after 2pm dispatch next working day",
-      "Every order sent tracked — tracking number emailed on dispatch",
+      "Every order sent tracked \u2014 tracking number emailed on dispatch",
       "Lyophilised powder shipped in original vial with desiccant sachet"
     ],
     "payment": [
@@ -3897,7 +3905,7 @@
       "checkedAt": "2026-11-16T17:40:15.731Z"
     },
     "email": "research@claripep.co.uk",
-    "delivery": "Next-working-day via Royal Mail Tracked 24 · same-day dispatch on orders before 2pm · every order tracked (tracking emailed)"
+    "delivery": "Next-working-day via Royal Mail Tracked 24 \u00b7 same-day dispatch on orders before 2pm \u00b7 every order tracked (tracking emailed)"
   },
   {
     "id": "kyro-labs-peptides",
@@ -3908,21 +3916,21 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "KyroLabs Peptides is a UK research-grade peptide supplier dispatching from UK stock for next-working-day delivery. Every batch is independently tested by a third-party laboratory, with a batch-specific Certificate of Analysis supplied per product and HPLC purity plus mass-spectrometry identity checks. Orders placed before 1pm Monday to Friday are dispatched the same working day with tracked delivery, and UK shipping is free over £99. The catalogue covers core research compounds including BPC-157, TB-500, GHK-Cu, Epitalon, Tesamorelin, NAD+, MOTS-c, KPV, Sermorelin, CJC-1295 (without DAC), Bacteriostatic Water, the GLOW 70mg blend and a BPC-157 + TB-500 blend. Support is available by WhatsApp, Telegram and email. All material is supplied strictly for in-vitro laboratory research use only.",
+    "description": "KyroLabs Peptides is a UK research-grade peptide supplier dispatching from UK stock for next-working-day delivery. Every batch is independently tested by a third-party laboratory, with a batch-specific Certificate of Analysis supplied per product and HPLC purity plus mass-spectrometry identity checks. Orders placed before 1pm Monday to Friday are dispatched the same working day with tracked delivery, and UK shipping is free over \u00a399. The catalogue covers core research compounds including BPC-157, TB-500, GHK-Cu, Epitalon, Tesamorelin, NAD+, MOTS-c, KPV, Sermorelin, CJC-1295 (without DAC), Bacteriostatic Water, the GLOW 70mg blend and a BPC-157 + TB-500 blend. Support is available by WhatsApp, Telegram and email. All material is supplied strictly for in-vitro laboratory research use only.",
     "highlights": [
-      "Third-party laboratory tested — batch Certificate of Analysis per product",
-      "UK stock, UK dispatch — next-working-day tracked delivery",
-      "Free UK delivery over £99",
+      "Third-party laboratory tested \u2014 batch Certificate of Analysis per product",
+      "UK stock, UK dispatch \u2014 next-working-day tracked delivery",
+      "Free UK delivery over \u00a399",
       "1pm dispatch cut-off, Monday to Friday",
       "5.0 rating from 17 verified customer reviews",
       "PayPal and card payment accepted",
       "WhatsApp, Telegram and email research support",
-      "Research-use-only — no guidance on human or animal use given"
+      "Research-use-only \u2014 no guidance on human or animal use given"
     ],
     "shipping": [
-      "UK — tracked next-working-day delivery",
-      "Free UK delivery on orders over £99",
-      "Same-day dispatch on orders placed before 1pm (Mon–Fri)",
+      "UK \u2014 tracked next-working-day delivery",
+      "Free UK delivery on orders over \u00a399",
+      "Same-day dispatch on orders placed before 1pm (Mon\u2013Fri)",
       "Discreet, plain packaging",
       "Lyophilised powder supplied in original vial"
     ],
@@ -3960,23 +3968,23 @@
     "verified": true,
     "founded": 2025,
     "country": "UK",
-    "description": "Revexa is a UK research-peptide supplier based at 20 Wenlock Road, London N1 7GU, focused on peptide and longevity compounds for laboratory and investigational use. The catalogue spans 43 listings across metabolic research (Tirzepatide, Retatrutide, MOTS-C), repair and recovery (BPC-157, TB-500, GHK-Cu, KPV, the Klow blend), longevity (NAD+, Epitalon, Pinealon, SS-31), nootropics (Semax, Selank, Adamax, DSIP) and melanocortin research (PT-141, Melanotan II). Every compound is supplied as a lyophilised powder for reconstitution under sterile lab conditions, with product pages carrying research summaries, sequences and storage guidance. UK orders ship via tracked Royal Mail 24/48 with free delivery over £99, and orders placed before 2pm Monday to Friday are dispatched the same or next working day. Payment is accepted by major debit and credit card, bank transfer and cryptocurrency. All material is supplied strictly for laboratory research use only.",
+    "description": "Revexa is a UK research-peptide supplier based at 20 Wenlock Road, London N1 7GU, focused on peptide and longevity compounds for laboratory and investigational use. The catalogue spans 43 listings across metabolic research (Tirzepatide, Retatrutide, MOTS-C), repair and recovery (BPC-157, TB-500, GHK-Cu, KPV, the Klow blend), longevity (NAD+, Epitalon, Pinealon, SS-31), nootropics (Semax, Selank, Adamax, DSIP) and melanocortin research (PT-141, Melanotan II). Every compound is supplied as a lyophilised powder for reconstitution under sterile lab conditions, with product pages carrying research summaries, sequences and storage guidance. UK orders ship via tracked Royal Mail 24/48 with free delivery over \u00a399, and orders placed before 2pm Monday to Friday are dispatched the same or next working day. Payment is accepted by major debit and credit card, bank transfer and cryptocurrency. All material is supplied strictly for laboratory research use only.",
     "highlights": [
       "UK-based supplier at a registered London address (20 Wenlock Road, N1 7GU)",
-      "43 research listings — metabolic, repair, longevity, nootropic and melanocortin compounds",
+      "43 research listings \u2014 metabolic, repair, longevity, nootropic and melanocortin compounds",
       "Lyophilised powder supplied for sterile lab reconstitution",
       "Product pages include research summaries, sequences and storage guidance",
-      "Free UK delivery on orders over £99",
+      "Free UK delivery on orders over \u00a399",
       "Tracked Royal Mail 24/48 delivery, UK only",
-      "Same or next working day dispatch on orders placed before 2pm (Mon–Fri)",
+      "Same or next working day dispatch on orders placed before 2pm (Mon\u2013Fri)",
       "Card, bank transfer and cryptocurrency payment accepted",
-      "Research-use-only — no guidance on human or veterinary use given"
+      "Research-use-only \u2014 no guidance on human or veterinary use given"
     ],
     "shipping": [
-      "UK only — tracked Royal Mail services",
+      "UK only \u2014 tracked Royal Mail services",
       "Tracked & Signed For delivery: 24 and 48 hours from dispatch",
-      "Free UK delivery on orders over £99",
-      "Orders placed before 2pm (Mon–Fri) dispatched same or next working day",
+      "Free UK delivery on orders over \u00a399",
+      "Orders placed before 2pm (Mon\u2013Fri) dispatched same or next working day",
       "No dispatch on Saturdays, Sundays or UK bank holidays",
       "Tracking details emailed on dispatch"
     ],
@@ -4019,13 +4027,13 @@
       "Batch-level COA and purity documentation published on product pages",
       "Products organised by research field for easier navigation",
       "Royal Mail Tracked 24 - next-working-day delivery aim after dispatch",
-      "Free UK delivery on orders over £75",
+      "Free UK delivery on orders over \u00a375",
       "Research-use-only - not for human consumption"
     ],
     "shipping": [
-      "UK — Royal Mail Tracked 24 (next-working-day delivery aim after dispatch)",
-      "Standard UK delivery £4.95",
-      "Free UK delivery on orders of £75 or more",
+      "UK \u2014 Royal Mail Tracked 24 (next-working-day delivery aim after dispatch)",
+      "Standard UK delivery \u00a34.95",
+      "Free UK delivery on orders of \u00a375 or more",
       "Orders normally prepared for dispatch within 1-2 working days",
       "Tracking information supplied after dispatch"
     ],
@@ -4054,7 +4062,7 @@
       "checkedAt": "2026-11-16T17:40:18.678Z"
     },
     "email": "info@vialverse.com",
-    "delivery": "£4.95 standard UK delivery · free over £75 · Royal Mail Tracked 24 · UK-only · 1-2 working days to dispatch",
+    "delivery": "\u00a34.95 standard UK delivery \u00b7 free over \u00a375 \u00b7 Royal Mail Tracked 24 \u00b7 UK-only \u00b7 1-2 working days to dispatch",
     "domainVerified": true,
     "embedded": true
   },
@@ -4076,10 +4084,10 @@
       "Research-use-only - not for human consumption, diagnostic or therapeutic use"
     ],
     "email": "info@kingsbiolabs.co.uk",
-    "delivery": "£4.99 flat UK delivery · tracked UK service where available · UK-only · orders before 2pm Mon-Fri normally dispatched same working day",
+    "delivery": "\u00a34.99 flat UK delivery \u00b7 tracked UK service where available \u00b7 UK-only \u00b7 orders before 2pm Mon-Fri normally dispatched same working day",
     "shipping": [
-      "UK — tracked delivery service where available",
-      "£4.99 UK delivery",
+      "UK \u2014 tracked delivery service where available",
+      "\u00a34.99 UK delivery",
       "Orders placed before 2:00pm Monday-Friday are normally dispatched the same working day; same-day dispatch is not guaranteed",
       "Estimated delivery times begin from date of dispatch, not date of order"
     ],
@@ -4125,9 +4133,9 @@
       "Research-use-only - not for human consumption"
     ],
     "email": "info@redpandapeptides.co.uk",
-    "delivery": "Royal Mail Tracked 24 · next-working-day delivery aim (not guaranteed) · dispatched within 1-2 UK business days · international by prior arrangement only · no free-delivery threshold stated · UK-only as standard",
+    "delivery": "Royal Mail Tracked 24 \u00b7 next-working-day delivery aim (not guaranteed) \u00b7 dispatched within 1-2 UK business days \u00b7 international by prior arrangement only \u00b7 no free-delivery threshold stated \u00b7 UK-only as standard",
     "shipping": [
-      "UK — Royal Mail Tracked 24 (next-working-day aim, not guaranteed)",
+      "UK \u2014 Royal Mail Tracked 24 (next-working-day aim, not guaranteed)",
       "Orders normally processed within 1-2 UK business days after payment confirmation",
       "Weekend/public-holiday orders processed from the next business day",
       "Tracking provided after dispatch where available",
@@ -4220,7 +4228,7 @@
       "Research-use-only - not for human consumption"
     ],
     "email": "contact@ultimatepeptides.co.uk",
-    "delivery": "same-day dispatch on orders before 12pm · orders after 12pm dispatched next working day · courier not stated · UK-only · free-delivery threshold not stated",
+    "delivery": "same-day dispatch on orders before 12pm \u00b7 orders after 12pm dispatched next working day \u00b7 courier not stated \u00b7 UK-only \u00b7 free-delivery threshold not stated",
     "shipping": [
       "UK - orders placed before 12pm are eligible for same-day dispatch",
       "Orders placed after 12pm are dispatched the next working day",
@@ -4269,7 +4277,7 @@
       "Research-use-only - not for human use"
     ],
     "email": "sales@uk-peptides.com",
-    "delivery": "same-day dispatch on orders confirmed before 3pm Mon-Fri · orders after 3pm go next working day · Royal Mail Tracked 24 (1-2 working days) and Royal Mail Special Delivery guaranteed by 1pm · UPS courier option · UK and international · shipping costs shown at checkout, free-delivery threshold not stated",
+    "delivery": "same-day dispatch on orders confirmed before 3pm Mon-Fri \u00b7 orders after 3pm go next working day \u00b7 Royal Mail Tracked 24 (1-2 working days) and Royal Mail Special Delivery guaranteed by 1pm \u00b7 UPS courier option \u00b7 UK and international \u00b7 shipping costs shown at checkout, free-delivery threshold not stated",
     "shipping": [
       "UK - Royal Mail Tracked 24, next-working-day aim, fully tracked (1-2 working days)",
       "UK - Royal Mail Special Delivery Guaranteed by 1pm, next working day",
@@ -4564,7 +4572,7 @@
     ],
     "lastTested": "2026-09-30",
     "labTested": true,
-    "contactNote": "Contact form on the Contact page plus published email addresses: sales@phoenixbiolabs.net (general/orders) and customerservices@phoenixbiolabs.net (refunds and damaged/incorrect items). Returns policy requires written notification within 3 business days of delivery with photographic evidence; all research compounds are non-returnable once shipped except in cases of verified damage or error. 14-day replacement promise shown on the contact page. £50+/month-close discount code PBL15 was displayed at time of onboarding. Products also sold via an EU storefront (eu.phoenixbiolabs.net) in DE/EL/ES/FR/IT/PT. Age and research-use confirmation gate on site entry.",
+    "contactNote": "Contact form on the Contact page plus published email addresses: sales@phoenixbiolabs.net (general/orders) and customerservices@phoenixbiolabs.net (refunds and damaged/incorrect items). Returns policy requires written notification within 3 business days of delivery with photographic evidence; all research compounds are non-returnable once shipped except in cases of verified damage or error. 14-day replacement promise shown on the contact page. \u00a350+/month-close discount code PBL15 was displayed at time of onboarding. Products also sold via an EU storefront (eu.phoenixbiolabs.net) in DE/EL/ES/FR/IT/PT. Age and research-use confirmation gate on site entry.",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4596,14 +4604,14 @@
     "highlights": [
       "Independently tested purity with published certificates of analysis",
       "Same-day UK dispatch on in-stock orders before 4:30pm (Mon-Fri)",
-      "Free Royal Mail Tracked 24 on orders over £50",
+      "Free Royal Mail Tracked 24 on orders over \u00a350",
       "Research bundles, starter kits and combination blends available"
     ],
     "shipping": [
       "Same-day dispatch on in-stock orders placed before 4:30pm Monday to Friday",
-      "Free Royal Mail Tracked 24 on all UK orders over £50 (applied automatically at checkout)",
+      "Free Royal Mail Tracked 24 on all UK orders over \u00a350 (applied automatically at checkout)",
       "Dispatched via Royal Mail or DPD with tracked delivery",
-      "UK orders only by default — international orders by email quote"
+      "UK orders only by default \u2014 international orders by email quote"
     ],
     "payment": [
       "Card",
@@ -4643,16 +4651,16 @@
       "Single vials and boxes of 10 across a broad peptide catalogue",
       "Public COA library with batch documentation",
       "Same-day dispatch on orders placed before 15:00",
-      "Free UK tracked delivery on orders over £50",
+      "Free UK tracked delivery on orders over \u00a350",
       "10% off first order with code EP10",
-      "Research-use-only — not for human consumption"
+      "Research-use-only \u2014 not for human consumption"
     ],
     "shipping": [
-      "Same-day dispatch on orders placed before 15:00 (Mon–Fri)",
-      "Free UK standard tracked delivery on orders over £50",
-      "UK: estimated 1–8 business days after payment clears",
-      "Europe: 5–8 business days",
-      "International: 5–12 business days",
+      "Same-day dispatch on orders placed before 15:00 (Mon\u2013Fri)",
+      "Free UK standard tracked delivery on orders over \u00a350",
+      "UK: estimated 1\u20138 business days after payment clears",
+      "Europe: 5\u20138 business days",
+      "International: 5\u201312 business days",
       "Tracking supplied; card-link payments take up to 2 working days to clear"
     ],
     "payment": [
@@ -4663,7 +4671,7 @@
     "lastTested": "2026-10-02",
     "labTested": true,
     "email": "info@everythingpeptides.co.uk",
-    "delivery": "Free UK tracked delivery over £50 · same-day dispatch before 15:00 · UK 1–8 business days, Europe 5–8, International 5–12 · tracked shipping",
+    "delivery": "Free UK tracked delivery over \u00a350 \u00b7 same-day dispatch before 15:00 \u00b7 UK 1\u20138 business days, Europe 5\u20138, International 5\u201312 \u00b7 tracked shipping",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4695,15 +4703,15 @@
     "highlights": [
       "UK-registered company (AODAEMON LTD, Companies House No. 17176945)",
       "Certificate status shown on every product page with a public COA library",
-      "Same-day UK dispatch on orders placed before 3pm (Mon–Sat)",
-      "Free Royal Mail Tracked 24 shipping on every order (min £10)",
+      "Same-day UK dispatch on orders placed before 3pm (Mon\u2013Sat)",
+      "Free Royal Mail Tracked 24 shipping on every order (min \u00a310)",
       "Per-product identifiers: CAS, molecular formula, molecular weight, sequence",
-      "Research-use-only — not for human or veterinary use"
+      "Research-use-only \u2014 not for human or veterinary use"
     ],
     "shipping": [
-      "Orders placed before 3pm (Mon–Sat) dispatched same day; after cut-off or Sunday dispatched next working day",
+      "Orders placed before 3pm (Mon\u2013Sat) dispatched same day; after cut-off or Sunday dispatched next working day",
       "Sent by Royal Mail Tracked 24, tracked from dispatch to delivery",
-      "UK shipping free on every order (minimum order value £10)",
+      "UK shipping free on every order (minimum order value \u00a310)",
       "We dispatch to the UK only."
     ],
     "payment": [
@@ -4712,7 +4720,7 @@
     "lastTested": "2026-10-04",
     "labTested": true,
     "email": "info@britishpeptidelabs.com",
-    "delivery": "Free UK shipping on every order (min £10) · Royal Mail Tracked 24 · same-day dispatch before 3pm Mon–Sat · UK-only",
+    "delivery": "Free UK shipping on every order (min \u00a310) \u00b7 Royal Mail Tracked 24 \u00b7 same-day dispatch before 3pm Mon\u2013Sat \u00b7 UK-only",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4747,16 +4755,16 @@
       "99%+ HPLC verified with a batch-matched COA on every order",
       "Public COA library with Janoshik Analytical batch reports",
       "Same-day UK dispatch on orders before 2pm (12pm Saturday)",
-      "Free UK shipping over £75, otherwise £3.99 Royal Mail Tracked Express",
+      "Free UK shipping over \u00a375, otherwise \u00a33.99 Royal Mail Tracked Express",
       "Bulk savings: 5-9 vials save 10%, 10+ vials save 20%",
-      "Research-use-only — not for human or veterinary consumption"
+      "Research-use-only \u2014 not for human or veterinary consumption"
     ],
     "shipping": [
       "Same-day dispatch on orders placed before 2pm Mon-Fri (12pm Saturday)",
-      "Express UK Special Delivery: next business day, £3.99 (FREE on orders over £75)",
+      "Express UK Special Delivery: next business day, \u00a33.99 (FREE on orders over \u00a375)",
       "All orders sent via Royal Mail Tracked with a tracking number emailed at dispatch",
       "No minimum order value",
-      "UK addresses only (EU expansion planned) — no international shipping"
+      "UK addresses only (EU expansion planned) \u2014 no international shipping"
     ],
     "payment": [
       "Card",
@@ -4767,7 +4775,7 @@
     "lastTested": "2026-10-05",
     "labTested": true,
     "email": "support@allmypeptides.com",
-    "delivery": "Free UK shipping over £75 (else £3.99) · Royal Mail Tracked Express · next business day · same-day dispatch before 2pm Mon-Fri / 12pm Sat · UK-only",
+    "delivery": "Free UK shipping over \u00a375 (else \u00a33.99) \u00b7 Royal Mail Tracked Express \u00b7 next business day \u00b7 same-day dispatch before 2pm Mon-Fri / 12pm Sat \u00b7 UK-only",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4822,7 +4830,7 @@
     "lastTested": "2026-10-06",
     "labTested": true,
     "email": "sales@peptideglobal.co.uk",
-    "delivery": "Free tracked UK next-day delivery on every order (no minimum) · same-day dispatch before 2pm GMT · 24-48h delivery · EU 2-4 working days, RoW 3-7 working days at checkout · cold-chain handled",
+    "delivery": "Free tracked UK next-day delivery on every order (no minimum) \u00b7 same-day dispatch before 2pm GMT \u00b7 24-48h delivery \u00b7 EU 2-4 working days, RoW 3-7 working days at checkout \u00b7 cold-chain handled",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4857,7 +4865,7 @@
       "Free Royal Mail Tracked 24 next-day delivery on all orders - no minimum spend",
       "Same-day dispatch on orders placed before 3pm GMT (Mon-Fri)",
       "Trustpilot profile rated 5 out of 5",
-      "Research reward tiers - save up to 15% at £90 / £150 / £250",
+      "Research reward tiers - save up to 15% at \u00a390 / \u00a3150 / \u00a3250",
       "Research-use-only - not for human or veterinary consumption"
     ],
     "shipping": [
@@ -4877,7 +4885,7 @@
     "lastTested": "2026-10-07",
     "labTested": true,
     "email": "support@nilahlabs.co.uk",
-    "delivery": "Free Royal Mail Tracked 24 next-day delivery on all UK orders (no minimum) · same-day dispatch before 3pm GMT Mon-Fri · UK mainland only · no international shipping",
+    "delivery": "Free Royal Mail Tracked 24 next-day delivery on all UK orders (no minimum) \u00b7 same-day dispatch before 3pm GMT Mon-Fri \u00b7 UK mainland only \u00b7 no international shipping",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -4911,14 +4919,14 @@
       "99.7% average measured purity advertised; 99%+ HPLC verified",
       "Independent-testing guarantee - they cover 80% of test cost + 100% shipping and refund the full order regardless of result",
       "Heavy metal screening (ND - Not Detected) reported per batch",
-      "Royal Mail tracked shipping - free UK delivery over £50",
+      "Royal Mail tracked shipping - free UK delivery over \u00a350",
       "Same-day dispatch on orders placed before 2pm UK time",
       "Pay by Bank, wire transfer or cryptocurrency",
       "Research-use-only - not for human or veterinary consumption"
     ],
     "shipping": [
-      "Royal Mail 2nd Class Tracked - UK delivery 2-3 working days, £3.00 (free over £50.00)",
-      "Royal Mail International Tracked - Europe 3-5 working days (£7.00), North America & Rest of World 6-7 working days (£10.00); free over £50.00",
+      "Royal Mail 2nd Class Tracked - UK delivery 2-3 working days, \u00a33.00 (free over \u00a350.00)",
+      "Royal Mail International Tracked - Europe 3-5 working days (\u00a37.00), North America & Rest of World 6-7 working days (\u00a310.00); free over \u00a350.00",
       "Same-day dispatch on orders placed before 2pm UK time on working days",
       "Tracking number emailed on dispatch",
       "Discreet, temperature-appropriate packaging; lyophilised peptides shipped with ice packs in warmer months",
@@ -4932,7 +4940,7 @@
     "lastTested": "2026-10-08",
     "labTested": true,
     "email": "info@kingstonpeptides.com",
-    "delivery": "Royal Mail tracked - UK 2-3 working days £3.00 (free over £50) · Europe 3-5 days £7 · North America/RoW 6-7 days £10 (free over £50) · same-day dispatch before 2pm UK · ships worldwide except AU/NZ/JP",
+    "delivery": "Royal Mail tracked - UK 2-3 working days \u00a33.00 (free over \u00a350) \u00b7 Europe 3-5 days \u00a37 \u00b7 North America/RoW 6-7 days \u00a310 (free over \u00a350) \u00b7 same-day dispatch before 2pm UK \u00b7 ships worldwide except AU/NZ/JP",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5008,14 +5016,14 @@
       "UK-based supplier in Blyth, Northumberland",
       "Batch COAs published in an open COA Library where held",
       "Randomly selected batches sent to independent laboratories",
-      "Cold-stored until dispatch; same-day dispatch on orders by 2pm Mon–Fri",
+      "Cold-stored until dispatch; same-day dispatch on orders by 2pm Mon\u2013Fri",
       "UK delivery via Royal Mail Tracked 24",
-      "Research-use-only — no guidance on human or animal use given"
+      "Research-use-only \u2014 no guidance on human or animal use given"
     ],
     "shipping": [
-      "UK only — Royal Mail Tracked 24",
-      "Tracked 24 is £5, free on orders over £100",
-      "Orders placed by 2pm Mon–Fri are dispatched the same day; later orders next working day",
+      "UK only \u2014 Royal Mail Tracked 24",
+      "Tracked 24 is \u00a35, free on orders over \u00a3100",
+      "Orders placed by 2pm Mon\u2013Fri are dispatched the same day; later orders next working day",
       "Blyth (NE24) local delivery available",
       "Temperature-sensitive products stay cold-stored until dispatch"
     ],
@@ -5026,7 +5034,7 @@
     "lastTested": "2026-10-10",
     "labTested": true,
     "email": "info@novavitality.co.uk",
-    "delivery": "UK Royal Mail Tracked 24 (£5, free over £100) · same-day dispatch by 2pm Mon–Fri · UK only",
+    "delivery": "UK Royal Mail Tracked 24 (\u00a35, free over \u00a3100) \u00b7 same-day dispatch by 2pm Mon\u2013Fri \u00b7 UK only",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5063,7 +5071,7 @@
     "shipping": [
       "Order before 3:30pm (Mon-Fri) for next-day delivery",
       "Royal Mail 2 business days with tracking",
-      "Free shipping on orders over £250",
+      "Free shipping on orders over \u00a3250",
       "Worldwide shipping available on selected products"
     ],
     "payment": [
@@ -5100,16 +5108,16 @@
     "country": "UK",
     "description": "Reta Research is a UK research-peptide supplier (trading as Fesobella LTD, Company No. 17439704) built around batch-level independent verification. Every lot is tested by HPLC for purity and by mass spectrometry for identity before it is listed, and the Certificate of Analysis is published openly on each product page. Stock is stored and dispatched from a UK warehouse via Royal Mail 24, with orders placed before noon sent the same day. All material is supplied strictly for laboratory research use.",
     "highlights": [
-      "Every batch HPLC-tested to ≥99% purity before listing",
+      "Every batch HPLC-tested to \u226599% purity before listing",
       "Certificate of Analysis published on each product page",
       "Mass-spectrometry identity confirmation on every lot",
-      "Royal Mail 24 — same-day dispatch on orders before noon",
+      "Royal Mail 24 \u2014 same-day dispatch on orders before noon",
       "UK warehouse, discreet tracked packaging",
-      "Research-use-only — no dosing or clinical guidance given"
+      "Research-use-only \u2014 no dosing or clinical guidance given"
     ],
     "shipping": [
-      "UK — Royal Mail 24 (next-day UK delivery aim)",
-      "Same-day dispatch on orders placed before 12pm, Mon–Fri",
+      "UK \u2014 Royal Mail 24 (next-day UK delivery aim)",
+      "Same-day dispatch on orders placed before 12pm, Mon\u2013Fri",
       "Tracked shipping with tracking supplied after dispatch",
       "Discreet, plain unbranded packaging",
       "Local pick-up point option available at checkout"
@@ -5121,7 +5129,7 @@
     "lastTested": "2026-10-13",
     "labTested": true,
     "email": "help@retaresearch.co",
-    "delivery": "Royal Mail 24 — next-day UK delivery · same-day dispatch on orders before 12pm · tracked, discreet packaging · UK warehouse",
+    "delivery": "Royal Mail 24 \u2014 next-day UK delivery \u00b7 same-day dispatch on orders before 12pm \u00b7 tracked, discreet packaging \u00b7 UK warehouse",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5156,16 +5164,16 @@
       "Independent HPLC lab reports published for Retatrutide and GHK-Cu (99%)",
       "Stored at -20C from arrival until dispatch; batch numbers recorded",
       "Optional pre-filled pen-vial kits with pen, tips and wipes included",
-      "Free UK delivery on orders of £100 or more",
+      "Free UK delivery on orders of \u00a3100 or more",
       "Next-working-day dispatch aim on orders before 12pm Mon-Fri",
       "Direct support by email, Telegram or WhatsApp with COA requests by batch reference",
       "Research-use-only - no guidance on human or animal use given"
     ],
     "shipping": [
-      "UK - Royal Mail Tracked 48 £3.99, Tracked 24 £6.99 (£4.99 on £100+ orders)",
-      "Free UK delivery on orders of £100 or more",
-      "DHL Express £11.99 available",
-      "Optional chilled packaging £5 per order, added at checkout",
+      "UK - Royal Mail Tracked 48 \u00a33.99, Tracked 24 \u00a36.99 (\u00a34.99 on \u00a3100+ orders)",
+      "Free UK delivery on orders of \u00a3100 or more",
+      "DHL Express \u00a311.99 available",
+      "Optional chilled packaging \u00a35 per order, added at checkout",
       "Orders before 12pm Mon-Fri aimed at next-working-day dispatch (allow 24-48h after payment)",
       "Tracking provided after dispatch"
     ],
@@ -5175,7 +5183,7 @@
     "lastTested": "2026-10-14",
     "labTested": true,
     "email": "orders@northpeptidesuk.com",
-    "delivery": "Royal Mail Tracked 48 £3.99 (free from £100) - Tracked 24 £6.99 - DHL Express £11.99 - UK stocked, dispatch aim next working day on orders before 12pm Mon-Fri - optional chilled packaging £5/order",
+    "delivery": "Royal Mail Tracked 48 \u00a33.99 (free from \u00a3100) - Tracked 24 \u00a36.99 - DHL Express \u00a311.99 - UK stocked, dispatch aim next working day on orders before 12pm Mon-Fri - optional chilled packaging \u00a35/order",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5203,23 +5211,23 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "Optimus Labs is a UK research-compound supplier running a batch-controlled catalogue of 20 peptides and laboratory compounds, with purity stated on every listing (typically >=99% by HPLC). Each batch is assigned a unique reference for traceability and documentation, and the range is tested on a per-batch basis. Vials are supplied lyophilised for laboratory reconstitution, alongside bacteriostatic water as a research consumable. Orders are dispatched from the UK via Royal Mail tracked services, with free shipping on orders over £30 and same-working-day dispatch on orders placed before 2pm Mon-Fri. International orders are handled on request by WhatsApp. All material is supplied strictly for laboratory research use only.",
+    "description": "Optimus Labs is a UK research-compound supplier running a batch-controlled catalogue of 20 peptides and laboratory compounds, with purity stated on every listing (typically >=99% by HPLC). Each batch is assigned a unique reference for traceability and documentation, and the range is tested on a per-batch basis. Vials are supplied lyophilised for laboratory reconstitution, alongside bacteriostatic water as a research consumable. Orders are dispatched from the UK via Royal Mail tracked services, with free shipping on orders over \u00a330 and same-working-day dispatch on orders placed before 2pm Mon-Fri. International orders are handled on request by WhatsApp. All material is supplied strictly for laboratory research use only.",
     "highlights": [
       "20 research peptides and compounds, UK stocked",
-      "Purity stated on every listing — typically >=99% by HPLC",
+      "Purity stated on every listing \u2014 typically >=99% by HPLC",
       "Batch-controlled manufacturing with a unique reference per batch",
-      "Free UK delivery on orders over £30",
+      "Free UK delivery on orders over \u00a330",
       "Same-working-day dispatch on orders before 2pm Mon-Fri",
       "Royal Mail tracked delivery with tracking emailed after dispatch",
       "Bacteriostatic water stocked as a research consumable",
       "Direct support by email; international orders via WhatsApp",
-      "Research-use-only — 18+ declaration required before entry"
+      "Research-use-only \u2014 18+ declaration required before entry"
     ],
     "shipping": [
-      "UK — Royal Mail tracked services only",
-      "Free UK shipping on orders over £30 (48hr tracked, 2-3 working days)",
-      "Royal Mail 48hr tracked: £3.99 (2-3 working days)",
-      "Royal Mail 24hr tracked: £4.99 (1-2 days)",
+      "UK \u2014 Royal Mail tracked services only",
+      "Free UK shipping on orders over \u00a330 (48hr tracked, 2-3 working days)",
+      "Royal Mail 48hr tracked: \u00a33.99 (2-3 working days)",
+      "Royal Mail 24hr tracked: \u00a34.99 (1-2 days)",
       "Orders before 2pm Mon-Fri typically dispatched the same working day",
       "Orders after the cut-off dispatched the next working day",
       "Tracking details emailed on dispatch",
@@ -5232,7 +5240,7 @@
     "lastTested": "2026-10-17",
     "labTested": true,
     "email": "hello@optimuslabs.co.uk",
-    "delivery": "Royal Mail tracked only — free UK shipping over £30 (48hr tracked), 48hr tracked £3.99, 24hr tracked £4.99 — same-working-day dispatch on orders before 2pm Mon-Fri — tracking emailed after dispatch — international on request via WhatsApp",
+    "delivery": "Royal Mail tracked only \u2014 free UK shipping over \u00a330 (48hr tracked), 48hr tracked \u00a33.99, 24hr tracked \u00a34.99 \u2014 same-working-day dispatch on orders before 2pm Mon-Fri \u2014 tracking emailed after dispatch \u2014 international on request via WhatsApp",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5317,26 +5325,26 @@
     "verified": true,
     "founded": 2026,
     "country": "UK",
-    "description": "PeptideHub is a UK research-peptide supplier running a focused catalogue of 18 lyophilised research compounds plus bacteriostatic water, covering metabolic (MOTS-c, NAD+, tesamorelin), recovery and tissue-repair (BPC-157, TB-500, GHK-Cu, KPV), growth-hormone secretagogue (ipamorelin, CJC-1295 DAC), immune (thymosin alpha-1), cognitive (semax, selank, DSIP) and mitochondrial (SS-31) research areas. Products are stated as research-grade, supplied strictly for in-vitro laboratory use only, with batch testing and certificates of analysis available via the site's COA page. Orders are dispatched from London via Royal Mail Tracked 24, free over £120 and normally arriving next working day, with packaging described as unbranded and secure. The site states products are not for human or animal consumption.",
+    "description": "PeptideHub is a UK research-peptide supplier running a focused catalogue of 18 lyophilised research compounds plus bacteriostatic water, covering metabolic (MOTS-c, NAD+, tesamorelin), recovery and tissue-repair (BPC-157, TB-500, GHK-Cu, KPV), growth-hormone secretagogue (ipamorelin, CJC-1295 DAC), immune (thymosin alpha-1), cognitive (semax, selank, DSIP) and mitochondrial (SS-31) research areas. Products are stated as research-grade, supplied strictly for in-vitro laboratory use only, with batch testing and certificates of analysis available via the site's COA page. Orders are dispatched from London via Royal Mail Tracked 24, free over \u00a3120 and normally arriving next working day, with packaging described as unbranded and secure. The site states products are not for human or animal consumption.",
     "highlights": [
       "18 research products listed, UK stocked",
       "Lyophilised vials plus bacteriostatic water",
       "COA page and verified batch testing stated",
-      "Free Royal Mail Tracked 24 delivery over £120",
+      "Free Royal Mail Tracked 24 delivery over \u00a3120",
       "Next-working-day delivery target (up to 3 days allowance)",
       "London-based (71-75 Shelton Street, Covent Garden)",
       "Research-use-only policy - not for human or animal use",
-      "10% off orders over £200",
+      "10% off orders over \u00a3200",
       "Email support at info@peptidehub.co.uk"
     ],
     "shipping": [
       "UK only - all orders shipped via Royal Mail Tracked 24",
-      "Free shipping over £120; orders below £120 shipped Royal Mail Tracked 24 at a charge",
+      "Free shipping over \u00a3120; orders below \u00a3120 shipped Royal Mail Tracked 24 at a charge",
       "Next working day delivery target; allow up to 3 working days for postal delays",
       "Orders dispatched the next working day",
       "Royal Mail tracking information emailed on dispatch",
       "Unbranded, securely packed outer packaging",
-      "10% off orders over £200"
+      "10% off orders over \u00a3200"
     ],
     "payment": [
       "Card (WooCommerce checkout)"
@@ -5344,7 +5352,7 @@
     "lastTested": "2026-10-19",
     "labTested": true,
     "email": "info@peptidehub.co.uk",
-    "delivery": "UK only, Royal Mail Tracked 24, free over £120 (charged below), dispatched next working day, next-day target with up to 3 working days allowance; tracking emailed on dispatch; unbranded packaging; 10% off orders over £200",
+    "delivery": "UK only, Royal Mail Tracked 24, free over \u00a3120 (charged below), dispatched next working day, next-day target with up to 3 working days allowance; tracking emailed on dispatch; unbranded packaging; 10% off orders over \u00a3200",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5371,15 +5379,15 @@
     "rating": 4.5,
     "verified": true,
     "country": "UK",
-    "description": "UK-based research peptide supplier (trading name of Arma Nova Pharma) with 45+ compounds including vials, pre-filled pens and blends. Every batch is HPLC-verified at ≥99% purity with Certificates of Analysis available.",
+    "description": "UK-based research peptide supplier (trading name of Arma Nova Pharma) with 45+ compounds including vials, pre-filled pens and blends. Every batch is HPLC-verified at \u226599% purity with Certificates of Analysis available.",
     "highlights": [
       "COA on every batch",
-      "HPLC-verified ≥99%",
+      "HPLC-verified \u226599%",
       "Pre-filled pens available",
       "UK & EU delivery"
     ],
     "shipping": [
-      "UK tracked (free over £200)",
+      "UK tracked (free over \u00a3200)",
       "EU & international (DPD/Royal Mail)"
     ],
     "payment": [
@@ -5415,7 +5423,7 @@
     "rating": 4.3,
     "verified": true,
     "country": "UK",
-    "description": "London-based UK research peptide supplier with around 50 products — lyophilised vials and pre-filled peptide pens (BPC-157, TB-500, CJC-1295 no DAC, GHK-Cu, NAD+, SS-31 and more). Batches are HPLC and mass-spec verified at 99%+ purity with independent testing, and supplied strictly for in vitro laboratory research.",
+    "description": "London-based UK research peptide supplier with around 50 products \u2014 lyophilised vials and pre-filled peptide pens (BPC-157, TB-500, CJC-1295 no DAC, GHK-Cu, NAD+, SS-31 and more). Batches are HPLC and mass-spec verified at 99%+ purity with independent testing, and supplied strictly for in vitro laboratory research.",
     "highlights": [
       "99%+ purity, HPLC + mass-spec verified",
       "Independent third-party testing",
@@ -5423,8 +5431,8 @@
       "UK delivery via Royal Mail"
     ],
     "shipping": [
-      "UK only — Royal Mail",
-      "Free delivery over £500"
+      "UK only \u2014 Royal Mail",
+      "Free delivery over \u00a3500"
     ],
     "payment": [
       "not stated"
@@ -5457,16 +5465,16 @@
     "rating": 4.3,
     "verified": false,
     "country": "UK",
-    "description": "UK research peptide supplier of HPLC-verified, ≥99% purity lyophilised compounds for in-vitro laboratory work. Catalogue covers metabolic peptides (retatrutide, tirzepatide), recovery blends (Wolverine, KLOW), growth-hormone axis (CJC-1295/Ipamorelin, tesamorelin), mitochondrial (MOTS-c, SS-31), GHK-Cu and reconstitution supplies — each strength priced transparently in GBP across pen, refill and vial formats.",
+    "description": "UK research peptide supplier of HPLC-verified, \u226599% purity lyophilised compounds for in-vitro laboratory work. Catalogue covers metabolic peptides (retatrutide, tirzepatide), recovery blends (Wolverine, KLOW), growth-hormone axis (CJC-1295/Ipamorelin, tesamorelin), mitochondrial (MOTS-c, SS-31), GHK-Cu and reconstitution supplies \u2014 each strength priced transparently in GBP across pen, refill and vial formats.",
     "highlights": [
-      "≥99% purity (HPLC) + mass-spec identity",
+      "\u226599% purity (HPLC) + mass-spec identity",
       "Batch COA available on request",
       "Vial, pen and refill formats priced separately",
       "Email + WhatsApp support"
     ],
     "shipping": [
-      "UK only — mainland UK & Northern Ireland",
-      "Flat £3.80, free over £100",
+      "UK only \u2014 mainland UK & Northern Ireland",
+      "Flat \u00a33.80, free over \u00a3100",
       "Dispatched once payment confirmed"
     ],
     "payment": [
@@ -5541,14 +5549,14 @@
     "country": "UK",
     "description": "UK research peptide supplier (trading name of Dantix Systems Ltd) dispatching same day on orders placed before 3pm. Catalogue spans 70+ lyophilised peptides including bioregulators, GH secretagogues and metabolic research compounds, supplied for laboratory research only.",
     "highlights": [
-      "Same-day dispatch before 3pm (Mon–Fri)",
+      "Same-day dispatch before 3pm (Mon\u2013Fri)",
       "Royal Mail First Class & Special Delivery",
       "UK-only delivery",
       "Research use only"
     ],
     "shipping": [
-      "UK only — Royal Mail First Class £4.95 (1–2 working days)",
-      "Royal Mail Special Delivery by 1pm £9.95 (tracked)"
+      "UK only \u2014 Royal Mail First Class \u00a34.95 (1\u20132 working days)",
+      "Royal Mail Special Delivery by 1pm \u00a39.95 (tracked)"
     ],
     "payment": [
       "Cards",
@@ -5557,7 +5565,7 @@
     "lastTested": "2026-10-24",
     "labTested": false,
     "email": "orders@peptidesnextday.co.uk",
-    "deliveryDetails": "UK addresses only. Royal Mail First Class £4.95 (usually 1–2 working days, not guaranteed) or Royal Mail Special Delivery Guaranteed by 1pm £9.95 (tracked). Free-delivery threshold: not stated. Orders paid before 3pm Mon–Fri dispatched same working day; plain unbranded packaging.",
+    "deliveryDetails": "UK addresses only. Royal Mail First Class \u00a34.95 (usually 1\u20132 working days, not guaranteed) or Royal Mail Special Delivery Guaranteed by 1pm \u00a39.95 (tracked). Free-delivery threshold: not stated. Orders paid before 3pm Mon\u2013Fri dispatched same working day; plain unbranded packaging.",
     "_autoChecks": {
       "live": true,
       "coa": true,
@@ -5584,7 +5592,7 @@
     "description": "UK research peptide supplier holding stock in the UK and dispatching same day on orders placed before 9am. Compounds are supplied as lyophilised vials with research-use-only labelling; vials ship via Royal Mail Tracked 24 and pre-filled pens via a separate standard-delivery courier.",
     "verified": true,
     "verifiedDate": "2026-10-26",
-    "delivery": "UK only · Royal Mail Tracked 24 on vials (same-day dispatch before 9am Mon–Sat) · pens ship free standard 3–5 working days · guaranteed next-day upgrade +£10",
+    "delivery": "UK only \u00b7 Royal Mail Tracked 24 on vials (same-day dispatch before 9am Mon\u2013Sat) \u00b7 pens ship free standard 3\u20135 working days \u00b7 guaranteed next-day upgrade +\u00a310",
     "email": "info@novabiolabs.co.uk",
     "rating": 4.5,
     "reviews": 0,
@@ -5593,7 +5601,7 @@
       "Royal Mail Tracked 24",
       "Same-day dispatch before 9am",
       "Free standard delivery on pens",
-      "Next-day upgrade +£10"
+      "Next-day upgrade +\u00a310"
     ],
     "payment": [
       "Card"
@@ -5623,10 +5631,10 @@
     "name": "HiPeptides",
     "slug": "hipeptides",
     "website": "https://hipeptides.co.uk",
-    "description": "UK research peptide supplier holding its own stock in a −20°C controlled facility and dispatching same day before 12:00. Compounds are supplied as lyophilised vials with batch-specific third-party COAs (Janoshik and independent labs), plus a range of nasal sprays and multi-compound research kits. Free tracked delivery on every UK order.",
+    "description": "UK research peptide supplier holding its own stock in a \u221220\u00b0C controlled facility and dispatching same day before 12:00. Compounds are supplied as lyophilised vials with batch-specific third-party COAs (Janoshik and independent labs), plus a range of nasal sprays and multi-compound research kits. Free tracked delivery on every UK order.",
     "verified": true,
     "verifiedDate": "2026-10-26",
-    "delivery": "Free Royal Mail Tracked on every UK order, no minimum spend · same-day dispatch before 12:00 · next working day UK · international 3–10 business days",
+    "delivery": "Free Royal Mail Tracked on every UK order, no minimum spend \u00b7 same-day dispatch before 12:00 \u00b7 next working day UK \u00b7 international 3\u201310 business days",
     "email": "support@hipeptides.co.uk",
     "rating": 4.5,
     "reviews": 0,
@@ -5669,23 +5677,23 @@
     "verified": false,
     "founded": null,
     "country": "UK",
-    "description": "UK research peptide supplier and the trading name of Total Peptides Limited (Companies House no. 17454125). Peptides are supplied strictly for laboratory and in-vitro research use only — never for human or veterinary consumption — and every order requires a research-use confirmation at checkout. Product pages carry per-compound purity and storage detail, and batch summary cards are published on the Lab Reports page. Orders placed before 2pm Monday–Friday are dispatched the same working day from a UK dispatch point via Royal Mail Tracked, usually arriving in 1–3 working days, with a free re-ship guarantee if a parcel does not arrive. Payment is by bank via Open Banking, approved inside your own banking app.",
+    "description": "UK research peptide supplier and the trading name of Total Peptides Limited (Companies House no. 17454125). Peptides are supplied strictly for laboratory and in-vitro research use only \u2014 never for human or veterinary consumption \u2014 and every order requires a research-use confirmation at checkout. Product pages carry per-compound purity and storage detail, and batch summary cards are published on the Lab Reports page. Orders placed before 2pm Monday\u2013Friday are dispatched the same working day from a UK dispatch point via Royal Mail Tracked, usually arriving in 1\u20133 working days, with a free re-ship guarantee if a parcel does not arrive. Payment is by bank via Open Banking, approved inside your own banking app.",
     "highlights": [
-      "UK company — Total Peptides Limited, Companies House no. 17454125",
-      "Strictly in-vitro laboratory research use only — research-use confirmation at checkout",
+      "UK company \u2014 Total Peptides Limited, Companies House no. 17454125",
+      "Strictly in-vitro laboratory research use only \u2014 research-use confirmation at checkout",
       "Royal Mail Tracked on every order",
-      "Same-day dispatch on orders before 2pm Mon–Fri",
-      "Free UK delivery over £50 (£4.99 flat below that)",
+      "Same-day dispatch on orders before 2pm Mon\u2013Fri",
+      "Free UK delivery over \u00a350 (\u00a34.99 flat below that)",
       "Free re-ship guarantee if a tracked order does not arrive",
       "Batch summary cards published on the Lab Reports page",
-      "Pay by bank via Open Banking — approved in your own banking app"
+      "Pay by bank via Open Banking \u2014 approved in your own banking app"
     ],
     "shipping": [
-      "Same-day dispatch on orders placed before 2pm Mon–Fri",
+      "Same-day dispatch on orders placed before 2pm Mon\u2013Fri",
       "Royal Mail Tracked on every order",
-      "£4.99 flat rate, free UK delivery over £50",
-      "Usually delivered within 1–3 working days",
-      "UK addresses only — no international shipping",
+      "\u00a34.99 flat rate, free UK delivery over \u00a350",
+      "Usually delivered within 1\u20133 working days",
+      "UK addresses only \u2014 no international shipping",
       "Free re-ship if tracking shows no movement 3 working days past expected delivery"
     ],
     "payment": [
@@ -5721,22 +5729,22 @@
     "verified": false,
     "founded": null,
     "country": "UK",
-    "description": "UK research peptide supplier offering a catalogue of research-grade compounds sold strictly for laboratory research use only — not for human or veterinary consumption, and supplied to qualified professionals only. Every product is backed by independent third-party testing, with Certificates of Analysis available on product pages or on request. Orders are dispatched from the UK via Royal Mail Tracked 24 with tracking on every order, usually arriving within 1–3 working days, and free UK delivery applies over £60. Payment is by credit or debit card, Apple Pay, Google Pay or Klarna.",
+    "description": "UK research peptide supplier offering a catalogue of research-grade compounds sold strictly for laboratory research use only \u2014 not for human or veterinary consumption, and supplied to qualified professionals only. Every product is backed by independent third-party testing, with Certificates of Analysis available on product pages or on request. Orders are dispatched from the UK via Royal Mail Tracked 24 with tracking on every order, usually arriving within 1\u20133 working days, and free UK delivery applies over \u00a360. Payment is by credit or debit card, Apple Pay, Google Pay or Klarna.",
     "highlights": [
       "Independently third-party tested for quality and purity",
       "Certificates of Analysis on product pages or on request",
-      "For research use only — not for human or veterinary consumption",
+      "For research use only \u2014 not for human or veterinary consumption",
       "Royal Mail Tracked 24 with tracking on every order",
       "Same-day dispatch where stock allows",
-      "Free UK delivery over £60",
-      "UK delivery usually within 1–3 working days",
+      "Free UK delivery over \u00a360",
+      "UK delivery usually within 1\u20133 working days",
       "Cards, Apple Pay, Google Pay and Klarna accepted"
     ],
     "shipping": [
-      "Royal Mail Tracked 24 — tracking provided on all dispatched orders",
+      "Royal Mail Tracked 24 \u2014 tracking provided on all dispatched orders",
       "Same-day dispatch where stock allows",
-      "Free UK delivery on orders over £60",
-      "UK delivery usually within 1–3 working days",
+      "Free UK delivery on orders over \u00a360",
+      "UK delivery usually within 1\u20133 working days",
       "International shipping available on request"
     ],
     "payment": [
@@ -5775,24 +5783,24 @@
     "verified": false,
     "founded": null,
     "country": "UK",
-    "description": "UK research peptide supplier selling research-grade compounds strictly for laboratory and research use only — not for human or veterinary consumption, and supplied to qualified professionals only. Products are independently third-party tested for quality and purity, with Certificates of Analysis available on product pages or on request. Orders are processed within 1–2 business days and shipped UK-wide by Royal Mail Tracked 24 with tracking on every order, in discreet tamper-evident packaging with temperature-conscious handling where required. Payment is by credit or debit card, Apple Pay, Google Pay or Klarna.",
+    "description": "UK research peptide supplier selling research-grade compounds strictly for laboratory and research use only \u2014 not for human or veterinary consumption, and supplied to qualified professionals only. Products are independently third-party tested for quality and purity, with Certificates of Analysis available on product pages or on request. Orders are processed within 1\u20132 business days and shipped UK-wide by Royal Mail Tracked 24 with tracking on every order, in discreet tamper-evident packaging with temperature-conscious handling where required. Payment is by credit or debit card, Apple Pay, Google Pay or Klarna.",
     "highlights": [
       "Independently third-party tested for quality and purity",
       "Certificates of Analysis on product pages or on request",
-      "For research use only — not for human or veterinary consumption",
+      "For research use only \u2014 not for human or veterinary consumption",
       "Royal Mail Tracked 24 with tracking on every order",
-      "Orders processed within 1–2 business days",
+      "Orders processed within 1\u20132 business days",
       "Discreet, tamper-evident packaging",
       "Temperature-conscious shipping where required",
       "Cards, Apple Pay, Google Pay and Klarna accepted"
     ],
     "shipping": [
-      "Royal Mail Tracked 24 — tracking provided on all dispatched orders",
-      "Orders processed within 1–2 business days after payment confirmation",
+      "Royal Mail Tracked 24 \u2014 tracking provided on all dispatched orders",
+      "Orders processed within 1\u20132 business days after payment confirmation",
       "Weekend and public-holiday orders processed the next working day",
       "Same-day dispatch where stock allows",
       "Discreet, tamper-evident packaging; temperature-conscious shipping where required",
-      "No PO Boxes — certain regions restricted on legal/regulatory grounds",
+      "No PO Boxes \u2014 certain regions restricted on legal/regulatory grounds",
       "International shipping quoted on request"
     ],
     "payment": [
@@ -5830,7 +5838,7 @@
     "rating": 3,
     "verified": false,
     "country": "UK",
-    "description": "UK peptide information and weight-loss support site. Publishes educational content on peptide terminology and everyday habits. No online catalogue, no published prices and no checkout — enquiries are handled over WhatsApp.",
+    "description": "UK peptide information and weight-loss support site. Publishes educational content on peptide terminology and everyday habits. No online catalogue, no published prices and no checkout \u2014 enquiries are handled over WhatsApp.",
     "highlights": [
       "Educational content only",
       "No online catalogue",
@@ -5914,7 +5922,7 @@
     "description": "UK-based research peptide and capsule supplier with domestic fulfilment from UK stock. Catalogue is deliberately small (17 products) and every listing states a labelled strength plus a stated dispatch window; published sample reports are available where a batch has one on file, with the sample limits shown rather than summarised away. Standard vials are 10mg, with a capsule line covering SLU-PP-332 from 250mcg up to 20mg.",
     "highlights": [
       "UK-based domestic fulfilment",
-      "Free UK tracked shipping over £35",
+      "Free UK tracked shipping over \u00a335",
       "Published sample reports where available",
       "17 products: peptides and capsules",
       "Under 24h dispatch window"
@@ -5958,11 +5966,11 @@
       "UK stock, tracked Royal Mail dispatch",
       "Batch-identified, third-party COA per batch",
       "95 products across multiple strengths",
-      "Next working day delivery £10, free over £200",
+      "Next working day delivery \u00a310, free over \u00a3200",
       "Card and cryptocurrency accepted"
     ],
     "shipping": [
-      "UK (next working day £10, free over £200; international wholesale only)"
+      "UK (next working day \u00a310, free over \u00a3200; international wholesale only)"
     ],
     "payment": [
       "Card",
@@ -6041,16 +6049,16 @@
     "rating": null,
     "verified": false,
     "country": "UK",
-    "description": "UK research peptide supplier with a catalogue built around GLP-1 metabolic compounds supplied in pen format. Free Tracked 24 delivery applies to all pens, with other orders free over £50. Batch certificates of analysis are published, and the site carries a research-use-only disclaimer throughout. Bank transfer is offered at checkout.",
+    "description": "UK research peptide supplier with a catalogue built around GLP-1 metabolic compounds supplied in pen format. Free Tracked 24 delivery applies to all pens, with other orders free over \u00a350. Batch certificates of analysis are published, and the site carries a research-use-only disclaimer throughout. Bank transfer is offered at checkout.",
     "highlights": [
       "Pen-format GLP-1 focus",
       "Free Tracked 24 on all pens",
-      "Free delivery over £50 on other orders",
+      "Free delivery over \u00a350 on other orders",
       "Batch COA published",
       "Research-use-only disclaimer"
     ],
     "shipping": [
-      "UK (Tracked 24; free on pens, free over £50 otherwise)"
+      "UK (Tracked 24; free on pens, free over \u00a350 otherwise)"
     ],
     "payment": [
       "Card",
@@ -6130,16 +6138,16 @@
     "rating": null,
     "verified": false,
     "country": "UK",
-    "description": "Research peptide supplier with an HPLC-tested catalogue and free delivery on orders over £50. Analytical documentation is published against batches, and the site carries a research-use-only statement on product pages. Dispatch is tracked.",
+    "description": "Research peptide supplier with an HPLC-tested catalogue and free delivery on orders over \u00a350. Analytical documentation is published against batches, and the site carries a research-use-only statement on product pages. Dispatch is tracked.",
     "highlights": [
       "HPLC-tested compounds",
-      "Free delivery over £50",
+      "Free delivery over \u00a350",
       "Batch analytical documentation",
       "Tracked dispatch",
       "Research-use-only statement"
     ],
     "shipping": [
-      "UK (tracked; free over £50)"
+      "UK (tracked; free over \u00a350)"
     ],
     "payment": [
       "Card"
@@ -6262,16 +6270,16 @@
     "rating": null,
     "verified": false,
     "country": "UK",
-    "description": "UK research peptide supplier offering Royal Mail Tracked 24 delivery at £3 across the UK. Batch certificates of analysis are published, and payments are confirmed by bank transfer as well as card. A research-use-only statement appears throughout the product catalogue.",
+    "description": "UK research peptide supplier offering Royal Mail Tracked 24 delivery at \u00a33 across the UK. Batch certificates of analysis are published, and payments are confirmed by bank transfer as well as card. A research-use-only statement appears throughout the product catalogue.",
     "highlights": [
-      "Royal Mail Tracked 24 at £3",
+      "Royal Mail Tracked 24 at \u00a33",
       "Batch COA published",
       "Bank transfer and card accepted",
       "Research-use-only statement",
       "UK domestic dispatch"
     ],
     "shipping": [
-      "UK (Royal Mail Tracked 24, £3)"
+      "UK (Royal Mail Tracked 24, \u00a33)"
     ],
     "payment": [
       "Card",
@@ -6307,16 +6315,16 @@
     "rating": null,
     "verified": false,
     "country": "UK",
-    "description": "UK research peptide supplier with free UK delivery from £49 and tracked, insured shipping on every order. Product listings are supported by batch certificates of analysis and a research-use-only statement, and the site runs a referral programme for returning customers.",
+    "description": "UK research peptide supplier with free UK delivery from \u00a349 and tracked, insured shipping on every order. Product listings are supported by batch certificates of analysis and a research-use-only statement, and the site runs a referral programme for returning customers.",
     "highlights": [
-      "Free UK delivery from £49",
+      "Free UK delivery from \u00a349",
       "Tracked and insured shipping",
       "Batch COA published",
       "Research-use-only statement",
       "Referral programme"
     ],
     "shipping": [
-      "UK (tracked and insured; free from £49)"
+      "UK (tracked and insured; free from \u00a349)"
     ],
     "payment": [
       "Card"
@@ -6569,27 +6577,27 @@
       "Tracked delivery to 30 European countries, UK included",
       "UK delivery 3-5 working days, import VAT paid by the seller",
       "Card (Visa, Mastercard, Amex, Apple Pay) and SEPA payment",
-      "Research-use-only — in vitro laboratory research only"
+      "Research-use-only \u2014 in vitro laboratory research only"
     ],
     "shipping": [
       "Dispatched from Berlin, Germany",
       "Orders before 14:00 CET on a working day leave the same day",
       "Orders after 14:00 CET or at weekends leave the next working day",
       "Tracked delivery 2-4 working days across the EU",
-      "United Kingdom — 3-5 working days, import VAT paid by the seller",
-      "Standard tracked €9 equivalent, free over €150",
-      "DHL Express 1-2 working days at €89, same 14:00 CET cut-off",
+      "United Kingdom \u2014 3-5 working days, import VAT paid by the seller",
+      "Standard tracked \u20ac9 equivalent, free over \u20ac150",
+      "DHL Express 1-2 working days at \u20ac89, same 14:00 CET cut-off",
       "Neutral outer packaging with no product name on the box",
       "Tracking emailed when the parcel is posted, with a photo of the parcel"
     ],
     "payment": [
-      "Card — Visa, Mastercard, Amex",
+      "Card \u2014 Visa, Mastercard, Amex",
       "Apple Pay",
       "SEPA"
     ],
     "labTested": true,
     "email": "info@auraviaresearch.com",
-    "delivery": "Dispatched from Berlin — same-day on orders before 14:00 CET — tracked delivery 2-4 working days across the EU, UK 3-5 working days (import VAT paid by seller) — free over €150 — DHL Express 1-2 days €89",
+    "delivery": "Dispatched from Berlin \u2014 same-day on orders before 14:00 CET \u2014 tracked delivery 2-4 working days across the EU, UK 3-5 working days (import VAT paid by seller) \u2014 free over \u20ac150 \u2014 DHL Express 1-2 days \u20ac89",
     "logo": "/images/vendors/auravia-research.png",
     "_autoChecks": {
       "live": true,
@@ -6651,7 +6659,25 @@
     "payment": [],
     "labTested": null,
     "founded": null,
-    "email": "support@vanerabiolabs.com"
+    "email": "support@vanerabiolabs.com",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": false,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracking",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-29T00:00:00.000Z",
+      "checkedVia": "browser"
+    }
   },
   {
     "id": "ryse-peptides",
@@ -6669,6 +6695,24 @@
     "payment": [],
     "labTested": null,
     "founded": null,
-    "email": "info@rysepeptides.com"
+    "email": "info@rysepeptides.com",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": false,
+      "evidence": {
+        "coa": "coa",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "ups",
+        "contact": "contact"
+      },
+      "checkedAt": "2026-12-29T00:00:00.000Z",
+      "checkedVia": "browser"
+    }
   }
 ]

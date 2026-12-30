@@ -1,30 +1,29 @@
 {
-  "auravia-research": {
-    "slug": "auravia-research",
-    "website": "https://www.auraviaresearch.com",
-    "checkedAt": "2026-12-23T18:03:57.109Z",
-    "live": true,
+  "raccoon-peptides": {
+    "slug": "raccoon-peptides",
+    "website": "https://www.raccoonpeptides.com",
+    "checkedAt": "2026-12-30T10:36:19.955Z",
+    "live": false,
     "home": {
-      "status": 200,
-      "coa": "coa",
-      "ruo": "research use only",
+      "status": 403,
+      "coa": null,
+      "ruo": null,
       "review": null,
-      "shipping": "tracked",
-      "contact": "contact",
-      "title": "auravia research — research peptides &amp; pens, made in berlin"
+      "shipping": null,
+      "contact": null,
+      "title": "just a moment..."
     },
     "product": {
-      "fetched": true,
-      "coa": "hplc",
-      "ruo": "research use only",
-      "status": 200
+      "fetched": false,
+      "coa": null,
+      "ruo": null
     },
     "secondary": {
-      "probed": 6,
-      "contact": "contact",
-      "ruo": "research use only",
-      "shipping": "tracked",
-      "coa": "certificate of analys",
+      "probed": 7,
+      "contact": null,
+      "ruo": null,
+      "shipping": null,
+      "coa": null,
       "review": null
     }
   }

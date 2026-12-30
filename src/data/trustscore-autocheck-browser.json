@@ -1,0 +1,372 @@
+{
+ "sterling-peptides": {
+  "slug": "sterling-peptides",
+  "website": "https://sterlingpeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sterlingpeptides.co.uk/\nCall log:\n  - navigating to \"https://sterlingpeptides.co.uk/\", waiting until \"domcontentloaded\"\n"
+ },
+ "express-peptides": {
+  "slug": "express-peptides",
+  "website": "https://www.expresspeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://www.expresspeptides.co.uk/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://www.expresspeptides.co.uk/\", "
+ },
+ "raccoon-peptides": {
+  "slug": "raccoon-peptides",
+  "website": "https://www.raccoonpeptides.com",
+  "live": true,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": "Just a moment..."
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": "contact",
+   "reviews": null,
+   "pages": 4
+  }
+ },
+ "peptides-lab-uk": {
+  "slug": "peptides-lab-uk",
+  "website": "https://peptideslabuk.com",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://peptideslabuk.com/\nCall log:\n  - navigating to \"https://peptideslabuk.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "brit-peptides": {
+  "slug": "brit-peptides",
+  "website": "https://britpeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://britpeptides.co.uk/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://britpeptides.co.uk/\", waiting until "
+ },
+ "chroma-peptides": {
+  "slug": "chroma-peptides",
+  "website": "https://chromapeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://chromapeptides.co.uk/\nCall log:\n  - navigating to \"https://chromapeptides.co.uk/\", waiting until \"domcontentloaded\"\n"
+ },
+ "raw-peptides": {
+  "slug": "raw-peptides",
+  "website": "https://rawpeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://rawpeptides.co.uk/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://rawpeptides.co.uk/\", waiting until \"d"
+ },
+ "chilton-labs": {
+  "slug": "chilton-labs",
+  "website": "https://chiltonlabs.co.uk",
+  "live": true,
+  "home": {
+   "coa": "hplc",
+   "ruo": "research use only",
+   "reviews": "google reviews",
+   "shipping": "tracking",
+   "contact": "contact",
+   "title": "Chilton Labs | Official UK Website | Lab Tested Research Peptides"
+  },
+  "secondary": {
+   "coa": "hplc",
+   "ruo": "research use only",
+   "shipping": "tracking",
+   "contact": "contact",
+   "reviews": null,
+   "pages": 4
+  }
+ },
+ "bio-pulse-peptides": {
+  "slug": "bio-pulse-peptides",
+  "website": "https://biopulsepeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://biopulsepeptides.co.uk/\nCall log:\n  - navigating to \"https://biopulsepeptides.co.uk/\", waiting until \"domcontentloaded\"\n"
+ },
+ "reta-uk": {
+  "slug": "reta-uk",
+  "website": "https://reta-uk.com",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://reta-uk.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://reta-uk.com/\", waiting until \"domcontentloa"
+ },
+ "peptide-lab-uk": {
+  "slug": "peptide-lab-uk",
+  "website": "https://peptidelabuk.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://peptidelabuk.co.uk/\" is interrupted by another navigation to \"https://reta-uk.com/\"\nCall log:\n  - navigating to \"https://peptidelabuk.co.uk/\", waiting until \"domconte"
+ },
+ "grey-matter-peptides": {
+  "slug": "grey-matter-peptides",
+  "website": "https://greymatterpeptides.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://greymatterpeptides.co.uk/\nCall log:\n  - navigating to \"https://greymatterpeptides.co.uk/\", waiting until \"domcontentloaded\"\n"
+ },
+ "aegis-peptides": {
+  "slug": "aegis-peptides",
+  "website": "https://aegispeptidesuk.co.uk",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://aegispeptidesuk.co.uk/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://aegispeptidesuk.co.uk/\", waiting "
+ },
+ "global-bio-research": {
+  "slug": "global-bio-research",
+  "website": "https://globalbioresearch.co",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://globalbioresearch.co/\nCall log:\n  - navigating to \"https://globalbioresearch.co/\", waiting until \"domcontentloaded\"\n"
+ },
+ "omega-peptides-australia": {
+  "slug": "omega-peptides-australia",
+  "website": "https://omegapeptidesaustralia.com",
+  "live": false,
+  "home": {
+   "coa": null,
+   "ruo": null,
+   "reviews": null,
+   "shipping": null,
+   "contact": null,
+   "title": null
+  },
+  "secondary": {
+   "coa": null,
+   "ruo": null,
+   "shipping": null,
+   "contact": null,
+   "reviews": null,
+   "pages": 0
+  },
+  "error": "Page.goto: Navigation to \"https://omegapeptidesaustralia.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://omegapeptidesaustralia.com/\""
+ },
+ "vanera-biolabs": {
+  "slug": "vanera-biolabs",
+  "website": "https://vanerabiolabs.com",
+  "live": true,
+  "home": {
+   "coa": "certificate of analys",
+   "ruo": "research use only",
+   "reviews": null,
+   "shipping": "tracking",
+   "contact": "contact",
+   "title": "Vanera Biolabs | Precision Laboratory Supply"
+  },
+  "secondary": {
+   "coa": "coa",
+   "ruo": "research use only",
+   "shipping": "tracking",
+   "contact": "contact",
+   "reviews": null,
+   "pages": 4
+  }
+ },
+ "ryse-peptides": {
+  "slug": "ryse-peptides",
+  "website": "https://rysepeptides.com",
+  "live": true,
+  "home": {
+   "coa": "coa",
+   "ruo": "research use only",
+   "reviews": null,
+   "shipping": "ups",
+   "contact": "contact",
+   "title": "Research Peptides & Compounds for Laboratory Use | Ryse Peptides"
+  },
+  "secondary": {
+   "coa": "coa",
+   "ruo": "research use only",
+   "shipping": "tracking",
+   "contact": "contact",
+   "reviews": null,
+   "pages": 4
+  }
+ }
+}
