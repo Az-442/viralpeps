@@ -317,12 +317,21 @@ import {
   sortByTrust as folliSortByTrust,
 } from "@/data/follistatin-344-silo";
 import { spokes as folliSpokes, getSpoke as getFolliSpoke } from "@/data/follistatin-344-spokes";
+import {
+  getKlowRows,
+  getKlowStats,
+  KLOW_SPOKES,
+  sortByPrice as klowSortByPrice,
+  sortByPricePerMg as klowSortByPricePerMg,
+  sortByTrust as klowSortByTrust,
+} from "@/data/klow-silo";
+import { spokes as klowSpokes, getSpoke as getKlowSpoke } from "@/data/klow-spokes";
 
 export const dynamic = "force-static";
 export const dynamicParams = true;
 export const revalidate = 86400;
 
-type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "ghrp-6" | "hexarelin" | "dsip" | "aicar" | "follistatin-344";
+type CompoundKey = "retatrutide" | "tirzepatide" | "semaglutide" | "semax" | "selank" | "ipamorelin" | "mots-c" | "bpc-157" | "ghk-cu" | "tb-500" | "igf-1-lr3" | "tesamorelin" | "nad-plus" | "bacteriostatic-water" | "ss-31" | "sermorelin" | "aod-9604" | "pt-141-bremelanotide" | "mazdutide" | "survodutide" | "hcg" | "cjc-1295" | "oxytocin-nasal-spray" | "cjc-1295-ipamorelin-blend" | "hmg" | "melanotan-ii" | "glow" | "fragment-176-191" | "thymosin-alpha-1" | "ghrp-2" | "ghrp-6" | "hexarelin" | "dsip" | "aicar" | "follistatin-344" | "klow";
 
 const COMPOUND_NAMES: Record<CompoundKey, string> = {
   retatrutide: "Retatrutide",
@@ -360,6 +369,7 @@ const COMPOUND_NAMES: Record<CompoundKey, string> = {
   glow: "GLOW",
   "fragment-176-191": "Fragment 176-191",
   "thymosin-alpha-1": "Thymosin Alpha-1",
+  klow: "KLOW",
 };
 
 /** Resolve which compound a spoke slug belongs to. */
@@ -434,6 +444,8 @@ function resolveSpoke(slug: string) {
   if (aicar) return { spoke: aicar, compound: "aicar" as const };
   const folli = getFolliSpoke(slug);
   if (folli) return { spoke: folli, compound: "follistatin-344" as const };
+  const klow = getKlowSpoke(slug);
+  if (klow) return { spoke: klow, compound: "klow" as const };
   return null;
 }
 
@@ -474,6 +486,7 @@ export async function generateStaticParams() {
     ...dsipSpokes.map((s) => ({ slug: s.slug })),
     ...aicarSpokes.map((s) => ({ slug: s.slug })),
     ...folliSpokes.map((s) => ({ slug: s.slug })),
+    ...klowSpokes.map((s) => ({ slug: s.slug })),
   ];
 }
 
@@ -999,6 +1012,20 @@ function tableData(compound: CompoundKey, spoke: Spoke) {
     const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
     return { rows, bestKey };
   }
+  if (compound === "klow") {
+    const all = getKlowRows();
+    let sorted = klowSortByPrice(all);
+    let bestKey: string | null = sorted[0]?.key ?? null;
+    if (spoke.tableMode === "perMg" || spoke.tableMode === "full") {
+      sorted = klowSortByPricePerMg(all);
+      bestKey = sorted[0]?.key ?? null;
+    } else if (spoke.tableMode === "trust") {
+      sorted = klowSortByTrust(all);
+      bestKey = null;
+    }
+    const rows = spoke.rowLimit > 0 ? sorted.slice(0, spoke.rowLimit) : sorted;
+    return { rows, bestKey };
+  }
   if (compound === "hexarelin") {
     const all = getHexRows();
     let sorted = hexSortByPrice(all);
@@ -1101,6 +1128,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? getDsipStats()
                                     : compound === "aicar"
                                       ? getAicarStats()
+                                    : compound === "klow"
+                                      ? getKlowStats()
                                     : getTrizStats();
   const { rows, bestKey } = tableData(compound, spoke);
 
@@ -1146,6 +1175,7 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
         case "hexarelin": return getHexRows();
         case "dsip": return getDsipRows();
         case "aicar": return getAicarRows();
+        case "klow": return getKlowRows();
         default: return rows;
       }
     })();
@@ -1248,6 +1278,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
                                       ? AICAR_SPOKES
                                     : compound === "follistatin-344"
                                       ? FOLLI_SPOKES
+                                    : compound === "klow"
+                                      ? KLOW_SPOKES
                                     : TIRZ_SPOKES;
   const siblings: SiloSpoke[] = spokeManifest.filter((s) => s.slug !== slug) as unknown as SiloSpoke[];
 

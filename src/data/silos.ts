@@ -60,6 +60,7 @@ import { DSIP_SPOKES, getDsipStats } from "@/data/dsip-silo";
 import { HEX_SPOKES, getHexStats, type HexStats } from "@/data/hexarelin-silo";
 import { AICAR_SPOKES, getAicarStats } from "@/data/aicar-silo";
 import { FOLLI_SPOKES, getFolliStats } from "@/data/follistatin-344-silo";
+import { KLOW_SPOKES, getKlowStats, type KlowStats } from "@/data/klow-silo";
 import {
   FRAG_SPOKES,
   getFragStats,
@@ -387,6 +388,14 @@ export const SILOS: Silo[] = [
     spokes: FOLLI_SPOKES as unknown as SiloSpoke[],
     getStats: () => getFolliStats() as unknown as SiloStats,
   },
+  {
+    compoundSlug: "klow",
+    name: "KLOW",
+    blurb:
+      "KLOW four-peptide blend (GHK-Cu + BPC-157 + TB-500 + KPV) buying guides — verified UK suppliers, lowest price per mg of total blend mass, full comparison, ratio and COA checks and TrustScore rankings.",
+    spokes: KLOW_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getKlowStats() as unknown as SiloStats,
+  },
 ];
 
 /** Every spoke slug across every silo — for generateStaticParams + sitemap. */
@@ -415,3 +424,4 @@ export type { HmgStats };
 export type { Mt2Stats };
 export type { GlowStats };
 export type { FragStats };
+export type { KlowStats };
