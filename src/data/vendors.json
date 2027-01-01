@@ -6736,5 +6736,45 @@
     "labTested": null,
     "founded": null,
     "email": "enquiries@nobelpeplab.com"
+  },
+  {
+    "id": "order-peptides-uk",
+    "name": "Order Peptides UK",
+    "slug": "order-peptides-uk",
+    "website": "https://www.orderpeptidesuk.co.uk/",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "A seller here in the UK. Would be interested to list my business on your site.",
+    "highlights": [
+      "GH Releasing",
+      "Cognitive",
+      "GHRPs",
+      "GLP-1 Agonists",
+      "Growth Factors"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "franktobin@me.com"
+  },
+  {
+    "id": "siana-peptides",
+    "name": "SiAna Peptides",
+    "slug": "siana-peptides",
+    "website": "https://sianapeptides.com",
+    "rating": null,
+    "verified": false,
+    "country": "Other",
+    "description": "SiAna Peptides supplies research peptides for laboratory and in-vitro research use only. Not for human or veterinary use.",
+    "highlights": [
+      "Other"
+    ],
+    "shipping": [],
+    "payment": [],
+    "labTested": null,
+    "founded": null,
+    "email": "simonturton.ro@gmail.com"
   }
 ]
