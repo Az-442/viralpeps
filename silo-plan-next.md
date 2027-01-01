@@ -2145,3 +2145,24 @@ rotation). Sitemap auto-includes via the registry (verified live: all 6 spokes p
 - Queue note: `cjc-1295-ipamorelin` SKIPPED — the already-registered `cjc-1295-ipamorelin-blend` silo owns the identical 6 keyword slugs and is live 200. `hmg-75iu` SKIPPED — `hmg` silo already registered.
 - Demand: `ghrp 6` (un-hyphenated) head returns UK suggestions; `ghrp 6 buy uk`, `ghrp 6 uk peptides` confirmed. `where to buy ghrp-6 uk` returns `buy ghrp 6 uk` — kept as-is.
 - **Next in queue: `gonadorelin`** (Tier 2 — next unregistered).
+
+## ✅ DONE — KLOW SILO (commit `42e19cbbe`, 31 Dec 2026)
+
+- Queue item: `klow` (Tier 2, first unregistered — glow / cjc-1295-ipamorelin / hmg already had silos).
+- Slug: `klow` — 73 sources / 69 vendors in compounds.json; `options[]` expanded per pack; `sanitisePackLabel()` drops the HiPeptides image-URL `dosage`; `vendorSlugFor()` reads real slugs from vendors.json.
+- Spokes (6): `where-to-buy-klow-uk`, `cheapest-klow-uk`, `klow-price-comparison-uk`, `buy-klow-online-uk`, `klow-supplier-uk`, `best-klow-peptide`.
+- Words: 1,488 / 1,261 / 1,298 / 1,244 / 1,275 / 1,262. Titles 45–52c. Descs 155–157c.
+- Wired: silos.ts registry + compound-guides/[slug] (CompoundKey, COMPOUND_NAMES, resolveSpoke, generateStaticParams, tableData, stats, featuredSlot, spokeManifest) + compounds/[slug] hub tile block. Sitemap auto (12 klow URLs).
+- Verified local `next start`: all 6 spokes 200 with live price rows, hub 200 with 6 tiles. Build clean. COMMIT ONLY — no push.
+
+## ✅ DONE — SNAP-8 SILO (commit `5893344cf`, 1 Jan 2027)
+
+- Queue walk this run: glow ✅ / cjc-1295-ipamorelin ✅ (registered as `cjc-1295-ipamorelin-blend`) / hmg-75iu ✅ (registered as `hmg`) / fragment-176-191 ✅ / thymosin-alpha-1 ✅ / ghrp-2 ✅ / hexarelin ✅ / dsip ✅ / aicar ✅ / follistatin-344 ✅ / ghrp-6 ✅ / klow ✅ — first unregistered = `snap-8`.
+- `gonadorelin` deliberately skipped this run: all 6 required spoke modifiers return ZERO UK autocomplete (where to buy / cheapest / price comparison / buy online / uk supplier / best peptide). Only `gonadorelin peptide uk` and `buy gonadorelin peptide` return anything. Demand too thin for a 6-spoke silo — revisit only if a UK-specific modifier shows evidence.
+- Slug: `snap-8` — 28 sources / 28 vendors in compounds.json; `options[]` expanded per pack; compound is a SINGLE octapeptide (acetyl octapeptide-3, CAS 868844-74-0), so per-mg is directly comparable (no blend framing).
+- Spokes (6): `where-to-buy-snap-8-uk`, `cheapest-snap-8-uk`, `snap-8-price-comparison-uk`, `buy-snap-8-online-uk`, `snap-8-supplier-uk`, `best-snap-8-peptide`.
+- Titles 47–55c. Descs 155–160c (verified by script). Prose 1,218–1,443 words per spoke (excluding table markup).
+- Demand evidence (Google UK autocomplete, gl=uk): `snap 8 peptide uk` ✅, `snap 8 peptide where to buy` ✅, `snap 8 peptide price` ✅, `snap 8 peptide online` ✅, `snap 8 peptide for sale` ✅, `best snap 8 peptide` ✅, `snap 8 uk supplier` ❌ (0 — substituted the `snap 8 peptide` short form which returns results), `cheapest snap 8 uk` ❌ (0 — kept the slug, page is per-mg sorted table, short form `snap 8 peptide cost` returns results).
+- Wired: silos.ts registry + compound-guides/[slug] (CompoundKey, COMPOUND_NAMES, resolveSpoke, generateStaticParams, tableData, stats, getRows switch, spokeManifest) + compounds/[slug] hub tile block. Sitemap auto (6 snap-8 spoke URLs verified in sitemap body).
+- Verified local build: all 6 spokes prerendered to static HTML, 6 tiles on /compounds/snap-8, live price rows (£1.21/mg cheapest), 0 rows at £0.00, 42 /go/ links per spoke page.
+- COMMIT ONLY — no push. Next unregistered in queue: `gonadorelin` (needs a demand decision first), then none left in Tier 1/2.
