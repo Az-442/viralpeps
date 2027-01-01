@@ -32,6 +32,16 @@ export const released: string[] = [
  "mots-c-vs-5-amino-1mq",
  "epitalon-vs-thymalin",
  "tirzepatide-vs-survodutide",
+ "kpv-vs-thymosin-alpha1",
+ "kpv-vs-ll-37",
+ "follistatin-344-vs-mgf",
+ "cjc-1295-with-dac-vs-without-dac",
+ "p21-vs-semax",
+ "pt-141-vs-melanotan-ii-uk",
+ "aod-9604-vs-mots-c",
+ "cardiogen-vs-bpc-157",
+ "ghk-cu-vs-ahk-cu",
+ "survodutide-vs-mazdutide",
 ];
 
 export function isReleased(slug: string): boolean {
