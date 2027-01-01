@@ -61,6 +61,7 @@ import { HEX_SPOKES, getHexStats, type HexStats } from "@/data/hexarelin-silo";
 import { AICAR_SPOKES, getAicarStats } from "@/data/aicar-silo";
 import { FOLLI_SPOKES, getFolliStats } from "@/data/follistatin-344-silo";
 import { KLOW_SPOKES, getKlowStats, type KlowStats } from "@/data/klow-silo";
+import { SNAP8_SPOKES, getSnap8Stats, type Snap8Stats } from "@/data/snap-8-silo";
 import {
   FRAG_SPOKES,
   getFragStats,
@@ -396,6 +397,14 @@ export const SILOS: Silo[] = [
     spokes: KLOW_SPOKES as unknown as SiloSpoke[],
     getStats: () => getKlowStats() as unknown as SiloStats,
   },
+  {
+    compoundSlug: "snap-8",
+    name: "SNAP-8",
+    blurb:
+      "SNAP-8 (acetyl octapeptide-3) buying guides — verified UK suppliers of the single synthetic octapeptide, lowest price per mg, full comparison, COA checks and TrustScore rankings.",
+    spokes: SNAP8_SPOKES as unknown as SiloSpoke[],
+    getStats: () => getSnap8Stats() as unknown as SiloStats,
+  },
 ];
 
 /** Every spoke slug across every silo — for generateStaticParams + sitemap. */
@@ -425,3 +434,4 @@ export type { Mt2Stats };
 export type { GlowStats };
 export type { FragStats };
 export type { KlowStats };
+export type { Snap8Stats };
