@@ -1212,9 +1212,8 @@ export default async function CompoundGuidePage({ params }: { params: Promise<{ 
     if (!allRows.length) return null;
 
     const SPONSORED_VENDORS: Record<string, string> = {
-      retatrutide: "united-peptides",
-      tirzepatide: "united-peptides",
-      semaglutide: "united-peptides",
+      retatrutide: "boltpens",
+      tirzepatide: "boltpens",
     };
     const pinnedSlug = SPONSORED_VENDORS[compound];
     const pinned = pinnedSlug

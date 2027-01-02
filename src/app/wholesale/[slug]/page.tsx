@@ -183,11 +183,11 @@ export default async function WholesaleCompoundPage({ params }: Props) {
         </div>
 
         <div className="grid grid-cols-1 gap-4">
-          <a href="https://unitedpeptides.co.uk/wholesale/" target="_blank" rel="noopener" className="bg-white border-2 border-black rounded-xl p-5 hover:shadow-md hover:-translate-y-0.5 transition-all group">
+          <a href="https://www.boltpens.com/" target="_blank" rel="noopener" className="bg-white border-2 border-black rounded-xl p-5 hover:shadow-md hover:-translate-y-0.5 transition-all group">
             <div className="flex items-start gap-4">
-              <div className="w-16 h-16 rounded-xl flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 border border-gray-200 font-extrabold text-xl text-blue-600">UP</div>
+              <div className="w-16 h-16 rounded-xl flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 border border-gray-200 font-extrabold text-xl text-blue-600">BP</div>
               <div className="min-w-0 flex-1">
-                <h3 className="font-semibold text-gray-900 text-base">United Peptides</h3>
+                <h3 className="font-semibold text-gray-900 text-base">BoltPens</h3>
                 <div className="flex items-center gap-2 mt-0.5"><span className="inline-flex items-center gap-1 text-xs font-bold text-gray-900 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded-full">TrustScore 75</span><span className="text-xs text-gray-500">UK</span></div>
                 <div className="flex flex-wrap items-center gap-1.5 mt-2">
                   <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-green-700 bg-green-50 px-1.5 py-0.5 rounded-full"><svg width="8" height="8" viewBox="0 0 24 24" fill="#16a34a"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>Wholesale Verified</span>

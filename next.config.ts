@@ -3,6 +3,30 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // --- United Peptides -> BoltPens (new sponsor) ---
+      // Outbound /go/united-peptides clicks now land on BoltPens. Product-level
+      // routes map to the matching BoltPens product page; everything else goes
+      // to the BoltPens homepage.
+      {
+        source: "/go/united-peptides/retatrutide",
+        destination: "https://www.boltpens.com/product/retatrutide-40mg-pen",
+        permanent: false,
+      },
+      {
+        source: "/go/united-peptides/tirzepatide",
+        destination: "https://www.boltpens.com/product/tirzepatide-40mg-pen",
+        permanent: false,
+      },
+      {
+        source: "/go/united-peptides",
+        destination: "https://www.boltpens.com/",
+        permanent: false,
+      },
+      {
+        source: "/go/united-peptides/:path*",
+        destination: "https://www.boltpens.com/",
+        permanent: false,
+      },
       {
         source: "/vendors/regen-peptides",
         destination: "/vendors/midshire-labs",
