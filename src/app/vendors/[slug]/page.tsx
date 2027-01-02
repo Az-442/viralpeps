@@ -292,6 +292,14 @@ export default async function VendorPage({ params }: { params: Promise<{ slug: s
                   UK PEPTIDE SUPPLIER
                 </div>
 
+                {/* Website unavailable label — shown when the site is dead/unreachable */}
+                {(vendor as { _autoChecks?: { live?: boolean; dead?: boolean } })._autoChecks?.live === false && (
+                  <div className="inline-flex items-center gap-1.5 text-[10px] font-semibold text-rose-200 border border-rose-400/50 bg-rose-500/10 rounded-full px-2.5 py-0.5 mb-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-rose-400"></span>
+                    WEBSITE UNAVAILABLE
+                  </div>
+                )}
+
                 {/* Supplier name + verified check */}
                 <div className="flex items-center gap-2 mb-2">
                   <h1 className="text-2xl md:text-3xl font-bold text-white">{vendor.name}</h1>

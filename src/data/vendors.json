@@ -123,7 +123,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:36:41.009Z"
+      "checkedAt": "2026-11-16T17:36:41.009Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -293,7 +295,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:36:50.324Z"
+      "checkedAt": "2026-11-16T17:36:50.324Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -459,7 +463,7 @@
     "lastTested": "2026-06-29",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": false,
       "ruo": false,
       "reviews": false,
@@ -474,7 +478,9 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-29T00:00:00.000Z",
-      "checkedVia": "browser"
+      "checkedVia": "browser",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     },
     "entityType": "ltd",
     "paymentMethod": "bank"
@@ -566,7 +572,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:37:06.501Z"
+      "checkedAt": "2026-11-16T17:37:06.501Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -653,7 +661,9 @@
         "shipping": null,
         "contact": null
       },
-      "checkedAt": "2026-11-16T17:37:14.326Z"
+      "checkedAt": "2026-11-16T17:37:14.326Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -970,7 +980,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:37:32.812Z"
+      "checkedAt": "2026-11-16T17:37:32.812Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -1090,7 +1102,7 @@
     "lastTested": "",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": false,
       "ruo": false,
       "reviews": false,
@@ -1104,7 +1116,9 @@
         "shipping": null,
         "contact": "support"
       },
-      "checkedAt": "2026-11-16T17:37:34.207Z"
+      "checkedAt": "2026-11-16T17:37:34.207Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -1326,7 +1340,9 @@
         "shipping": "tracking",
         "contact": "email"
       },
-      "checkedAt": "2026-11-16T17:37:39.846Z"
+      "checkedAt": "2026-11-16T17:37:39.846Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -1578,7 +1594,7 @@
     "lastTested": "2026-07-15",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": false,
@@ -1592,7 +1608,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:37:52.693Z"
+      "checkedAt": "2026-11-16T17:37:52.693Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -1856,7 +1874,7 @@
     "lastTested": "2026-07-19",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": true,
@@ -1871,7 +1889,9 @@
         "contact": "contact"
       },
       "checkedAt": "2026-12-29T00:00:00.000Z",
-      "checkedVia": "browser"
+      "checkedVia": "browser",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -1910,7 +1930,7 @@
     "lastTested": "2026-10-16",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": false,
@@ -1924,7 +1944,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:38:16.436Z"
+      "checkedAt": "2026-11-16T17:38:16.436Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     },
     "email": "info@lab77peptides.uk",
     "delivery": "Royal Mail Tracked 24 £5 flat (every order, any value) - Special Delivery before 11am £10 - same-day UK dispatch on weekday orders before 2pm Mon-Fri - plain unbranded packaging - needles + alcohol wipes included free - tracking sent via WhatsApp"
@@ -1964,7 +1986,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:38:16.904Z"
+      "checkedAt": "2026-11-16T17:38:16.904Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -2328,7 +2352,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:38:31.025Z"
+      "checkedAt": "2026-11-16T17:38:31.025Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -2552,7 +2578,7 @@
     "lastTested": "2026-08-06",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": true,
@@ -2566,7 +2592,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:38:56.991Z"
+      "checkedAt": "2026-11-16T17:38:56.991Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -3087,7 +3115,9 @@
         "shipping": "dhl",
         "contact": null
       },
-      "checkedAt": "2026-11-16T17:39:26.692Z"
+      "checkedAt": "2026-11-16T17:39:26.692Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -3128,7 +3158,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:39:26.759Z"
+      "checkedAt": "2026-11-16T17:39:26.759Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -3503,7 +3535,9 @@
         "shipping": null,
         "contact": null
       },
-      "checkedAt": "2026-11-16T17:39:48.020Z"
+      "checkedAt": "2026-11-16T17:39:48.020Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -5392,7 +5426,7 @@
     "lastTested": "2026-10-20",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": false,
@@ -5406,7 +5440,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:41:42.411Z"
+      "checkedAt": "2026-11-16T17:41:42.411Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -5434,7 +5470,7 @@
     "lastTested": "2026-10-21",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": false,
@@ -5448,7 +5484,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:41:55.385Z"
+      "checkedAt": "2026-11-16T17:41:55.385Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -5530,7 +5568,9 @@
       "contact": false,
       "productPageFetched": false,
       "evidence": {},
-      "checkedAt": "2026-11-16T17:41:57.176Z"
+      "checkedAt": "2026-11-16T17:41:57.176Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -5561,7 +5601,7 @@
     "email": "orders@peptidesnextday.co.uk",
     "deliveryDetails": "UK addresses only. Royal Mail First Class £4.95 (usually 1–2 working days, not guaranteed) or Royal Mail Special Delivery Guaranteed by 1pm £9.95 (tracked). Free-delivery threshold: not stated. Orders paid before 3pm Mon–Fri dispatched same working day; plain unbranded packaging.",
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": false,
@@ -5575,7 +5615,9 @@
         "shipping": "tracked",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:41:57.224Z"
+      "checkedAt": "2026-11-16T17:41:57.224Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {
@@ -5603,7 +5645,7 @@
     "lastTested": "2026-10-26",
     "labTested": true,
     "_autoChecks": {
-      "live": true,
+      "live": false,
       "coa": true,
       "ruo": true,
       "reviews": true,
@@ -5617,7 +5659,9 @@
         "shipping": "free shipping",
         "contact": "contact"
       },
-      "checkedAt": "2026-11-16T17:41:59.622Z"
+      "checkedAt": "2026-11-16T17:41:59.622Z",
+      "dead": true,
+      "deadCheckedAt": "2027-01-03T00:00:00.000Z"
     }
   },
   {

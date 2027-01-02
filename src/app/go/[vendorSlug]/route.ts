@@ -7,6 +7,7 @@ import { allowClickDurable } from "@/lib/click-rate-limit";
 import { isBlocklisted } from "@/lib/bot-trap";
 import { checkNavigation } from "@/lib/click-nav-gate";
 import { isVendorDead, bestAlternativeVendor } from "@/lib/vendor-alternative";
+import { resolveDeadVendorSite } from "@/lib/dead-vendor-redirect";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -66,10 +67,18 @@ export async function GET(
     /* never block the redirect on a logging failure */
   }
 
-  // Re-route: if this supplier's site is down, send the visitor to the best
-  // live alternative (via an honest "offline" interstitial) instead of a dead
-  // page.
+  // Re-route: if this supplier's site is down, send the visitor to a live
+  // supplier instead of a dead page — VialVerse/AuraVia take 70% of these,
+  // split evenly, the rest of the live directory takes the remainder.
   if (isVendorDead(vendorSlug)) {
+    const seed = visitorId(request.headers) || clientIp(request.headers) || "anon";
+    const routed = resolveDeadVendorSite(vendor.name, seed);
+    if (routed) {
+      const res = NextResponse.redirect(routed.url, 302);
+      res.headers.set("X-Robots-Tag", "noindex, nofollow");
+      res.headers.set("Cache-Control", "no-store, max-age=0, must-revalidate");
+      return res;
+    }
     const alt = bestAlternativeVendor(vendorSlug);
     const p = new URLSearchParams({ vendor: vendor.name });
     if (alt) {
