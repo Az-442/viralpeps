@@ -6776,5 +6776,103 @@
     "labTested": null,
     "founded": null,
     "email": "simonturton.ro@gmail.com"
+  },
+  {
+    "id": "kineris-labs",
+    "name": "Kineris Labs",
+    "slug": "kineris-labs",
+    "website": "https://kinerislabs.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "Kineris Labs is a UK research-peptide supplier focused on tissue and repair compounds — BPC-157, TB-500, GHK-Cu, KPV and SS-31, plus bacteriostatic water. Every batch is third-party tested by Janoshik Analytical with batch-specific Certificates of Analysis published and linked to the Janoshik site. Dispatched from the UK by Royal Mail Tracked 48/24. Trading name of SHPP Ltd, registered in England and Wales (company number 17528699).",
+    "highlights": [
+      "Tissue & repair research peptides — BPC-157, TB-500, GHK-Cu, KPV, SS-31",
+      "Every batch third-party tested by Janoshik Analytical (HPLC-MS)",
+      "Batch-specific COAs published and verifiable on Janoshik's own site",
+      "UK dispatch by Royal Mail Tracked 48 / Tracked 24 / Special Delivery",
+      "Research-use-only labelling throughout",
+      "Trading name of SHPP Ltd — registered in England and Wales, no. 17528699"
+    ],
+    "shipping": [
+      "UK only — Royal Mail Tracked 48 £3.95 (free over £75), 3–5 working days",
+      "Royal Mail Tracked 24 £4.95 — next working day aim",
+      "Special Delivery guaranteed option",
+      "Same-day dispatch for orders before 2.30pm Mon–Fri"
+    ],
+    "payment": [
+      "Card / payment provider at checkout"
+    ],
+    "lastTested": "2027-01-02",
+    "labTested": true,
+    "email": "hello@kinerislabs.com",
+    "founded": null,
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2027-01-02T00:00:00.000Z"
+    }
+  },
+  {
+    "id": "boltpens",
+    "name": "BoltPens",
+    "slug": "boltpens",
+    "website": "https://www.boltpens.com",
+    "rating": null,
+    "verified": false,
+    "country": "UK",
+    "description": "BoltPens is a UK research-peptide supplier selling ready-to-use research pens — Retatrutide 40mg and Tirzepatide 40mg — with independently tested batches and certificates of analysis published per product. UK dispatch by Royal Mail Tracked 48 as standard, ranked and tracked delivery options, and strict research-use-only labelling.",
+    "highlights": [
+      "Ready-to-use research pens — Retatrutide 40mg, Tirzepatide 40mg",
+      "Independently tested batches with COA published per product",
+      "Free UK delivery — Royal Mail Tracked 48, dispatched within 48 hours",
+      "Research-use-only supplier — not for human or veterinary use",
+      "UK-based, card and bank transfer accepted"
+    ],
+    "shipping": [
+      "UK — Royal Mail Tracked 48, free (3–5 working days)",
+      "Royal Mail Tracked 24 £7.95 (1–2 working days)",
+      "Tracked International £19.50",
+      "Dispatched within 48 hours; insulated packaging with cold pack"
+    ],
+    "payment": [
+      "Bank transfer",
+      "Card"
+    ],
+    "lastTested": "2027-01-02",
+    "labTested": true,
+    "email": "hello@boltpens.com",
+    "_autoChecks": {
+      "live": true,
+      "coa": true,
+      "ruo": true,
+      "reviews": false,
+      "shipping": true,
+      "contact": true,
+      "productPageFetched": true,
+      "evidence": {
+        "coa": "certificate of analys",
+        "ruo": "research use only",
+        "reviews": null,
+        "shipping": "tracked",
+        "contact": "contact"
+      },
+      "checkedAt": "2027-01-02T00:00:00.000Z"
+    },
+    "domainVerified": true,
+    "embedEnabled": true,
+    "embedded": true
   }
 ]
