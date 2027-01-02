@@ -48,6 +48,30 @@ export async function GET(
   const sources: any[] = compound.sources || [];
   const match = sources.find((s) => s.vendor === vendor.name);
 
+  // A dead supplier must never dead-end. Even when this vendor never stocked
+  // this compound in our data, send the click to a live stockist rather than
+  // returning a 404 to the visitor.
+  if (isVendorDead(vendorSlug)) {
+    const seed = visitorId(request.headers) || clientIp(request.headers) || "anon";
+    const routed = resolveDeadProductClick(compoundSlug, vendor.name, seed);
+    if (routed) {
+      const res = NextResponse.redirect(routed.url, 302);
+      res.headers.set("X-Robots-Tag", "noindex, nofollow");
+      res.headers.set("Cache-Control", "no-store, max-age=0, must-revalidate");
+      return res;
+    }
+    const alt = bestAlternativeForCompound(compound, vendor.name);
+    const p = new URLSearchParams({ vendor: vendor.name });
+    if (compound.name) p.set("compound", compound.name);
+    if (alt) {
+      p.set("alt", alt.name);
+      p.set("altPath", `/go/${alt.slug}/${compound.slug}`);
+    }
+    const res = NextResponse.redirect(new URL(`/go/down?${p.toString()}`, request.url), 302);
+    res.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return res;
+  }
+
   if (!match?.url) {
     return NextResponse.json(
       { error: "No product URL found for this vendor and compound combination" },
@@ -98,31 +122,6 @@ export async function GET(
     }
   } catch {
     /* never block the redirect on a logging failure */
-  }
-
-  // Re-route: if this supplier's site is down, send the visitor straight to a
-  // live supplier that stocks the same compound. BoltPens takes Retatrutide,
-  // Tirzepatide and Semaglutide; everything else is split between VialVerse and
-  // AuraVia Research (70%) and the rest of the live directory (30%).
-  if (isVendorDead(vendorSlug)) {
-    const seed = visitorId(request.headers) || clientIp(request.headers) || "anon";
-    const routed = resolveDeadProductClick(compoundSlug, vendor.name, seed);
-    if (routed) {
-      const res = NextResponse.redirect(routed.url, 302);
-      res.headers.set("X-Robots-Tag", "noindex, nofollow");
-      res.headers.set("Cache-Control", "no-store, max-age=0, must-revalidate");
-      return res;
-    }
-    const alt = bestAlternativeForCompound(compound, vendor.name);
-    const p = new URLSearchParams({ vendor: vendor.name });
-    if (compound.name) p.set("compound", compound.name);
-    if (alt) {
-      p.set("alt", alt.name);
-      p.set("altPath", `/go/${alt.slug}/${compound.slug}`);
-    }
-    const res = NextResponse.redirect(new URL(`/go/down?${p.toString()}`, request.url), 302);
-    res.headers.set("X-Robots-Tag", "noindex, nofollow");
-    return res;
   }
 
   // 6. 302 redirect to the supplier's product page, carrying the click id so
